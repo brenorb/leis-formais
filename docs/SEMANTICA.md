@@ -1001,3 +1001,44 @@ tratamento sancionatório da autoridade responsável na forma da lei quando a
 violação de II/III está qualificada. Não condena automaticamente alguém nem
 decide efeitos trabalhistas, remuneração por trabalho prestado ou todo o
 procedimento de responsabilização.
+
+### Acumulação pública e mandato eletivo
+
+`PublicAccumulation.lean` recorta os arts. 37 XVI–XVII e § 10 e 38. A edição
+fixada contém a [EC 138/2025](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm):
+professor com outro cargo de qualquer natureza. A identificação material como
+cargo de professor ou cargo/emprego privativo de profissional de saúde com
+profissão regulamentada é certificada. Não basta trabalhar em estabelecimento
+de saúde. Os dois vínculos têm identidades distintas; a rota de XVI não aceita
+três vínculos. Isso não decide acumulações sob outros dispositivos, situações
+transitórias ou o regime específico de magistrados, membros do MP e militares.
+As classes abrangem cargos, empregos e funções e empregadores do XVII,
+inclusive sociedades controladas direta ou indiretamente pelo poder público.
+
+Compatibilidade de horários recebe certificado concreto, incluindo condições
+reais de exercício. Não se cria limite abstrato de sessenta horas semanais,
+conforme o [Tema 1081 do STF](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1081).
+O teto é conferido individualmente nos dois vínculos constitucionalmente
+acumuláveis, conforme os [Temas 377 e 384 do STF](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=377).
+O cenário de soma superior ao teto individual continua aceito quando cada
+vínculo respeita seu limite. Valores usam unidades monetárias inteiras comuns;
+base sujeita ao teto, subteto aplicável e sua validade jurídica são certificados.
+Não se resolvem composição remuneratória, verbas indenizatórias ou todos os
+regimes especiais de teto neste módulo.
+
+O § 10 tem âmbito próprio para proventos dos arts. 40, 42 e 142 recebidos com
+remuneração pública. As ressalvas são cargos constitucionalmente acumuláveis,
+eletivos ou comissão declarada em lei de livre nomeação/exoneração. O
+enquadramento jurídico da exceção deve estar certificado. Benefício do RGPS
+não é automaticamente incluído nessa proibição específica; isso não afirma
+licitude integral, afasta rompimento do vínculo pelo § 14 ou decide transições.
+
+O art. 38 é aplicado a servidor qualificado da administração direta, autárquica
+ou fundacional. Mandatos federal, estadual e distrital exigem afastamento;
+o inciso I isolado não é usado para determinar toda a remuneração. Prefeito
+tem afastamento e opção remuneratória mesmo com horários compatíveis.
+Vereador compatível conserva vantagens do vínculo e remuneração eletiva;
+incompatível segue afastamento/opção de prefeito. Tempo do afastamento conta
+para efeitos legais, com exclusão de promoção por merecimento. Segurado de
+RPPS permanece no regime do ente de origem. Não se formalizam elegibilidade,
+licenças pré-eleitorais, contribuições ou toda a legislação funcional.

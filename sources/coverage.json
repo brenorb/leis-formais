@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 42,
+  "partially_modeled_articles": 43,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 402,
-  "lean_scenarios": 966,
+  "authored_named_theorems": 416,
+  "lean_scenarios": 1003,
   "articles": [
     {
       "section": "permanent",
@@ -823,9 +823,10 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública",
         "modules": [
-          "PublicRecruitment"
+          "PublicRecruitment",
+          "PublicAccumulation"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -836,7 +837,16 @@
           "valid_competition_extension_requires_same_original_period",
           "confidence_function_cannot_be_filled_without_effective_position",
           "free_appointment_label_does_not_allow_routine_operational_commission_job",
-          "short_contract_term_does_not_substitute_temporary_need"
+          "short_contract_term_does_not_substitute_temporary_need",
+          "teacher_and_other_category_passes_post_ec138",
+          "accumulation_pair_category_symmetric",
+          "nonteacher_pair_requires_both_regulated_health_roles",
+          "three_bonds_do_not_pass_two_bond_accumulation_route",
+          "accumulation_requires_distinct_bond_identities",
+          "permitted_category_does_not_replace_schedule_compatibility",
+          "valid_accumulation_respects_each_bond_ceiling",
+          "ordinary_rpps_retirement_plus_nonaccumulable_public_pay_blocked",
+          "general_regime_retirement_not_automatically_under_paragraph10_bar"
         ]
       }
     },
@@ -846,8 +856,20 @@
       "number": "38",
       "start_line": 1201,
       "end_line": 1212,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "I–V: afastamento por mandato, opção remuneratória de prefeito/vereador, contagem de tempo e permanência no RPPS de origem",
+        "modules": [
+          "PublicAccumulation"
+        ],
+        "theorems": [
+          "mayor_mandate_requires_leave_despite_schedule_compatibility",
+          "incompatible_councilor_has_mayor_leave_and_pay_choice",
+          "compatible_councilor_keeps_public_job_and_both_remunerations",
+          "elected_mandate_leave_does_not_count_for_merit_promotion",
+          "election_does_not_authorize_switching_origin_rpps"
+        ]
+      }
     },
     {
       "section": "permanent",

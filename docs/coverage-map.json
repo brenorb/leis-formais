@@ -140,9 +140,14 @@
     "theorems": ["judiciary_power_restoration_requires_STF_requisition", "filing_PGR_representation_alone_does_not_meet_art36III", "ordinary_intervention_requires_timely_congress_submission", "congress_not_functioning_requires_timely_extraordinary_convocation", "mere_judicial_requisition_not_always_a_limited_suspension_case", "submission_after_twenty_four_hours_not_timely", "ceased_reasons_require_return_absent_legal_impediment"]
   },
   "37": {
-    "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas",
-    "modules": ["PublicRecruitment"],
-    "theorems": ["public_administration_principle_catalogue_complete", "efficient_administration_still_requires_legality", "titles_only_do_not_satisfy_ordinary_public_competition_route", "competition_extension_cannot_occur_twice", "two_years_plus_positive_remainder_exceeds_competition_initial_limit", "valid_competition_extension_requires_same_original_period", "confidence_function_cannot_be_filled_without_effective_position", "free_appointment_label_does_not_allow_routine_operational_commission_job", "short_contract_term_does_not_substitute_temporary_need"]
+    "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública",
+    "modules": ["PublicRecruitment", "PublicAccumulation"],
+    "theorems": ["public_administration_principle_catalogue_complete", "efficient_administration_still_requires_legality", "titles_only_do_not_satisfy_ordinary_public_competition_route", "competition_extension_cannot_occur_twice", "two_years_plus_positive_remainder_exceeds_competition_initial_limit", "valid_competition_extension_requires_same_original_period", "confidence_function_cannot_be_filled_without_effective_position", "free_appointment_label_does_not_allow_routine_operational_commission_job", "short_contract_term_does_not_substitute_temporary_need", "teacher_and_other_category_passes_post_ec138", "accumulation_pair_category_symmetric", "nonteacher_pair_requires_both_regulated_health_roles", "three_bonds_do_not_pass_two_bond_accumulation_route", "accumulation_requires_distinct_bond_identities", "permitted_category_does_not_replace_schedule_compatibility", "valid_accumulation_respects_each_bond_ceiling", "ordinary_rpps_retirement_plus_nonaccumulable_public_pay_blocked", "general_regime_retirement_not_automatically_under_paragraph10_bar"]
+  },
+  "38": {
+    "scope": "I–V: afastamento por mandato, opção remuneratória de prefeito/vereador, contagem de tempo e permanência no RPPS de origem",
+    "modules": ["PublicAccumulation"],
+    "theorems": ["mayor_mandate_requires_leave_despite_schedule_compatibility", "incompatible_councilor_has_mayor_leave_and_pay_choice", "compatible_councilor_keeps_public_job_and_both_remunerations", "elected_mandate_leave_does_not_count_for_merit_promotion", "election_does_not_authorize_switching_origin_rpps"]
   },
   "47": {
     "scope": "caput: quórum de presença e maioria de votos em votação binária",
