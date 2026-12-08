@@ -49,3 +49,4 @@ import Leis.Constitution.PublicPayCeiling
 import Leis.Constitution.PublicServicePersonnel
 import Leis.Constitution.PublicServiceCollectiveRights
 import Leis.Constitution.DisabilityPublicAccess
+import Leis.Constitution.AdministrativeImprobity

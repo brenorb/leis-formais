@@ -1448,3 +1448,68 @@ qualificados externamente. Não se trata deficiência como incapacidade
 automática para toda atividade policial nem se dispensa genericamente todo
 requisito funcional. O decreto e a legislação de inclusão integral, a CDPD e
 todas as etapas do concurso ainda dependem de formalização própria.
+
+### Improbidade, medidas patrimoniais e prescrição
+
+`AdministrativeImprobity.lean` recorta art. 37 §§ 4º–5º e art. 15 V,
+com referências à [LIA na edição fixada](../sources/support/lei-8429-1992-06-02.md)
+e sua reforma. A via atual modelada exige abrangência subjetiva, elementos
+objetivos tipificados e dolo dirigido ao resultado ilícito, todos estabelecidos
+e juridicamente qualificados. Mera voluntariedade ou negligência não suprem
+esse dolo. Art. 10 exige dano efetivo comprovado; esse requisito não é
+indiscriminadamente imposto a toda conduta dos arts. 9º e 11. Ilegalidade
+genérica ou ofensa abstrata a princípio não substitui tipificação. Todos os
+tipos, elementos subjetivos específicos e leis especiais ainda não estão
+formalizados, e o modelo não condena alguém com base apenas em classificação.
+
+Perda de função e suspensão política exigem sanção especificamente imposta,
+gradação/alcance legais qualificados e trânsito em julgado na via atual da LIA.
+A hipótese atual do art. 12 III, sozinha, não fornece essas duas sanções. Isso
+não é afirmação sobre todos os efeitos de antigos julgados protegidos,
+outras leis ou consequências por outra causa. O predicado do art. 15 já
+existente verifica fundamentos necessários, sem autorizar execução automática;
+este recorte acrescenta requisitos de efetivação pela LIA. Sanções podem ser
+individualizadas, e a enumeração constitucional não impõe todas cumulativamente.
+Consequências por improbidade não bastam, sozinhas, para barrar ação penal
+independentemente cabível, sem antecipar condenação ou excluir efeitos
+prejudiciais e garantias de não duplicação que sejam juridicamente aplicáveis.
+Multas, durações, perda de bens, alcance de vínculos e todo o processo de
+dosimetria permanecem pendentes.
+
+A indisponibilidade cautelar é independente da efetivação de suspensão/perda
+de função: requer probabilidade instruída, perigo concreto, contraditório ou
+exceção estatutária qualificada e demais condições legais/judiciais. Não se
+presume urgência. O livro agrega por proprietário todas as medidas do mesmo
+caso, com completude certificada, e confere a soma contra o máximo legal de
+ressarcimento/acréscimo ilícito qualificado. Identidades únicas são convenção
+de agregação, sem proibir múltiplos bens de um mesmo proprietário. Multa civil
+prospectiva não aumenta esse máximo. Bens protegidos, terceiros, caução,
+substituição, revisão e alterações jurisprudenciais integram qualificações
+externas ou ficam pendentes; não se declara o art. 16 inteiro verificado.
+
+O art. 12 § 6º deduz os créditos juridicamente reconhecidos nas instâncias
+criminal, civil e administrativa pelos mesmos fatos. Dano/créditos precisam
+estar corretamente apurados, sem duplicar o mesmo crédito. A demanda adicional
+é a diferença não negativa: recuperação integral impede cobrança adicional.
+Excesso de crédito produz zero nessa conta, sem decidir restituição de
+pagamento indevido, correção, juros ou todo o cumprimento de sentença.
+
+A classificação distingue ressarcimento fundado em ato doloso tipificado na
+LIA ([Tema 897](../sources/support/tema-897.md)), ilícito civil comum qualificado
+([Tema 666](../sources/support/tema-666.md)), execução de título do Tribunal de
+Contas ([Tema 899](../sources/support/tema-899.md)) e sanções punitivas ordinárias.
+Não se estende imprescritibilidade a todo dano ao erário nem a toda sanção.
+O fundamento doloso pode ser estabelecido na própria demanda de ressarcimento;
+o classificador não exige condenação prévia transitada em improbidade. Se a
+qualificação faltar, o resultado é indeterminado por este modelo, sem presumir
+prescrição consumada. Prazo concreto, termo inicial, suspensão/interrupção e
+prescrição intercorrente ainda não são calculados.
+
+O [Tema 1199](../sources/support/tema-1199.md) distingue coisa julgada/execução
+protegida contra desfazimento automático só pela revogação da culpa, caso
+antigo pendente com exame judicial do eventual dolo e aplicação do regime
+novo. Esse classificador trata a questão de transição, sem resolver toda a
+ação ou impedir reconhecimento de outros óbices processuais. Novos marcos
+prescricionais qualificados não antecedem a publicação da reforma, em relógio
+de ordem comum certificado. Não se convertem oito anos em dias fixos nem se
+extraem datas normativas dos metadados de histórico dos precedentes.
