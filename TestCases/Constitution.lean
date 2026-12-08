@@ -1,4 +1,5 @@
 import Leis
+import TestCases.PoliticalRights
 
 namespace Leis.Tests
 

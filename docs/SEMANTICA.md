@@ -11,6 +11,10 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 3º | `ObjectiveProfile` | Cada objetivo exige compromisso; compromisso registrado não implica resultado alcançado | Avaliação de atuação e omissão estatal não modelada; compromisso declarado não prova cumprimento do dever |
 | Art. 4º | `InternationalPrinciple`, `LatinAmericanIntegrationCommitment` | Compromisso inclui direitos humanos e quatro dimensões de integração, com a finalidade indicada | Princípios permanecem conceitos abstratos; sem solução de conflitos internacionais ou ponderação |
 | Art. 12 | `BirthNationalityFacts`, `ResidenceDuration`, `NationalityLossFacts` | Registro de filho de brasileiro no exterior dispensa opção após maioridade; naturalização extraordinária exige mais de quinze anos; reserva de cargos; renúncia não pode causar apatridia; outra nacionalidade sozinha não fundamenta perda | Fatos e competências certificados; sem concessão de naturalização, procedimento de perda ou reaquisição do § 5º; anos e frações não são calculados por calendário |
+| Art. 14, §§ 1º–4º | `ElectoralPerson`, `CandidateConditions` | Faixas de voto, vedação para conscritos, idades mínimas e condições necessárias de elegibilidade; Presidência exige brasileiro nato | Registro antecipado e datas legais de aferição não calculados; paridade portuguesa e requisito de filiação certificados; disciplina militar do § 8º pendente |
+| Art. 14, §§ 5º–7º e 10 | `executiveHeadNextTermMeetsArt14Paragraph5`, `ElectoralFamilyContext` | Terceiro período executivo consecutivo bloqueado; antecedência de seis meses para renúncia; parentesco e exceção de titular em reeleição; prazo e provas na impugnação | Contagem de substituições, parentesco, calendário e enquadramento territorial certificados; sem julgamento de inelegibilidades ou ação judicial |
+| Art. 15 | `PoliticalRightsRestrictionFacts` | Cassação vedada; efeitos de condenação penal requerem trânsito em julgado e duração atual; deficiência isolada não é fundamento | Não escolhe perda ou suspensão para cada hipótese nem formaliza estatutos, tratados ou procedimento judicial |
+| Art. 16 | `ElectoralProcessLawTiming` | Vigência pode coexistir com inaplicabilidade ao pleito | Enquadramento na janela constitucional anual é certificado; sem calendário ou escolha de interpretação para aniversário exato |
 | Art. 5º, XI e XVI | `HomeEntryContext`, `MeetingContext` | Ordem judicial isolada exige dia; socorro é exceção independente; reunião armada ou que frustre anterior não satisfaz o inciso | Consentimento válido, flagrante, socorro, aviso e demais fatos são certificados; jurisprudência não modelada |
 | Art. 5º, XIX | `associationRestrictionMeetsArt5XIX` | Dissolução compulsória exige decisão final; suspensão exige decisão judicial | Verifica só essas condições, sem procedimento processual |
 | Art. 5º, XXXIX e XL | `criminalLegalityMeetsArt5XXXIX`, `penalTemporalApplicationMeetsArt5XL` | Lei posterior prejudicial não retroage; definição e pena exigem anterioridade; retroatividade benéfica admitida | Tempos são instantes de vigência certificados; benefício ao réu é classificação externa |
@@ -80,3 +84,22 @@ O alcance do sobrestamento não é tratado como proibição de votar qualquer
 espécie normativa. A decisão do [STF no MS 27.931](https://noticias.stf.jus.br/postsnoticias/stf-decide-que-trancamento-de-pauta-da-camara-por-mps-nao-alcanca-todos-os-projetos-e-propostas/)
 é referência para a necessidade de classificar o item da pauta; a decisão
 completa e sua interpretação ainda não estão formalizadas neste projeto.
+
+Em direitos políticos, a idade é informada na data jurídica pertinente a cada
+regra. O modelo não confunde voto com inscrição antecipada: o [cadastro do
+TSE](https://www.tse.jus.br/eleicoes/historia/processo-eleitoral-brasileiro/cadastro-de-eleitores)
+admite pedido de título aos quinze anos, voto a partir de dezesseis e registra
+facultatividade a partir dos setenta anos completos. A inscrição regular e
+demais requisitos para votar em uma eleição específica continuam externos.
+
+`portuguesePoliticalParityCertified` representa a igualdade de direitos políticos
+já reconhecida, sem conceder nacionalidade brasileira. A exceção ao tratamento
+do estrangeiro é também identificada nas [orientações da Justiça Eleitoral](https://www.tre-rj.jus.br/servicos-eleitorais/perguntas-frequentes/direito-obrigatoriedade-do-voto).
+O campo de requisito de filiação partidária é certificado conforme a regra ou
+exceção aplicável; não afirma que militares em atividade possam filiar-se.
+
+Os recortes de elegibilidade, reeleição, renúncia e parentesco são condições
+necessárias separadas. O projeto ainda não os reúne em uma decisão completa de
+registro de candidatura, nem formaliza todas as causas de inelegibilidade da
+legislação complementar. O parâmetro de ausência de outros impedimentos deve
+ser juridicamente comprovado; não é calculado pelo modelo.

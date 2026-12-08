@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 18 / 424 |
+| Artigos com algum modelo semântico parcial | 21 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 126 |
-| Cenários Lean positivos e negativos | 180 |
+| Teoremas nomeados escritos nos módulos semânticos | 142 |
+| Cenários Lean positivos e negativos | 225 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -31,6 +31,9 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | 4 | vocabulário dos dez princípios e dimensões do compromisso de integração latino-americana | [`international_principles_complete`](Leis/Constitution/Foundations.lean#L161); [`art4_requires_human_rights_commitment`](Leis/Constitution/Foundations.lean#L173); [`economic_integration_alone_is_insufficient`](Leis/Constitution/Foundations.lean#L196) |
 | 5 | incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais | [`judicial_entry_alone_requires_daytime`](Leis/Constitution/FundamentalRights.lean#L32); [`unconsented_entry_without_any_exception_blocked`](Leis/Constitution/FundamentalRights.lean#L41); [`armed_meeting_not_covered_by_XVI`](Leis/Constitution/FundamentalRights.lean#L63); [`provisional_decision_cannot_dissolve`](Leis/Constitution/FundamentalRights.lean#L92); [`later_definition_cannot_create_crime`](Leis/Constitution/FundamentalRights.lean#L111); [`harmful_retroactivity_blocked`](Leis/Constitution/FundamentalRights.lean#L131); [`war_does_not_allow_cruel_penalty`](Leis/Constitution/FundamentalRights.lean#L163) |
 | 12 | nacionalidade nata, requisitos de naturalização, igualdade sob reciprocidade, reserva de cargos e perda após EC 131/2023; § 5º pendente | [`foreign_birth_requires_brazilian_parent`](Leis/Constitution/Nationality.lean#L38); [`unregistered_foreign_birth_option_requires_majority`](Leis/Constitution/Nationality.lean#L45); [`exactly_fifteen_years_insufficient`](Leis/Constitution/Nationality.lean#L96); [`reserved_office_excludes_naturalized`](Leis/Constitution/Nationality.lean#L126); [`renunciation_cannot_cause_statelessness`](Leis/Constitution/Nationality.lean#L172); [`foreign_nationality_alone_does_not_authorize_loss`](Leis/Constitution/Nationality.lean#L176); [`native_nationality_loss_requires_renunciation`](Leis/Constitution/Nationality.lean#L181); [`portuguese_parity_requires_reciprocity`](Leis/Constitution/Nationality.lean#L196) |
+| 14 | §§ 1º–7º e 10: voto, elegibilidade, idades, reeleição, renúncia, parentesco e impugnação; regras militares e outros recortes pendentes | [`mandatory_voting_requires_age_range`](Leis/Constitution/PoliticalRights.lean#L52); [`illiterate_person_never_has_mandatory_vote`](Leis/Constitution/PoliticalRights.lean#L65); [`conscript_vote_unavailable`](Leis/Constitution/PoliticalRights.lean#L70); [`presidential_candidate_requires_native_nationality`](Leis/Constitution/PoliticalRights.lean#L124); [`unregistered_candidate_blocked`](Leis/Constitution/PoliticalRights.lean#L130); [`illiterate_candidate_blocked`](Leis/Constitution/PoliticalRights.lean#L135); [`third_consecutive_executive_period_blocked`](Leis/Constitution/PoliticalRights.lean#L149); [`existing_mandate_reelection_exception`](Leis/Constitution/PoliticalRights.lean#L201); [`mandate_challenge_requires_evidence`](Leis/Constitution/PoliticalRights.lean#L221) |
+| 15 | vedação de cassação e fundamentos necessários de perda ou suspensão, com classificações legais certificadas | [`political_rights_cassation_always_forbidden`](Leis/Constitution/PoliticalRights.lean#L255); [`disability_alone_not_a_political_rights_loss_ground`](Leis/Constitution/PoliticalRights.lean#L259); [`criminal_effects_without_final_judgment_insufficient`](Leis/Constitution/PoliticalRights.lean#L264) |
+| 16 | distinção entre vigência e aplicabilidade eleitoral, com janela anual certificada externamente | [`in_force_does_not_entail_electoral_applicability`](Leis/Constitution/PoliticalRights.lean#L292); [`law_within_one_year_window_not_applicable`](Leis/Constitution/PoliticalRights.lean#L297) |
 | 47 | caput: quórum de presença e maioria de votos em votação binária | [`no_ordinary_without_attendance`](Leis/Constitution/Voting.lean#L53); [`tied_vote_not_ordinary`](Leis/Constitution/Voting.lean#L58) |
 | 59 | incisos I–VII: sete espécies normativas | [`legislative_instruments_complete`](Leis/Constitution/Legislation.lean#L27); [`seven_legislative_instruments`](Leis/Constitution/Legislation.lean#L31) |
 | 60 | iniciativa e condições modeladas dos §§ 1º–5º; promulgação como tipo | [`amendment_all_rounds_have_attendance`](Leis/Constitution/Amendment.lean#L139); [`intervention_blocks_amendment`](Leis/Constitution/Amendment.lean#L151); [`defense_blocks_amendment`](Leis/Constitution/Amendment.lean#L160); [`siege_blocks_amendment`](Leis/Constitution/Amendment.lean#L169); [`protected_separation_blocks`](Leis/Constitution/Amendment.lean#L178); [`no_same_session_resubmission`](Leis/Constitution/Amendment.lean#L184) |
@@ -63,9 +66,9 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 11 | [linha 397](sources/constituicao.md#L397) | texto |
 | CF | 12 | [linha 401](sources/constituicao.md#L401) | parcial |
 | CF | 13 | [linha 449](sources/constituicao.md#L449) | texto |
-| CF | 14 | [linha 457](sources/constituicao.md#L457) | texto |
-| CF | 15 | [linha 525](sources/constituicao.md#L525) | texto |
-| CF | 16 | [linha 537](sources/constituicao.md#L537) | texto |
+| CF | 14 | [linha 457](sources/constituicao.md#L457) | parcial |
+| CF | 15 | [linha 525](sources/constituicao.md#L525) | parcial |
+| CF | 16 | [linha 537](sources/constituicao.md#L537) | parcial |
 | CF | 17 | [linha 541](sources/constituicao.md#L541) | texto |
 | CF | 18 | [linha 577](sources/constituicao.md#L577) | texto |
 | CF | 19 | [linha 587](sources/constituicao.md#L587) | texto |

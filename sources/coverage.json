@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 18,
+  "partially_modeled_articles": 21,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 126,
-  "lean_scenarios": 180,
+  "authored_named_theorems": 142,
+  "lean_scenarios": 225,
   "articles": [
     {
       "section": "permanent",
@@ -199,8 +199,24 @@
       "number": "14",
       "start_line": 457,
       "end_line": 524,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "§§ 1º–7º e 10: voto, elegibilidade, idades, reeleição, renúncia, parentesco e impugnação; regras militares e outros recortes pendentes",
+        "modules": [
+          "PoliticalRights"
+        ],
+        "theorems": [
+          "mandatory_voting_requires_age_range",
+          "illiterate_person_never_has_mandatory_vote",
+          "conscript_vote_unavailable",
+          "presidential_candidate_requires_native_nationality",
+          "unregistered_candidate_blocked",
+          "illiterate_candidate_blocked",
+          "third_consecutive_executive_period_blocked",
+          "existing_mandate_reelection_exception",
+          "mandate_challenge_requires_evidence"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -208,8 +224,18 @@
       "number": "15",
       "start_line": 525,
       "end_line": 536,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "vedação de cassação e fundamentos necessários de perda ou suspensão, com classificações legais certificadas",
+        "modules": [
+          "PoliticalRights"
+        ],
+        "theorems": [
+          "political_rights_cassation_always_forbidden",
+          "disability_alone_not_a_political_rights_loss_ground",
+          "criminal_effects_without_final_judgment_insufficient"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -217,8 +243,17 @@
       "number": "16",
       "start_line": 537,
       "end_line": 538,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "distinção entre vigência e aplicabilidade eleitoral, com janela anual certificada externamente",
+        "modules": [
+          "PoliticalRights"
+        ],
+        "theorems": [
+          "in_force_does_not_entail_electoral_applicability",
+          "law_within_one_year_window_not_applicable"
+        ]
+      }
     },
     {
       "section": "permanent",
