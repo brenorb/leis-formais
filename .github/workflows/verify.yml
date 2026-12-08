@@ -16,7 +16,9 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Conferir identidade e importação do snapshot
-        run: python3 scripts/import_constitution.py --check
+        run: |
+          python3 scripts/import_constitution.py --check
+          python3 scripts/progress.py --check
       - name: Testar importação e rastreabilidade
         run: |
           python3 -m pip install 'pytest==9.0.2'

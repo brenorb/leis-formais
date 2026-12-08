@@ -1,5 +1,7 @@
 # Leis formais
 
+[![Verificação formal](https://github.com/brenorb/leis-formais/actions/workflows/verify.yml/badge.svg)](https://github.com/brenorb/leis-formais/actions/workflows/verify.yml)
+
 Formalização em Lean 4 do acervo de [ctresb/leis](https://github.com/ctresb/leis),
 começando pela Constituição Federal, conforme a prioridade definida por Breno.
 Estadual, distrital e municipal ficam para uma etapa posterior.
@@ -33,6 +35,9 @@ Não há dependências externas ao Lean/Std.
 
 Não há declaração de verificação integral do ordenamento. O progresso e as
 limitações de cada módulo serão registrados no repositório.
+
+O [quadro de progresso](PROGRESSO.md) lista todos os 424 artigos, os recortes
+modelados, os teoremas correspondentes e as pendências semânticas.
 
 ## Texto constitucional
 
