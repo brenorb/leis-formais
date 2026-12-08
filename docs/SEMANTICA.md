@@ -445,3 +445,53 @@ de composição das Casas, intervalos regimentais e todo o rito de incorporaçã
 continuam pendentes. A igualdade de String compara versões certificadas; não
 resolve se duas redações, idiomas ou reservas são juridicamente equivalentes.
 Os §§ 1º, 2º e 4º do art. 5º ainda não recebem semântica deste módulo.
+
+## Garantias patrimoniais
+
+`PropertyGuarantees.lean` contém recortes do art. 5º XXII–XXVI e XXX–XXXI.
+Reconhecimento do direito de propriedade e do dever de função social são
+requisitos distintos; não há inferência de perda automática da propriedade
+com base em alegação de descumprimento da função social.
+
+A transação de desapropriação representa exclusivamente o regime geral do XXIV
+na **transferência de domínio**. A finalidade, o procedimento e o valor justo
+são certificados; o registro compara o pagamento monetário com esse valor e
+exige evento de pagamento anterior ao de transferência. Valores usam a mesma
+unidade e base de avaliação final certificada. O pagamento deve corresponder
+a esse valor; excedente não é usado como prova de justiça da avaliação. Índices
+temporais são eventos lógicos ordenados, não dias nem simples datas de calendário.
+
+Esse teste não é aplicado à imissão provisória na posse, cuja distinção em
+relação à transferência é registrada pelo
+[STF](https://www.stf.jus.br/arquivo/informativo/documento/informativo62.htm).
+Depósitos judiciais, atualização monetária, precatórios, complementação e
+procedimentos de pagamento ainda não são calculados. O resultado negativo
+quando o regime geral não foi certificado **não** invalida desapropriação sob
+regime constitucional especial. Reformas urbana e agrária e expropriação do
+art. 243 exigem modelos próprios ainda pendentes.
+
+A requisição do XXV é tratada como uso de propriedade particular por autoridade
+competente em perigo público iminente. A garantia de indenização ulterior
+depende de dano certificado; não é convertida em exigência de pagamento prévio
+para o fundamento de uso. Prazo, valor e liquidação da indenização permanecem
+externos. Reconhecer esse fundamento não decide todos os limites da intervenção.
+
+A proteção do XXVI usa classificação legal de pequena propriedade rural,
+trabalho familiar e dívida da atividade produtiva, sem requisito adicional de
+residência no imóvel, conforme também registra o
+[STJ](https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=21%2F12%2F2023&num_registro=202300789458).
+O campo de tamanho já deve considerar as regras legais e jurisprudenciais de
+enquadramento; não se calcula apenas uma matrícula isolada por conveniência.
+A ausência de um requisito do recorte constitucional não autoriza penhora nem
+afasta proteção mais ampla do CPC ou de outras fontes. Financiamento do
+desenvolvimento, ônus da prova, hipoteca e execução extrajudicial ainda não
+recebem semântica aqui.
+
+A garantia institucional de herança não fixa quinhões. Para o XXXI, são
+certificados falecimento de estrangeiro, localização dos bens no Brasil e
+beneficiário brasileiro que seja cônjuge ou filho. A comparação de favorabilidade
+é jurídica e externa, com um resultado explícito de avaliação pendente.
+Dentro desse âmbito, a lei pessoal estritamente mais favorável prevalece sobre
+o padrão brasileiro. Ausência de avaliação não comprova escolha de lei alguma,
+nem é tratada como desfavorabilidade. Regras completas de sucessão, escolha de
+lei fora desse âmbito e comparação de direitos concorrentes seguem pendentes.

@@ -11,6 +11,7 @@ import TestCases.CustodyGuarantees
 import TestCases.ProceduralGuarantees
 import TestCases.CriminalGuarantees
 import TestCases.HumanRightsTreaties
+import TestCases.PropertyGuarantees
 
 namespace Leis.Tests
 

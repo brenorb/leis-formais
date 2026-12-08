@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 28,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 271,
-  "lean_scenarios": 581,
+  "authored_named_theorems": 282,
+  "lean_scenarios": 624,
   "articles": [
     {
       "section": "permanent",
@@ -91,14 +91,15 @@
       "end_line": 282,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto",
+        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto; XXII–XXVI e XXX–XXXI: propriedade, desapropriação geral, requisição, pequena propriedade rural e sucessão",
         "modules": [
           "FundamentalRights",
           "ConstitutionalRemedies",
           "CustodyGuarantees",
           "ProceduralGuarantees",
           "CriminalGuarantees",
-          "HumanRightsTreaties"
+          "HumanRightsTreaties",
+          "PropertyGuarantees"
         ],
         "theorems": [
           "judicial_entry_alone_requires_daytime",
@@ -162,7 +163,18 @@
           "qualified_treaty_records_two_distinct_turns",
           "completed_treaty_history_has_no_further_voting_step",
           "non_human_rights_subject_cannot_gain_qualified_treaty_approval",
-          "qualified_votes_alone_do_not_establish_domestic_treaty_equivalence"
+          "qualified_votes_alone_do_not_establish_domestic_treaty_equivalence",
+          "social_function_duty_does_not_replace_property_guarantee",
+          "general_expropriation_requires_payment_before_ownership_transfer",
+          "general_expropriation_does_not_accept_bonds_as_money",
+          "general_expropriation_cannot_underpay_certified_just_amount",
+          "special_regime_not_established_by_general_expropriation_check",
+          "public_danger_does_not_replace_requisition_competence",
+          "damaging_requisition_cannot_omit_compensation_guarantee",
+          "small_rural_protection_does_not_require_residence",
+          "protected_small_rural_property_cannot_be_seized",
+          "more_favorable_personal_succession_law_displaces_brazilian_default",
+          "unassessed_favorability_does_not_establish_succession_choice"
         ]
       }
     },
