@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 23,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 178,
-  "lean_scenarios": 308,
+  "authored_named_theorems": 188,
+  "lean_scenarios": 346,
   "articles": [
     {
       "section": "permanent",
@@ -123,9 +123,10 @@
       "end_line": 368,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "XIII, XV e § 2º: patamares semanais e repouso com transições, exceções e proteção salarial da EC 141/2026; demais recortes pendentes",
+        "scope": "jornada e repouso com EC 141; recortes de salário, adicional noturno, horas extras, férias, licença-maternidade, aviso, infância, acidentes, menores e extensão doméstica",
         "modules": [
-          "EC141WorkTime"
+          "EC141WorkTime",
+          "IndividualLabourRights"
         ],
         "theorems": [
           "ec141_final_limit_starts_at_final_deadline",
@@ -137,7 +138,14 @@
           "already_shorter_schedule_has_no_proportional_reduction",
           "ec141_reduction_cannot_lower_salary",
           "ec141_unchanged_total_does_not_authorize_lower_floor",
-          "ec141_averaging_exception_needs_maximum_work_week_rest"
+          "ec141_averaging_exception_needs_maximum_work_week_rest",
+          "salary_cut_needs_collective_exception",
+          "general_collective_exception_does_not_waive_ec141_salary_guarantee",
+          "overtime_minimum_strictly_above_positive_normal_pay",
+          "vacation_cannot_omit_constitutional_third",
+          "accident_insurance_does_not_replace_fault_indemnity",
+          "minor_night_work_not_saved_by_apprenticeship",
+          "domestic_clause_lists_are_disjoint"
         ]
       }
     },

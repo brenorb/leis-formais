@@ -25,9 +25,9 @@
     "theorems": ["judicial_entry_alone_requires_daytime", "unconsented_entry_without_any_exception_blocked", "armed_meeting_not_covered_by_XVI", "provisional_decision_cannot_dissolve", "later_definition_cannot_create_crime", "harmful_retroactivity_blocked", "war_does_not_allow_cruel_penalty"]
   },
   "7": {
-    "scope": "XIII, XV e § 2º: patamares semanais e repouso com transições, exceções e proteção salarial da EC 141/2026; demais recortes pendentes",
-    "modules": ["EC141WorkTime"],
-    "theorems": ["ec141_final_limit_starts_at_final_deadline", "ec141_weekly_limits_do_not_increase", "public_employee_not_exempt_under_ec141_article8", "collective_time_rule_prevents_ec141_exemption", "ec141_public_contract_cannot_defer_beyond_year", "ec141_addendum_stops_contract_deferral", "already_shorter_schedule_has_no_proportional_reduction", "ec141_reduction_cannot_lower_salary", "ec141_unchanged_total_does_not_authorize_lower_floor", "ec141_averaging_exception_needs_maximum_work_week_rest"]
+    "scope": "jornada e repouso com EC 141; recortes de salário, adicional noturno, horas extras, férias, licença-maternidade, aviso, infância, acidentes, menores e extensão doméstica",
+    "modules": ["EC141WorkTime", "IndividualLabourRights"],
+    "theorems": ["ec141_final_limit_starts_at_final_deadline", "ec141_weekly_limits_do_not_increase", "public_employee_not_exempt_under_ec141_article8", "collective_time_rule_prevents_ec141_exemption", "ec141_public_contract_cannot_defer_beyond_year", "ec141_addendum_stops_contract_deferral", "already_shorter_schedule_has_no_proportional_reduction", "ec141_reduction_cannot_lower_salary", "ec141_unchanged_total_does_not_authorize_lower_floor", "ec141_averaging_exception_needs_maximum_work_week_rest", "salary_cut_needs_collective_exception", "general_collective_exception_does_not_waive_ec141_salary_guarantee", "overtime_minimum_strictly_above_positive_normal_pay", "vacation_cannot_omit_constitutional_third", "accident_insurance_does_not_replace_fault_indemnity", "minor_night_work_not_saved_by_apprenticeship", "domestic_clause_lists_are_disjoint"]
   },
   "12": {
     "scope": "nacionalidade nata, requisitos de naturalização, igualdade sob reciprocidade, reserva de cargos e perda após EC 131/2023; § 5º pendente",

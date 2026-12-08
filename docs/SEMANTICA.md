@@ -11,6 +11,8 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 3º | `ObjectiveProfile` | Cada objetivo exige compromisso; compromisso registrado não implica resultado alcançado | Avaliação de atuação e omissão estatal não modelada; compromisso declarado não prova cumprimento do dever |
 | Art. 4º | `InternationalPrinciple`, `LatinAmericanIntegrationCommitment` | Compromisso inclui direitos humanos e quatro dimensões de integração, com a finalidade indicada | Princípios permanecem conceitos abstratos; sem solução de conflitos internacionais ou ponderação |
 | Art. 7º XIII, XV e EC 141/2026 | `EC141Timeline`, `ec141ApplicableWeeklyLimit` | Patamares semanais de 44, 42 e 40 h; prazo máximo de adiamento de contratos públicos; exceções do art. 8º sem dispensa de repouso; salário e piso protegidos | Datas e enquadramentos certificados; sem cálculo civil de meses, regime diário compensatório, execução de medidas para pequenas empresas ou validação integral de componentes salariais |
+| Art. 7º VI, VII, IX, XIII–XIV, XVI–XVIII e XXI | `IndividualLabourRights` | Condição coletiva para redução salarial; mínimo na remuneração variável; superioridade do trabalho noturno; pisos de horas extras, férias, licença e aviso | Bases e períodos equivalentes certificados; sem cálculo integral de folha, remuneração de aposentadoria ou regulamentação das licenças |
+| Art. 7º XXV, XXVIII, XXXIII e § 1º | `MinorWorkFacts`, `domesticClauseExpresslyCoveredUnderArt7Paragraph1` | Faixa de assistência infantil; seguro não substitui indenização por dolo/culpa; aprendizagem não permite trabalho noturno de menor; listas domésticas disjuntas | Enquadramentos e condições legais certificados; não afasta responsabilidade objetiva nem esgota direitos de domésticos ou normas de proteção de menores |
 | Art. 12 | `BirthNationalityFacts`, `ResidenceDuration`, `NationalityLossFacts` | Registro de filho de brasileiro no exterior dispensa opção após maioridade; naturalização extraordinária exige mais de quinze anos; reserva de cargos; renúncia não pode causar apatridia; outra nacionalidade sozinha não fundamenta perda | Fatos e competências certificados; sem concessão de naturalização, procedimento de perda ou reaquisição do § 5º; anos e frações não são calculados por calendário |
 | Art. 14, §§ 1º–4º | `ElectoralPerson`, `CandidateConditions` | Faixas de voto, vedação para conscritos, idades mínimas e condições necessárias de elegibilidade; Presidência exige brasileiro nato | Registro antecipado e datas legais de aferição não calculados; paridade portuguesa e requisito de filiação certificados; disciplina militar do § 8º pendente |
 | Art. 14, §§ 5º–7º e 10 | `executiveHeadNextTermMeetsArt14Paragraph5`, `ElectoralFamilyContext` | Terceiro período executivo consecutivo bloqueado; antecedência de seis meses para renúncia; parentesco e exceção de titular em reeleição; prazo e provas na impugnação | Contagem de substituições, parentesco, calendário e enquadramento territorial certificados; sem julgamento de inelegibilidades ou ação judicial |
@@ -185,7 +187,17 @@ vigência geral; o adiamento não vira dispensa automática do novo repouso.
 
 A média mensal de repouso, a garantia de repouso no período máximo de uma
 semana de trabalho e a validade do instrumento coletivo são certificações
-separadas. Não se troca mês civil por quatro semanas. O controle diário e a
-flexibilização transitória do art. 7º da emenda permanecem pendentes. O teste
+separadas. Não se troca mês civil por quatro semanas. As durações diárias gerais
+e de turnos têm recortes no módulo individual; a validação dos arranjos coletivos
+e da flexibilização transitória do art. 7º da emenda permanece pendente. O teste
 de proteção remuneratória é aplicado ao salário e ao piso; a classificação e
 proteção de todos os componentes remuneratórios ainda não estão esgotadas.
+
+Os valores de horas extras e férias comparam bases equivalentes informadas pelo
+usuário do modelo. O adicional de 50% usa `2 × extraordinário ≥ 3 × normal`;
+o terço de férias usa `3 × férias ≥ 4 × salário normal`. Não se arredonda para
+baixo uma fração da unidade monetária mínima. Os índices constitucionais do
+§ 1º do art. 7º são listados em dois grupos: extensão direta e extensão sob
+condições legais. Uma condição não certificada não significa que a legislação
+vigente a tenha deixado de satisfazer; o projeto ainda não formalizou toda essa
+regulamentação.

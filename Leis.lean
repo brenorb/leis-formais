@@ -17,3 +17,4 @@ import Leis.Constitution.PartyPerformance
 import Leis.Constitution.PoliticalParties
 import Leis.Constitution.PartyResourceQuotas
 import Leis.Constitution.EC141WorkTime
+import Leis.Constitution.IndividualLabourRights

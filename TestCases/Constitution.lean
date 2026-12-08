@@ -4,6 +4,7 @@ import TestCases.PartyPerformance
 import TestCases.PoliticalParties
 import TestCases.PartyResourceQuotas
 import TestCases.EC141WorkTime
+import TestCases.IndividualLabourRights
 
 namespace Leis.Tests
 
