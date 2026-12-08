@@ -135,4 +135,23 @@ example : fallbackPromulgator ⟨49⟩ = .senatePresident := by decide
 example : fallbackPromulgator ⟨96⟩ = .senatePresident := by decide
 example : fallbackPromulgator ⟨97⟩ = .senateVicePresident := by decide
 
+example : mpSubjectAllowedUnderArt62 .extraordinaryCredit true := by decide
+example : ¬ mpSubjectAllowedUnderArt62 .extraordinaryCredit false := by decide
+example : ¬ mpSubjectAllowedUnderArt62 .criminalOrProceduralLaw true := by decide
+example : ¬ mpSubjectAllowedUnderArt62 .assetDetentionOrSeizure true := by decide
+example : mpIssuanceMeetsModeledConditions true true true .other false := by decide
+example : ¬ mpIssuanceMeetsModeledConditions true true false .other false := by decide
+example : mpOperationalStatus ⟨60⟩ .pending = .initialPeriod := by decide
+example : mpOperationalStatus ⟨61⟩ .pending = .extendedPeriod := by decide
+example : mpOperationalStatus ⟨120⟩ .pending = .extendedPeriod := by decide
+example : mpOperationalStatus ⟨121⟩ .pending = .lostEfficacy := by decide
+example : mpOperationalStatus ⟨121⟩ .alteredConversionBillAwaitingDecision =
+    .maintainedByParagraph12 := by decide
+example : ¬ mpReissuanceAllowed true true := by decide
+example : mpReissuanceAllowed true false := by decide
+example : ¬ relationsPreservedByMP ⟨60⟩ false true := by decide
+example : relationsPreservedByMP ⟨61⟩ false true := by decide
+example : ¬ relationsPreservedByMP ⟨61⟩ true true := by decide
+example : ¬ relationsPreservedByMP ⟨61⟩ false false := by decide
+
 end Leis.Tests
