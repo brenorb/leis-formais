@@ -34,6 +34,8 @@
 - Inclua cenários positivos e negativos, especialmente nos limites e exceções.
 - Use identificadores como `adminStructure`, `localShare`, `protectedChange` e
   `sourceSection`; palavras reservadas de Lean ficam restritas à sintaxe.
+- Em atualizações de registros Lean com vários campos em linhas distintas,
+  comece os campos após `with` em linhas próprias e com indentação uniforme.
 - Importe todos os módulos de prova pelo caminho de `Audit.lean`. O teste de
   fechamento de imports deve permanecer aprovado.
 

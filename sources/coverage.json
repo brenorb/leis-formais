@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 44,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 472,
-  "lean_scenarios": 1198,
+  "authored_named_theorems": 480,
+  "lean_scenarios": 1226,
   "articles": [
     {
       "section": "permanent",
@@ -823,7 +823,7 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária; X, XIII–XV: reserva de lei, revisão geral com data/índice uniformes, omissão, vinculação, não cascata e irredutibilidade",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária; X, XIII–XV: reserva de lei, revisão geral com data/índice uniformes, omissão, vinculação, não cascata e irredutibilidade; XI e §§ 9º, 11–12: soma da base, exclusões indenizatórias com transição EC 135, referências e subtetos qualificados",
         "modules": [
           "PublicRecruitment",
           "PublicAccumulation",
@@ -832,7 +832,8 @@
           "AdministrativeEntities",
           "PublicProcurement",
           "AdministrativeGovernance",
-          "PublicRemunerationRules"
+          "PublicRemunerationRules",
+          "PublicPayCeiling"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -899,7 +900,15 @@
           "judicial_review_index_not_substitute_for_pay_legislation",
           "ordinary_pay_equality_argument_does_not_authorize_automatic_link",
           "positive_prior_public_increments_cannot_cascade_into_new_base",
-          "public_pay_nominal_cut_needs_a_qualified_constitutional_exception"
+          "public_pay_nominal_cut_needs_a_qualified_constitutional_exception",
+          "nonindemnity_component_is_counted_in_full",
+          "each_counted_component_bounded_by_pay_ceiling_base",
+          "adding_pay_components_cannot_reduce_ceiling_base",
+          "selected_public_subceiling_cannot_exceed_national_ceiling",
+          "paragraph12_unified_limit_does_not_cover_deputies_or_councilors",
+          "ceiling_ledger_respects_selected_and_national_limit",
+          "personal_advantage_label_does_not_remove_unqualified_payment_from_cap",
+          "capital_support_alone_does_not_establish_paragraph9_payroll_or_operating_condition"
         ]
       }
     },

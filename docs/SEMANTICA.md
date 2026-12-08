@@ -1289,3 +1289,48 @@ constitucionais tipadas e aplicação concreta certificada. A mera indicação d
 artigo não basta. Tributos, teto e subsídio não são permissões genéricas para
 qualquer corte, e não se confunde irredutibilidade nominal com recomposição
 automática do poder aquisitivo.
+
+### Base de incidência e teto remuneratório
+
+`PublicPayCeiling.lean` recorta o art. 37 XI e §§ 9º, 11 e 12. O livro de
+rubricas representa uma unidade de incidência completa e juridicamente
+qualificada, com identidades únicas e valores inteiros na mesma unidade
+monetária/período. Não se soma indiscriminadamente tudo recebido por uma pessoa:
+a acumulação constitucional de vínculos conserva o tratamento individual já
+modelado em `PublicAccumulation.lean`, e pensões/outros recebimentos precisam
+de enquadramento próprio. A base é a soma das rubricas contadas. Provam-se o
+limite de cada parcela contada pela base total, o respeito ao teto selecionado
+e nacional e a impossibilidade de reduzir a base apenas acrescentando rubricas
+não negativas sob o mesmo regime.
+
+O rótulo de vantagem pessoal não exclui parcela. A exclusão indenizatória
+requer natureza genuína e condições legais/judiciais satisfeitas. Na transição
+do [art. 3º da EC 135/2024](../sources/support/emc-135-2024-12-20.md),
+exige-se previsão na legislação aplicável. No regime da lei nacional, exige-se
+cobertura expressa por lei ordinária aprovada pelo Congresso, de caráter
+nacional para todos os Poderes e órgãos constitucionalmente autônomos. A
+classificação temporal/legislativa é certificada: o modelo não presume se essa
+lei já foi editada em uma data concreta. Novas decisões ou restrições de
+pagamento também integram a qualificação externa; natureza indenizatória não
+é inferida do nome da rubrica. Passar pelo teto não autoriza o pagamento nem
+prova sua legalidade integral.
+
+As rotas de referência são teto do STF, prefeito, governador, deputado,
+subsídio do TJ com limite de 90,25% e opção do § 12. Cada rota exige
+enquadramento do destinatário e precedentes certificados; limites subnacionais
+não podem superar o nacional. O percentual usa multiplicação inteira exata
+(`10000 × limite ≤ 9025 × subsídio STF`), sem arredondamento flutuante.
+Não se atribui automaticamente o subteto a todo magistrado estadual, à vista
+das [ADIs 3854 e 4014](https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=456773&ori=1),
+nem o limite do prefeito a todo procurador municipal, considerando o
+[Tema 510](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=510).
+A seleção concreta desses enquadramentos ainda não é um classificador
+automático. A opção do § 12 exige emenda constitucional estadual/à Lei
+Orgânica do DF e exclui deputados estaduais/distritais e vereadores.
+
+O § 9º é verificado separadamente: recursos públicos para pessoal ou custeio
+geral estabelecem a condição específica de incidência nas estatais abrangidas,
+com origem e finalidade qualificadas. Apoio de outra finalidade, sozinho,
+não prova essa condição; isso não declara a entidade livre de todo teto ou
+regime jurídico. Não se fixa o valor atual dos subsídios, resolvem todas as
+parcelas ou executam automaticamente cortes/restituições de folha.
