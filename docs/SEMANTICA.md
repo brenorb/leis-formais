@@ -1042,3 +1042,37 @@ incompatível segue afastamento/opção de prefeito. Tempo do afastamento conta
 para efeitos legais, com exclusão de promoção por merecimento. Segurado de
 RPPS permanece no regime do ente de origem. Não se formalizam elegibilidade,
 licenças pré-eleitorais, contribuições ou toda a legislação funcional.
+
+### Responsabilidade civil pública e regresso
+
+`PublicCivilLiability.lean` recorta o art. 37, § 6º. O enquadramento exige
+pessoa jurídica de direito público ou de direito privado prestadora de serviço
+público, atuação do agente nessa qualidade, dano a terceiro, nexo juridicamente
+suficiente, regime objetivo aplicável e ausência de excludente extintiva,
+todos qualificados externamente. A responsabilidade objetiva da entidade não
+exige demonstração de dolo/culpa do agente. Isso não transforma todo dano em
+responsabilidade, presume nexo ou resolve todos os regimes de omissão, risco
+integral, concorrência causal ou atividade jurisdicional.
+
+Usuário e não usuário não são diferenciados como barreira nessa rota, conforme
+o [Tema 130 do STF](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=130).
+A ação inicial qualificada dirige-se à identidade da pessoa jurídica
+responsável, não ao agente individual nem a outra entidade, conforme o
+[Tema 940 do STF](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940).
+A identidade do agente é separada da da entidade. O regresso exige dolo ou
+culpa estabelecidos e demais condições legais/adjudicação certificados.
+Ausência de dolo/culpa estabelecidos não prova inocência e não impede, por si,
+a obrigação objetiva da entidade. Legitimidade, procedimento e pressupostos
+integrais das ações ainda não são formalizados.
+
+O histórico indutivo trata de um caso, uma entidade, um agente e valores
+inteiros já fixados e exigíveis. Pagamentos parciais somam-se até a condenação;
+regressos parciais somam-se até o desembolso da entidade e a parcela do dano
+atribuída ao agente. Essas são guardas contábeis explícitas para o principal
+indenizatório do caso, não uma formalização integral da execução. A prova por
+indução vale para qualquer quantidade de passos e preserva os três limites,
+impedindo que pagamentos sucessivos contornem o saldo. Outra prova mostra
+que todo histórico com recuperação positiva tem dolo/culpa estabelecidos;
+sem isso, o total recuperado do agente permanece zero mesmo quando a entidade
+paga a vítima. Juros, correção, despesas, vários responsáveis, recursos,
+acordos, prescrição e outras fontes de recuperação ficam pendentes.

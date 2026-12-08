@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 43,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 416,
-  "lean_scenarios": 1003,
+  "authored_named_theorems": 427,
+  "lean_scenarios": 1030,
   "articles": [
     {
       "section": "permanent",
@@ -823,10 +823,11 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos",
         "modules": [
           "PublicRecruitment",
-          "PublicAccumulation"
+          "PublicAccumulation",
+          "PublicCivilLiability"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -846,7 +847,18 @@
           "permitted_category_does_not_replace_schedule_compatibility",
           "valid_accumulation_respects_each_bond_ceiling",
           "ordinary_rpps_retirement_plus_nonaccumulable_public_pay_blocked",
-          "general_regime_retirement_not_automatically_under_paragraph10_bar"
+          "general_regime_retirement_not_automatically_under_paragraph10_bar",
+          "entity_objective_liability_does_not_require_agent_fault_established",
+          "public_service_nonuser_not_excluded_from_objective_liability",
+          "public_entity_status_does_not_replace_causal_connection",
+          "private_person_without_public_service_qualification_not_in_paragraph6_route",
+          "initial_public_damage_action_not_directed_to_individual_agent",
+          "objective_entity_liability_does_not_establish_agent_recourse",
+          "public_liability_recovery_history_preserves_financial_bounds",
+          "public_damage_ledger_cannot_overpay_fixed_victim_award",
+          "agent_recovery_cannot_exceed_entity_damage_payments",
+          "positive_agent_recovery_requires_established_fault",
+          "no_established_agent_fault_keeps_recovery_zero"
         ]
       }
     },
