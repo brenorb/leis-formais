@@ -36,3 +36,4 @@ import Leis.Constitution.LegislativeCompetence
 import Leis.Constitution.UnionMaterialCompetence
 import Leis.Constitution.ConcurrentCompetence
 import Leis.Constitution.FederalInterventionGrounds
+import Leis.Constitution.FederalInterventionProcedure

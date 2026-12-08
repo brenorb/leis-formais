@@ -919,3 +919,43 @@ inventa Constituição Estadual para Território nem cria tribunal ou competênc
 judicial por enumeração. As configurações de Territórios são abstratas; a
 organização legal aplicável exige certificação própria. O fundamento material
 isolado não constitui decreto nem comprova o procedimento constitucional.
+
+## Decreto e controle da intervenção federal
+
+`FederalInterventionProcedure.lean` acrescenta recortes do art. 36 e do art.
+84 X para a União. Solicitação do Legislativo/Executivo deve corresponder ao
+Poder coacto ou impedido. Restauração do livre exercício do Judiciário exige
+requisição do STF. Execução de ordem/decisão admite STF, STJ ou TSE, com
+competência e efetividade da requisição certificadas. Princípios sensíveis e
+recusa de executar lei federal exigem representação do PGR provida pelo STF;
+mero ajuizamento não basta. O ramo territorial do art. 35 IV depende de
+provimento competente juridicamente qualificado, sem criar jurisdição por enumeração.
+
+A emissão deve ser pela Presidência, abrangendo substituto constitucional
+regular, com amplitude, prazo e condições de execução especificados. Nomeação
+de interventor é condicional ao cabimento certificado. O resultado positivo
+verifica apenas estas condições e as de submissão: não estabelece adequação
+integral, proporcionalidade, consultas a Conselhos, votação de aprovação,
+validade indefinida ou execução lícita de qualquer medida.
+
+O prazo de 24 horas corre da edição do decreto para **submissão** à apreciação,
+não para concluir votação parlamentar. Se necessária essa apreciação e o
+Congresso não estiver funcionando, há também convocação extraordinária no
+mesmo prazo. O tipo de relógio é de horas, sem conversão em dias úteis.
+
+A alternativa limitada do § 3º exige fundamento do art. 34 VI/VII ou do art.
+35 IV, suficiência certificada da suspensão para restabelecer a normalidade e
+decreto limitado ao ato. Nesse ramo é dispensada a apreciação; fora dele,
+o verificador exige submissão. A suficiência também impõe a limitação da medida,
+que não é sanada por submetê-la ao Congresso. Essa leitura dos ramos é exposta
+na [explicação institucional do STF](https://noticias.stf.jus.br/postsnoticias/lei-sobre-representacao-interventiva-no-stf-esta-em-vigor/).
+Não se deduz dispensa de controle de qualquer requisição judicial: o art. 34
+IV, por exemplo, tem gatilho judicial próprio e não está listado no § 3º.
+
+O § 4º exige retorno das autoridades afastadas quando cessam os motivos, salvo
+impedimento legal certificado. Isso não julga outros fundamentos de afastamento.
+Permanecem pendentes o rito integral da representação, a Lei 12.562/2011,
+seus quóruns e o relógio legal de quinze dias, distintos das 24 horas do
+decreto; também os demais controles políticos/judiciais, juízo de necessidade,
+forma de cessação e execução concreta. As certificações não são inferidas de
+relatos e os cenários não descrevem uma intervenção real.

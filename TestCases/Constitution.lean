@@ -23,6 +23,7 @@ import TestCases.LegislativeCompetence
 import TestCases.UnionMaterialCompetence
 import TestCases.ConcurrentCompetence
 import TestCases.FederalInterventionGrounds
+import TestCases.FederalInterventionProcedure
 
 namespace Leis.Tests
 

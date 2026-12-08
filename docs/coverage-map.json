@@ -125,14 +125,19 @@
     "theorems": ["federal_district_has_state_legislative_capacity_for_art22"]
   },
   "34": {
-    "scope": "fundamentos materiais de intervenção da União em Estados/DF, com duração estrita da dívida fundada e fatos certificados; decreto e condições detalhadas pendentes",
-    "modules": ["FederalInterventionGrounds"],
-    "theorems": ["exactly_two_years_insufficient_for_art34_debt_ground", "force_majeure_blocks_state_funded_debt_ground", "art34_debt_duration_implies_art35_duration", "nonconsecutive_default_cannot_supply_state_debt_ground"]
+    "scope": "fundamentos materiais de intervenção da União em Estados/DF, duração da dívida e gatilhos de provocação; fatos, necessidade e condições detalhadas certificados",
+    "modules": ["FederalInterventionGrounds", "FederalInterventionProcedure"],
+    "theorems": ["exactly_two_years_insufficient_for_art34_debt_ground", "force_majeure_blocks_state_funded_debt_ground", "art34_debt_duration_implies_art35_duration", "nonconsecutive_default_cannot_supply_state_debt_ground", "judiciary_power_restoration_requires_STF_requisition", "filing_PGR_representation_alone_does_not_meet_art36III"]
   },
   "35": {
     "scope": "recorte federal de Municípios em Território: fundamentos e duração da dívida; não formaliza intervenção estadual nem inventa legislação territorial",
     "modules": ["FederalInterventionGrounds"],
     "theorems": ["federal_intervention_route_does_not_target_municipality_inside_state", "exactly_two_years_sufficient_for_art35_debt_duration", "force_majeure_blocks_territory_municipal_debt_ground"]
+  },
+  "36": {
+    "scope": "recorte federal de gatilhos, decreto, submissão/convocação em 24 horas, alternativa limitada do § 3º e retorno de autoridades; formação, controles e execução integral pendentes",
+    "modules": ["FederalInterventionProcedure"],
+    "theorems": ["judiciary_power_restoration_requires_STF_requisition", "filing_PGR_representation_alone_does_not_meet_art36III", "ordinary_intervention_requires_timely_congress_submission", "congress_not_functioning_requires_timely_extraordinary_convocation", "mere_judicial_requisition_not_always_a_limited_suspension_case", "submission_after_twenty_four_hours_not_timely", "ceased_reasons_require_return_absent_legal_impediment"]
   },
   "47": {
     "scope": "caput: quórum de presença e maioria de votos em votação binária",
@@ -193,5 +198,10 @@
     "scope": "maioria absoluta na lei complementar",
     "modules": ["Quorum", "Voting"],
     "theorems": ["absoluteMajority_iff_minimum", "complementary_has_attendance", "complementary_implies_ordinary"]
+  },
+  "84": {
+    "scope": "X: competência presidencial para emitir decreto de intervenção no recorte dos arts. 34–36; demais incisos e condições de execução pendentes",
+    "modules": ["FederalInterventionProcedure"],
+    "theorems": ["federal_intervention_decree_requires_presidential_authority"]
   }
 }

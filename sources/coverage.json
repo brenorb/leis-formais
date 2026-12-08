@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 39,
+  "partially_modeled_articles": 41,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 385,
-  "lean_scenarios": 922,
+  "authored_named_theorems": 393,
+  "lean_scenarios": 942,
   "articles": [
     {
       "section": "permanent",
@@ -758,15 +758,18 @@
       "end_line": 1072,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "fundamentos materiais de intervenção da União em Estados/DF, com duração estrita da dívida fundada e fatos certificados; decreto e condições detalhadas pendentes",
+        "scope": "fundamentos materiais de intervenção da União em Estados/DF, duração da dívida e gatilhos de provocação; fatos, necessidade e condições detalhadas certificados",
         "modules": [
-          "FederalInterventionGrounds"
+          "FederalInterventionGrounds",
+          "FederalInterventionProcedure"
         ],
         "theorems": [
           "exactly_two_years_insufficient_for_art34_debt_ground",
           "force_majeure_blocks_state_funded_debt_ground",
           "art34_debt_duration_implies_art35_duration",
-          "nonconsecutive_default_cannot_supply_state_debt_ground"
+          "nonconsecutive_default_cannot_supply_state_debt_ground",
+          "judiciary_power_restoration_requires_STF_requisition",
+          "filing_PGR_representation_alone_does_not_meet_art36III"
         ]
       }
     },
@@ -795,8 +798,22 @@
       "number": "36",
       "start_line": 1083,
       "end_line": 1100,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "recorte federal de gatilhos, decreto, submissão/convocação em 24 horas, alternativa limitada do § 3º e retorno de autoridades; formação, controles e execução integral pendentes",
+        "modules": [
+          "FederalInterventionProcedure"
+        ],
+        "theorems": [
+          "judiciary_power_restoration_requires_STF_requisition",
+          "filing_PGR_representation_alone_does_not_meet_art36III",
+          "ordinary_intervention_requires_timely_congress_submission",
+          "congress_not_functioning_requires_timely_extraordinary_convocation",
+          "mere_judicial_requisition_not_always_a_limited_suspension_case",
+          "submission_after_twenty_four_hours_not_timely",
+          "ceased_reasons_require_return_absent_legal_impediment"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -1376,8 +1393,16 @@
       "number": "84",
       "start_line": 1965,
       "end_line": 2028,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "X: competência presidencial para emitir decreto de intervenção no recorte dos arts. 34–36; demais incisos e condições de execução pendentes",
+        "modules": [
+          "FederalInterventionProcedure"
+        ],
+        "theorems": [
+          "federal_intervention_decree_requires_presidential_authority"
+        ]
+      }
     },
     {
       "section": "permanent",
