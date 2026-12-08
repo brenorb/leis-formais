@@ -16,7 +16,7 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 60, § 5º | `amendmentResubmissionAllowed` | Mesma matéria rejeitada/prejudicada não retorna na mesma sessão | Identidade material e identidade da sessão são entradas |
 | Art. 59 | `LegislativeInstrument` | Enumeração completa das sete espécies | Sem relações de validade ou hierarquia entre instrumentos |
 | Art. 61, caput e § 2º | `GeneralLawInitiator`, `PopularInitiative` | Cinco Estados distintos, 1% nacional e 0,3% local; insuficiência bloqueia | Reservas de iniciativa do § 1º e validação de assinaturas ainda pendentes |
-| Art. 64, caput | `requiredStartingHouse` | Iniciativa presidencial inicia na Câmara | Regras de urgência ainda pendentes |
+| Art. 64 | `requiredStartingHouse`, `presidentialUrgencyBlocksAgenda` | Iniciativa presidencial inicia na Câmara; 45 dias por Casa, ressalva para códigos e itens com prazo constitucional; dez dias para emendas do Senado | Contagem certificada; a janela de dez dias usa dias corridos e não interpreta regras regimentais de recesso |
 | Art. 65 | `reviewOutcome`, `House.other` | Casa revisora distinta; rejeição arquiva e emenda devolve | Ainda sem histórico completo de tramitação nem comparação de textos |
 | Art. 67 | `rejectedBillResubmissionAllowed` | Reapresentação na mesma sessão exige maioria absoluta em uma das Casas | Identidade material é entrada; contagens de apoio devem ser certificadas |
 | Art. 66, §§ 1º–3º | `vetoTimely`, `tacitSanction`, `PartialVetoTarget` | Silêncio após o prazo implica sanção no modelo; não cabe veto de palavras nem frações de unidades | Índices de dias úteis certificados, sem calendário; fundamentos materiais e comunicação não integram máquina de tramitação |
@@ -24,6 +24,8 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 62, caput e § 1º | `MPSubject`, `mpIssuanceMeetsModeledConditions` | Urgência e relevância necessárias; matérias vedadas bloqueiam; exceção de crédito extraordinário exige certificação | Outras vedações constitucionais, avaliação material dos pressupostos e jurisprudência ainda pendentes |
 | Art. 62, §§ 3º, 4º, 7º e 12 | `NonRecessDayIndex`, `mpOperationalStatus` | Recesso suspende relógio; período inicial e única extensão; § 12 impede expiração automática no modelo | Fase processual é certificada; não há rastreamento do histórico de conversão ou sanção |
 | Art. 62, §§ 10 e 11 | `mpReissuanceAllowed`, `relationsPreservedByMP` | Reedição bloqueada na mesma sessão; preservação só para atos durante vigência sem decreto após prazo | Identidade material e regime do decreto são entradas; §§ 2º, 5º, 6º e 9º pendentes |
+| Art. 63 | `expenditureAmendmentAllowedUnderArt63` | Aumento de despesa administrativa é vedado; iniciativa presidencial exige exceção orçamentária | Enquadramento da matéria e exceção do art. 166 são certificados externamente |
+| Art. 68 | `delegationMeetsModeledConditions`, `delegatedReviewConforms` | Matérias vedadas, resolução com conteúdo e termos, revisão em votação única sem emendas | Não representa edição, assinatura, publicação ou controle judicial da lei delegada |
 
 `amendmentPasses` reúne as condições modeladas de admissibilidade e votação.
 Seu nome não declara validade constitucional integral nem promulgação. É

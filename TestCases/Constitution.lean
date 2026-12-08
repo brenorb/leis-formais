@@ -154,4 +154,25 @@ example : relationsPreservedByMP ⟨61⟩ false true := by decide
 example : ¬ relationsPreservedByMP ⟨61⟩ true true := by decide
 example : ¬ relationsPreservedByMP ⟨61⟩ false false := by decide
 
+example : ¬ expenditureAmendmentAllowedUnderArt63 .presidentExclusiveInitiative true false := by decide
+example : expenditureAmendmentAllowedUnderArt63 .presidentExclusiveInitiative true true := by decide
+example : ¬ expenditureAmendmentAllowedUnderArt63
+    .administrativeServicesOfConstitutionalBodies true true := by decide
+example : expenditureAmendmentAllowedUnderArt63
+    .administrativeServicesOfConstitutionalBodies false false := by decide
+example : ¬ presidentialUrgencyBlocksAgenda true true false ⟨45⟩ false false := by decide
+example : presidentialUrgencyBlocksAgenda true true false ⟨46⟩ false false := by decide
+example : ¬ presidentialUrgencyBlocksAgenda true true true ⟨46⟩ false false := by decide
+example : ¬ presidentialUrgencyBlocksAgenda true true false ⟨46⟩ false true := by decide
+example : senateAmendmentsWithinUrgencyWindow ⟨10⟩ := by decide
+example : ¬ senateAmendmentsWithinUrgencyWindow ⟨11⟩ := by decide
+
+def delegationResolution : DelegationResolution := ⟨true, true, true, true⟩
+example : delegationMeetsModeledConditions true .other delegationResolution := by decide
+example : ¬ delegationMeetsModeledConditions true .complementaryLaw delegationResolution := by decide
+example : ¬ delegationMeetsModeledConditions false .other delegationResolution := by decide
+example : delegatedReviewConforms delegationResolution 1 0 := by decide
+example : ¬ delegatedReviewConforms delegationResolution 1 1 := by decide
+example : ¬ delegatedReviewConforms delegationResolution 2 0 := by decide
+
 end Leis.Tests
