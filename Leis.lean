@@ -34,3 +34,4 @@ import Leis.Constitution.FederativeOrganization
 import Leis.Constitution.UnionAssets
 import Leis.Constitution.LegislativeCompetence
 import Leis.Constitution.UnionMaterialCompetence
+import Leis.Constitution.ConcurrentCompetence

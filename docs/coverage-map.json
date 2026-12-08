@@ -109,6 +109,16 @@
     "modules": ["LegislativeCompetence", "Voting"],
     "theorems": ["art22_matter_maps_to_constitutional_clause", "ordinary_law_cannot_supply_art22_delegation_authority", "failed_senate_complementary_vote_blocks_art22_authorization", "art22_authorization_requires_specific_question", "unlisted_question_cannot_use_art22_authorization", "municipality_cannot_use_art22_state_authorization_route", "art22_authorization_votes_have_attendance"]
   },
+  "23": {
+    "scope": "vocabulário da competência material comum e requisitos abstratos do marco de cooperação; repartição operacional e legislação complementar pendentes",
+    "modules": ["ConcurrentCompetence"],
+    "theorems": ["common_municipal_task_does_not_supply_art22_state_authorization_capacity", "absence_of_cooperation_framework_does_not_remove_common_competence"]
+  },
+  "24": {
+    "scope": "vias federal geral, regional suplementar e plena; efeito temporal por disposição de lei regional originalmente válida, preservando texto e existência formal; conflitos e enquadramento certificados",
+    "modules": ["ConcurrentCompetence"],
+    "theorems": ["full_regional_route_requires_absence_of_federal_general_law", "federal_concurrent_route_cannot_be_only_particular_norms", "concurrent_suspension_evaluation_preserves_law_text", "concurrent_suspension_does_not_revoke_formal_existence", "suspended_concurrent_provision_must_be_certified_contrary", "qualified_state_provision_effective_before_federal_supervenience", "compatible_state_provision_remains_effective_at_federal_start", "conflicting_state_provision_suspended_at_federal_start"]
+  },
   "32": {
     "scope": "§ 1º: capacidade legislativa estadual do DF para a via de autorização do art. 22; demais competências e dispositivos pendentes",
     "modules": ["LegislativeCompetence"],

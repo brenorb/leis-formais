@@ -848,3 +848,42 @@ responsáveis, limites e valores não são calculados pelo modelo. O XXVI separa
 organização, fiscalização e condições legais da proteção/tratamento de dados.
 Competência regulatória, organização administrativa e regime integral da LGPD
 continuam pendentes, assim como os demais incisos do art. 21.
+
+## Competência comum, concorrente e superveniência federal
+
+`ConcurrentCompetence.lean` acrescenta recortes dos arts. 23 e 24. O vocabulário
+do art. 23 atribui competência material comum aos quatro tipos de ente, sem
+exigir execução pessoal de todo ato por todos eles. A competência não desaparece
+por falta de marco de cooperação, nem se converte automaticamente na autorização
+legislativa do art. 22. Distribuição concreta de atribuições, processos e
+responsabilidade por omissões ainda depende de legislação e enquadramento.
+O marco de cooperação exige regras por leis complementares aplicáveis e
+objetivos de equilíbrio do desenvolvimento e bem-estar; os objetivos não são
+afirmações de resultados alcançados.
+
+No art. 24, a via federal exige normas gerais qualificadas; Estados e DF têm
+vias próprias de suplementação e de competência plena para peculiaridades,
+esta quando inexiste lei federal sobre normas gerais. O modelo não exige
+autorização de LC federal do art. 22 para essas vias concorrentes. Municípios
+ficam fora da via do caput do art. 24, sem negar suas competências locais e
+suplementares por outros dispositivos. Classificação material e caráter geral
+ou suplementar são certificados, sem decidir o enquadramento por palavras
+isoladas. A distinção entre as vias é discutida pelo
+[STF](https://www.stf.jus.br/arquivo/informativo/documento/informativo418.htm).
+
+O caso temporal do § 4º parte de lei regional originalmente válida no âmbito
+do § 3º e norma geral federal superveniente qualificada. Cada disposição tem
+identidade sem duplicação, eficácia por outros fundamentos e conflito
+certificados. O cálculo permite parte conflitante suspensa e parte compatível
+eficaz no mesmo texto; são provadas a preservação do texto e da existência
+formal pela operação, a ausência de antecipação do efeito federal e a condição
+de conflito de toda disposição suspensa. Não há revogação produzida por esse
+cálculo. Os marcos são efeitos jurídicos certificados, com início regional
+anterior ao efeito federal; não são automaticamente datas de publicação.
+
+O modelo não convalida uma lei originalmente inválida e encaminha casos sem
+certificação para outra avaliação. Outras causas de invalidade, revogação,
+alterações do texto, normas federais anteriores e restauração de eficácia após
+cessação do conflito federal não são resolvidas por este cenário. O cálculo
+pressupõe que as certificações continuem pertinentes ao instante avaliado.
+Leis regionais próprias não são importadas; os cenários são abstratos.

@@ -21,6 +21,7 @@ import TestCases.FederativeOrganization
 import TestCases.UnionAssets
 import TestCases.LegislativeCompetence
 import TestCases.UnionMaterialCompetence
+import TestCases.ConcurrentCompetence
 
 namespace Leis.Tests
 

@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 35,
+  "partially_modeled_articles": 37,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 368,
-  "lean_scenarios": 887,
+  "authored_named_theorems": 378,
+  "lean_scenarios": 906,
   "articles": [
     {
       "section": "permanent",
@@ -616,8 +616,17 @@
       "number": "23",
       "start_line": 763,
       "end_line": 790,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "vocabulário da competência material comum e requisitos abstratos do marco de cooperação; repartição operacional e legislação complementar pendentes",
+        "modules": [
+          "ConcurrentCompetence"
+        ],
+        "theorems": [
+          "common_municipal_task_does_not_supply_art22_state_authorization_capacity",
+          "absence_of_cooperation_framework_does_not_remove_common_competence"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -625,8 +634,23 @@
       "number": "24",
       "start_line": 791,
       "end_line": 832,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "vias federal geral, regional suplementar e plena; efeito temporal por disposição de lei regional originalmente válida, preservando texto e existência formal; conflitos e enquadramento certificados",
+        "modules": [
+          "ConcurrentCompetence"
+        ],
+        "theorems": [
+          "full_regional_route_requires_absence_of_federal_general_law",
+          "federal_concurrent_route_cannot_be_only_particular_norms",
+          "concurrent_suspension_evaluation_preserves_law_text",
+          "concurrent_suspension_does_not_revoke_formal_existence",
+          "suspended_concurrent_provision_must_be_certified_contrary",
+          "qualified_state_provision_effective_before_federal_supervenience",
+          "compatible_state_provision_remains_effective_at_federal_start",
+          "conflicting_state_provision_suspended_at_federal_start"
+        ]
+      }
     },
     {
       "section": "permanent",
