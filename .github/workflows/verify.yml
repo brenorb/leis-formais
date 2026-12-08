@@ -11,6 +11,8 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      LEAN_NUM_THREADS: 1
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Conferir identidade e importação do snapshot
@@ -30,7 +32,7 @@ jobs:
       - name: Reconferir os módulos compilados com leanchecker
         run: |
           ulimit -s 65536
-          lake env leanchecker Leis TestCases.Constitution Verification Audit
+          lake env leanchecker -v Leis TestCases.Constitution Verification Audit
       - name: Executar cenários verificados
         run: lake exe verification
       - name: Testar rejeição de provas incompletas e axiomas adicionais
