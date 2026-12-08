@@ -615,3 +615,31 @@ O XXXII exige promoção estatal da defesa do consumidor sob forma legal
 certificada. A mera previsão de forma legal não comprova atuação do Estado.
 Relação de consumo, vulnerabilidade, deveres de fornecedores, sanções e
 procedimentos do CDC ainda não recebem semântica deste módulo.
+
+## Segurança jurídica e separação de estabelecimentos penais
+
+`LegalCertaintyCustody.lean` acrescenta recortes dos incisos XXXVI e XLVIII.
+Direito adquirido, ato jurídico perfeito e coisa julgada são categorias próprias.
+A constituição da posição, a proteção contra a lei nova e a existência de
+prejuízo são certificadas juridicamente; não são deduzidas da mera pretensão
+de uma parte. A preservação de um direito não compensa prejuízo a outra posição
+protegida. Expectativa, coisa julgada rescindida ou controvérsia sobre direito
+adquirido não são automaticamente classificadas como posições protegidas.
+Regras de transição, determinação temporal, ações rescisórias e demais limites
+continuam pendentes. A falta de proteção confirmada pelo predicado não decide
+a validade global de uma aplicação legislativa.
+
+O cadastro de alocações penais recebe grupos de separação por natureza do
+delito, idade e sexo e identificadores de estabelecimentos juridicamente
+qualificados. Uma idade diferente não implica, por si só, grupo diferente.
+O certificado deve refletir as exigências constitucionais e legais pertinentes;
+não se podem escolher grupos iguais apenas para obter aprovação do verificador.
+O identificador de estabelecimento também não é simples endereço de prédio.
+
+A avaliação verifica todos os pares de alocações. São provadas a preservação
+da conformidade ao remover alocações e a condição exata para acrescentar uma:
+classificação certificada, conformidade anterior e separação de todos os grupos
+incompatíveis. Pessoas do mesmo grupo podem ser alocadas em unidades diferentes.
+As provas não classificam pessoas, nem decidem identidade de gênero, adequação
+de instalações, lotação, regime de cumprimento ou todas as normas da execução
+penal. Esses enquadramentos e a jurisprudência específica permanecem externos.

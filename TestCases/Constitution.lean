@@ -15,6 +15,7 @@ import TestCases.PropertyGuarantees
 import TestCases.FundamentalFreedoms
 import TestCases.InformationPrivacy
 import TestCases.CreativeEconomicRights
+import TestCases.LegalCertaintyCustody
 
 namespace Leis.Tests
 

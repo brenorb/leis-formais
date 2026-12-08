@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 28,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 316,
-  "lean_scenarios": 764,
+  "authored_named_theorems": 323,
+  "lean_scenarios": 777,
   "articles": [
     {
       "section": "permanent",
@@ -91,7 +91,7 @@
       "end_line": 282,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto; XXII–XXVI e XXX–XXXI: propriedade, desapropriação geral, requisição, pequena propriedade rural e sucessão; II–III, VI–IX, XIII, XV, XVII–XVIII e XX: liberdades individuais e associativas; IV–V, X, XII, XIV, XXXIII–XXXIV e LXXIX: expressão, informação, privacidade e dados; XXVII–XXIX e XXXII: direitos autorais, propriedade industrial e consumidor",
+        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto; XXII–XXVI e XXX–XXXI: propriedade, desapropriação geral, requisição, pequena propriedade rural e sucessão; II–III, VI–IX, XIII, XV, XVII–XVIII e XX: liberdades individuais e associativas; IV–V, X, XII, XIV, XXXIII–XXXIV e LXXIX: expressão, informação, privacidade e dados; XXVII–XXIX e XXXII: direitos autorais, propriedade industrial e consumidor; XXXVI e XLVIII: segurança jurídica e cadastro de separação penal",
         "modules": [
           "FundamentalRights",
           "ConstitutionalRemedies",
@@ -102,7 +102,8 @@
           "PropertyGuarantees",
           "FundamentalFreedoms",
           "InformationPrivacy",
-          "CreativeEconomicRights"
+          "CreativeEconomicRights",
+          "LegalCertaintyCustody"
         ],
         "theorems": [
           "judicial_entry_alone_requires_daytime",
@@ -209,7 +210,13 @@
           "industrial_policy_cannot_omit_social_interest",
           "unlimited_industrial_invention_privilege_fails_temporary_requirement",
           "industrial_invention_temporary_privilege_has_finite_end",
-          "legal_form_alone_does_not_replace_state_consumer_defense_promotion"
+          "legal_form_alone_does_not_replace_state_consumer_defense_promotion",
+          "protected_position_cannot_be_prejudiced_by_new_law",
+          "one_protected_position_cannot_compensate_harm_to_another",
+          "legal_certainty_checks_accumulate",
+          "incompatible_penal_groups_require_distinct_establishments",
+          "removing_penal_placements_preserves_separation",
+          "adding_penal_placement_requires_compatibility_with_existing_roster"
         ]
       }
     },
