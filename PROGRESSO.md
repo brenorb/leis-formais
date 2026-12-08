@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 12 / 424 |
+| Artigos com algum modelo semântico parcial | 13 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 62 |
-| Cenários Lean positivos e negativos | 84 |
+| Teoremas nomeados escritos nos módulos semânticos | 77 |
+| Cenários Lean positivos e negativos | 104 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -25,6 +25,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 
 | Artigo permanente | Recorte modelado | Provas |
 | --- | --- | --- |
+| 5 | incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais | [`judicial_entry_alone_requires_daytime`](Leis/Constitution/FundamentalRights.lean#L32); [`unconsented_entry_without_any_exception_blocked`](Leis/Constitution/FundamentalRights.lean#L41); [`armed_meeting_not_covered_by_XVI`](Leis/Constitution/FundamentalRights.lean#L63); [`provisional_decision_cannot_dissolve`](Leis/Constitution/FundamentalRights.lean#L92); [`later_definition_cannot_create_crime`](Leis/Constitution/FundamentalRights.lean#L111); [`harmful_retroactivity_blocked`](Leis/Constitution/FundamentalRights.lean#L131); [`war_does_not_allow_cruel_penalty`](Leis/Constitution/FundamentalRights.lean#L163) |
 | 47 | caput: quórum de presença e maioria de votos em votação binária | [`no_ordinary_without_attendance`](Leis/Constitution/Voting.lean#L53); [`tied_vote_not_ordinary`](Leis/Constitution/Voting.lean#L58) |
 | 59 | incisos I–VII: sete espécies normativas | [`legislative_instruments_complete`](Leis/Constitution/Legislation.lean#L27); [`seven_legislative_instruments`](Leis/Constitution/Legislation.lean#L31) |
 | 60 | iniciativa e condições modeladas dos §§ 1º–5º; promulgação como tipo | [`amendment_all_rounds_have_attendance`](Leis/Constitution/Amendment.lean#L139); [`intervention_blocks_amendment`](Leis/Constitution/Amendment.lean#L151); [`defense_blocks_amendment`](Leis/Constitution/Amendment.lean#L160); [`siege_blocks_amendment`](Leis/Constitution/Amendment.lean#L169); [`protected_separation_blocks`](Leis/Constitution/Amendment.lean#L178); [`no_same_session_resubmission`](Leis/Constitution/Amendment.lean#L184) |
@@ -48,7 +49,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 2 | [linha 27](sources/constituicao.md#L27) | texto |
 | CF | 3 | [linha 29](sources/constituicao.md#L29) | texto |
 | CF | 4 | [linha 39](sources/constituicao.md#L39) | texto |
-| CF | 5 | [linha 67](sources/constituicao.md#L67) | texto |
+| CF | 5 | [linha 67](sources/constituicao.md#L67) | parcial |
 | CF | 6 | [linha 285](sources/constituicao.md#L285) | texto |
 | CF | 7 | [linha 289](sources/constituicao.md#L289) | texto |
 | CF | 8 | [linha 369](sources/constituicao.md#L369) | texto |

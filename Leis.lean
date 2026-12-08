@@ -6,3 +6,4 @@ import Leis.Constitution.Legislation
 import Leis.Constitution.Sanction
 import Leis.Constitution.ProvisionalMeasure
 import Leis.Constitution.LegislativeConstraints
+import Leis.Constitution.FundamentalRights

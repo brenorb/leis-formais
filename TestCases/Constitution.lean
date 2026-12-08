@@ -175,4 +175,25 @@ example : delegatedReviewConforms delegationResolution 1 0 := by decide
 example : ¬ delegatedReviewConforms delegationResolution 1 1 := by decide
 example : ¬ delegatedReviewConforms delegationResolution 2 0 := by decide
 
+example : ¬ (HomeEntryContext.mk false false false false false true).meetsArt5XI := by decide
+example : (HomeEntryContext.mk false false false false true true).meetsArt5XI := by decide
+example : (HomeEntryContext.mk false true false false false false).meetsArt5XI := by decide
+example : (HomeEntryContext.mk false false true false false false).meetsArt5XI := by decide
+example : (HomeEntryContext.mk true false false false false false).meetsArt5XI := by decide
+example : (MeetingContext.mk true true true false true).meetsArt5XVI := by decide
+example : ¬ (MeetingContext.mk true true true true true).meetsArt5XVI := by decide
+example : ¬ (MeetingContext.mk true false true false true).meetsArt5XVI := by decide
+example : associationRestrictionMeetsArt5XIX .activitySuspension true false := by decide
+example : ¬ associationRestrictionMeetsArt5XIX .compulsoryDissolution true false := by decide
+example : associationRestrictionMeetsArt5XIX .compulsoryDissolution true true := by decide
+example : criminalLegalityMeetsArt5XXXIX 100 90 95 := by decide
+example : ¬ criminalLegalityMeetsArt5XXXIX 100 101 95 := by decide
+example : ¬ criminalLegalityMeetsArt5XXXIX 100 90 101 := by decide
+example : ¬ penalTemporalApplicationMeetsArt5XL 100 101 false := by decide
+example : penalTemporalApplicationMeetsArt5XL 100 101 true := by decide
+example : ¬ penaltyKindMeetsArt5XLVII .death false := by decide
+example : penaltyKindMeetsArt5XLVII .death true := by decide
+example : ¬ penaltyKindMeetsArt5XLVII .cruel true := by decide
+example : ¬ penaltyKindMeetsArt5XLVII .perpetual true := by decide
+
 end Leis.Tests

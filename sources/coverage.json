@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 12,
+  "partially_modeled_articles": 13,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 62,
-  "lean_scenarios": 84,
+  "authored_named_theorems": 77,
+  "lean_scenarios": 104,
   "articles": [
     {
       "section": "permanent",
@@ -48,8 +48,22 @@
       "number": "5",
       "start_line": 67,
       "end_line": 282,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais",
+        "modules": [
+          "FundamentalRights"
+        ],
+        "theorems": [
+          "judicial_entry_alone_requires_daytime",
+          "unconsented_entry_without_any_exception_blocked",
+          "armed_meeting_not_covered_by_XVI",
+          "provisional_decision_cannot_dissolve",
+          "later_definition_cannot_create_crime",
+          "harmful_retroactivity_blocked",
+          "war_does_not_allow_cruel_penalty"
+        ]
+      }
     },
     {
       "section": "permanent",

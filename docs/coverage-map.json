@@ -1,4 +1,9 @@
 {
+  "5": {
+    "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais",
+    "modules": ["FundamentalRights"],
+    "theorems": ["judicial_entry_alone_requires_daytime", "unconsented_entry_without_any_exception_blocked", "armed_meeting_not_covered_by_XVI", "provisional_decision_cannot_dissolve", "later_definition_cannot_create_crime", "harmful_retroactivity_blocked", "war_does_not_allow_cruel_penalty"]
+  },
   "47": {
     "scope": "caput: quórum de presença e maioria de votos em votação binária",
     "modules": ["Voting"],

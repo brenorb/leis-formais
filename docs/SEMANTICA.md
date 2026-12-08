@@ -6,6 +6,10 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 
 | Dispositivo | Representação | Propriedades verificadas | Limites |
 | --- | --- | --- | --- |
+| Art. 5º, XI e XVI | `HomeEntryContext`, `MeetingContext` | Ordem judicial isolada exige dia; socorro é exceção independente; reunião armada ou que frustre anterior não satisfaz o inciso | Consentimento válido, flagrante, socorro, aviso e demais fatos são certificados; jurisprudência não modelada |
+| Art. 5º, XIX | `associationRestrictionMeetsArt5XIX` | Dissolução compulsória exige decisão final; suspensão exige decisão judicial | Verifica só essas condições, sem procedimento processual |
+| Art. 5º, XXXIX e XL | `criminalLegalityMeetsArt5XXXIX`, `penalTemporalApplicationMeetsArt5XL` | Lei posterior prejudicial não retroage; definição e pena exigem anterioridade; retroatividade benéfica admitida | Tempos são instantes de vigência certificados; benefício ao réu é classificação externa |
+| Art. 5º, XLVII | `penaltyKindMeetsArt5XLVII` | Guerra declarada só excepciona a pena de morte; penas cruéis e perpétuas continuam vedadas | Exceção exige certificação do art. 84 XIX; espécie “other” não significa validade integral da pena |
 | Art. 47 | `Ballot`, `ordinaryApproved` | Sem maioria absoluta de presentes não há aprovação; empate não aprova | Votação binária; abstenções fora dos votos válidos; sem desempate regimental; regra geral condicionada à ausência de regra especial |
 | Art. 69 | `complementaryApproved` | Aprovação exige mais da metade dos membros; implica presença suficiente e maioria simples | Não representa por si só todo o procedimento de lei complementar |
 | Art. 60, I–III | `AmendmentInitiative`, `initiativeValid` | Limites de um terço em cada Casa; mais da metade das Assembleias | Contagens parlamentares pressupõem subscritores distintos; Assembleias têm identificadores distintos e certificação explícita de maioria relativa |
