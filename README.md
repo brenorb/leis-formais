@@ -66,9 +66,11 @@ As referências complementares em `sources/support/manifest.json` usam o mesmo
 commit e têm hashes próprios. Incluem as ECs 103/2019 e 135/2024, com transições
 de vantagens e parcelas indenizatórias, e a Súmula Vinculante 37. Preservar uma
 referência integral não significa formalizar integralmente seu conteúdo. O
-registro da SV 37 na fonte contém metadados de histórico que não são usados
-para inferir datas de julgamento, aprovação ou vigência; seu enunciado é
-conferido separadamente na fonte oficial ao desenvolver o modelo.
+acervo complementar preserva também a Lei de Greve, a Lei de Improbidade e
+sua reforma de 2021, com os Temas 531, 541, 666, 897, 899 e 1199 do STF.
+Os metadados de histórico dos precedentes não são usados para inferir datas
+de julgamento, aprovação ou vigência; os enunciados são conferidos
+separadamente na fonte oficial ao desenvolver os modelos.
 
 ## Verificação contínua
 

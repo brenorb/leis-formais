@@ -103,6 +103,87 @@
       "bytes": 85143,
       "encoding": "utf-8",
       "purpose": "Art. 39 § 9º e art. 13 da EC 103/2019: vedação de incorporação de vantagens temporárias e proteção temporal; reforma previdenciária integral ainda não formalizada."
+    },
+    {
+      "local_path": "lei-7783-1989-06-28.md",
+      "upstream_path": "federal/leis-ordinarias/1989/lei-7783-1989-06-28.md",
+      "git_blob_sha1": "73df30af0022580a81fe8427ff7feda5e4d9f256",
+      "sha256": "813ee72a2cb83b43e3c11f8b4ff9ca628953f0c37ad104af1716384e62697898",
+      "bytes": 9070,
+      "encoding": "utf-8",
+      "purpose": "Arts. 37 VI–VII: referência complementar de greve e seus efeitos; texto integral preservado, formalização ainda parcial."
+    },
+    {
+      "local_path": "lei-8429-1992-06-02.md",
+      "upstream_path": "federal/leis-ordinarias/1992/lei-8429-1992-06-02.md",
+      "git_blob_sha1": "919f8930e6a98e85dfc3490b617c3e9582fd4752",
+      "sha256": "ad61fce729116dd189be4d0a817dc5352508d29d505e73ca72603e32c86d8000",
+      "bytes": 62463,
+      "encoding": "utf-8",
+      "purpose": "Arts. 37 §§ 4º–5º e 15 V: referência complementar de improbidade, transições e prescrição; texto integral preservado, formalização ainda parcial."
+    },
+    {
+      "local_path": "lei-14230-2021-10-25.md",
+      "upstream_path": "federal/leis-ordinarias/2021/lei-14230-2021-10-25.md",
+      "git_blob_sha1": "970033c61c4738f50217c1ebb969891c65826345",
+      "sha256": "71d20fd69291b704274b38c5b214faf616a63174030b9687bc88dfdd4a0d1713",
+      "bytes": 45632,
+      "encoding": "utf-8",
+      "purpose": "Arts. 37 §§ 4º–5º e 15 V: referência complementar de improbidade, transições e prescrição; texto integral preservado, formalização ainda parcial."
+    },
+    {
+      "local_path": "tema-531.md",
+      "upstream_path": "jurisprudencia/stf/repercussao-geral/tema-531.md",
+      "git_blob_sha1": "b510bb17697bc1c4a2223f704a6a687c72bf3527",
+      "sha256": "21bd3e46d3edde8df5a50f959a4a2e1b935cd915fb4ca2a85d50c4d16e9477e5",
+      "bytes": 5188,
+      "encoding": "utf-8",
+      "purpose": "Arts. 37 VI–VII: referência complementar de greve e seus efeitos; texto integral preservado, formalização ainda parcial."
+    },
+    {
+      "local_path": "tema-541.md",
+      "upstream_path": "jurisprudencia/stf/repercussao-geral/tema-541.md",
+      "git_blob_sha1": "fd5d1563164dffb054ef04c8f1fccbb875f5cec2",
+      "sha256": "6275f6e16daae90f3692ef0071fc63f2b0ceab57653eccd91a8d3311f1005665",
+      "bytes": 5230,
+      "encoding": "utf-8",
+      "purpose": "Arts. 37 VI–VII: referência complementar de greve e seus efeitos; texto integral preservado, formalização ainda parcial."
+    },
+    {
+      "local_path": "tema-1199.md",
+      "upstream_path": "jurisprudencia/stf/repercussao-geral/tema-1199.md",
+      "git_blob_sha1": "8b2499fd680b36b92e3642306c83bb62481bb2e5",
+      "sha256": "45cae7a65d8f6b0a7f76763ffcd762f68ae31bb25df3e1a9ade659d97e2b0a28",
+      "bytes": 10323,
+      "encoding": "utf-8",
+      "purpose": "Arts. 37 §§ 4º–5º e 15 V: referência complementar de improbidade, transições e prescrição; texto integral preservado, formalização ainda parcial."
+    },
+    {
+      "local_path": "tema-897.md",
+      "upstream_path": "jurisprudencia/stf/repercussao-geral/tema-897.md",
+      "git_blob_sha1": "51e05b45d62bebcd28e84902b5e8525a9977f5fc",
+      "sha256": "850b1528308bf1209e991c52bdc8b209df2989c982d6b97974cd284db14b07c2",
+      "bytes": 3580,
+      "encoding": "utf-8",
+      "purpose": "Arts. 37 §§ 4º–5º e 15 V: referência complementar de improbidade, transições e prescrição; texto integral preservado, formalização ainda parcial."
+    },
+    {
+      "local_path": "tema-666.md",
+      "upstream_path": "jurisprudencia/stf/repercussao-geral/tema-666.md",
+      "git_blob_sha1": "270205af7c0e10e1e1746e31b67481c6c9666f22",
+      "sha256": "db51686b96511fc930d238241b90df436bcd8701fc247eaea330fcb12050b423",
+      "bytes": 3340,
+      "encoding": "utf-8",
+      "purpose": "Arts. 37 §§ 4º–5º e 15 V: referência complementar de improbidade, transições e prescrição; texto integral preservado, formalização ainda parcial."
+    },
+    {
+      "local_path": "tema-899.md",
+      "upstream_path": "jurisprudencia/stf/repercussao-geral/tema-899.md",
+      "git_blob_sha1": "3b912b3a6b4c09cb29938911d3876529e5fa1077",
+      "sha256": "53799841b1439fbf87a277e1ad5572a0bdc87fb69dadbc8fc58ffcd2ce33de3c",
+      "bytes": 3197,
+      "encoding": "utf-8",
+      "purpose": "Arts. 37 §§ 4º–5º e 15 V: referência complementar de improbidade, transições e prescrição; texto integral preservado, formalização ainda parcial."
     }
   ]
 }
