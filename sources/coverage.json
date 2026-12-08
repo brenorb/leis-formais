@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 46,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 492,
-  "lean_scenarios": 1294,
+  "authored_named_theorems": 497,
+  "lean_scenarios": 1311,
   "articles": [
     {
       "section": "permanent",
@@ -823,7 +823,7 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária; X, XIII–XV: reserva de lei, revisão geral com data/índice uniformes, omissão, vinculação, não cascata e irredutibilidade; XI e §§ 9º, 11–12: soma da base, exclusões indenizatórias com transição EC 135, referências e subtetos qualificados; VI–VII: associação civil, greve, segurança pública, mediação e tratamento financeiro da paralisação",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária; X, XIII–XV: reserva de lei, revisão geral com data/índice uniformes, omissão, vinculação, não cascata e irredutibilidade; XI e §§ 9º, 11–12: soma da base, exclusões indenizatórias com transição EC 135, referências e subtetos qualificados; VI–VII: associação civil, greve, segurança pública, mediação e tratamento financeiro da paralisação; VIII: reserva legal, alocação de vagas distintas e adaptações físicas qualificadas",
         "modules": [
           "PublicRecruitment",
           "PublicAccumulation",
@@ -834,7 +834,8 @@
           "AdministrativeGovernance",
           "PublicRemunerationRules",
           "PublicPayCeiling",
-          "PublicServiceCollectiveRights"
+          "PublicServiceCollectiveRights",
+          "DisabilityPublicAccess"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -915,7 +916,12 @@
           "public_security_strike_bar_does_not_remove_qualified_mediation_duty",
           "state_illegality_caused_strike_blocks_wage_deduction",
           "strike_deduction_cannot_exceed_qualified_unworked_pay",
-          "ordinary_strike_without_qualified_compensation_retains_deduction"
+          "ordinary_strike_without_qualified_compensation_retains_deduction",
+          "reserved_disability_slot_must_belong_to_calculation_unit",
+          "disability_reserved_count_cannot_exceed_qualified_total",
+          "positive_legal_reservation_minimum_cannot_be_met_by_empty_reserved_list",
+          "own_assistive_technology_does_not_waive_due_reasonable_accommodation",
+          "identical_physical_criteria_need_specific_functional_indispensability"
         ]
       }
     },

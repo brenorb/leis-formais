@@ -35,6 +35,7 @@ import TestCases.PublicRemunerationRules
 import TestCases.PublicPayCeiling
 import TestCases.PublicServicePersonnel
 import TestCases.PublicServiceCollectiveRights
+import TestCases.DisabilityPublicAccess
 
 namespace Leis.Tests
 

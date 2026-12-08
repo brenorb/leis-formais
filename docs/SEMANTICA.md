@@ -1419,3 +1419,32 @@ condição para afastar o desconto. A prova não declara toda greve abusiva nem
 transforma desconto remuneratório em sanção disciplinar. Outras situações
 judiciais excepcionais e toda a apuração de folha exigem qualificação/modelos
 adicionais; passar pelo recorte não declara licitude integral da paralisação.
+
+### Reserva de vagas e adaptação no acesso público
+
+`DisabilityPublicAccess.lean` recorta o art. 37 VIII: percentual positivo
+estabelecido em lei aplicável, não superior ao todo, e critérios legais de
+admissão definidos. A CF não é tratada como fonte de percentual fixo de 5%
+ou teto universal de 20%. Percentual, unidade de cálculo, limites inteiros e
+arredondamento são parâmetros cuja derivação da legislação é certificada.
+Não se infere a política completa de nomeações a partir de uma vaga isolada.
+
+A alocação identifica cargos/empregos, impede duplicação para inflar contagens
+e exige que cada vaga reservada pertença ao conjunto examinado. A quantidade
+respeita os limites legais qualificados e não supera o total. Um mínimo
+positivo não passa com lista reservada vazia. Um lote com mínimo zero só
+passa sob certificado de unidade/limites/arredondamento aplicáveis; isso não
+elimina a obrigação de reserva no universo e na sequência de nomeações
+pertinentes. O cálculo desses limites a partir de toda a legislação e sua
+jurisprudência ainda não está automatizado, nem se presume direito de nomeação
+de toda pessoa classificada na lista reservada.
+
+O recorte da [ADI 6476](https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=6476)
+preserva adaptação razoável devida e opção de tecnologias assistivas próprias:
+essa opção não dispensa a adaptação. Impor os mesmos critérios de aprovação
+física requer indispensabilidade para as funções do cargo específico.
+Avaliação médica/funcional, devida adaptação e âmbito do precedente são
+qualificados externamente. Não se trata deficiência como incapacidade
+automática para toda atividade policial nem se dispensa genericamente todo
+requisito funcional. O decreto e a legislação de inclusão integral, a CDPD e
+todas as etapas do concurso ainda dependem de formalização própria.
