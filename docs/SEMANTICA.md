@@ -495,3 +495,39 @@ Dentro desse âmbito, a lei pessoal estritamente mais favorável prevalece sobre
 o padrão brasileiro. Ausência de avaliação não comprova escolha de lei alguma,
 nem é tratada como desfavorabilidade. Regras completas de sucessão, escolha de
 lei fora desse âmbito e comparação de direitos concorrentes seguem pendentes.
+
+## Liberdades individuais e associativas
+
+`FundamentalFreedoms.lean` acrescenta recortes dos incisos II–III, VI–IX,
+XIII, XV, XVII–XVIII e XX do art. 5º. O fundamento legal da obrigação de fazer
+ou não fazer é certificado; não se exige que toda ordem esteja literalmente
+escrita em lei formal, nem se certifica qualquer regulamento como válido.
+Tortura, tratamento desumano e degradante são três vedações cumulativas.
+
+Consciência, crença, culto e proteção legal de locais e liturgias têm garantias
+separadas. Assistência religiosa em internação coletiva civil ou militar é
+prestação assegurada, não prática imposta ao internado. Limites legítimos de
+atos concretos e condições de prestação são externos. A exceção do VIII exige
+todos os seus elementos: invocar crença ou convicção para evitar obrigação
+legal geral e recusar alternativa fixada em lei. A recusa da obrigação original
+não é confundida com a recusa da alternativa. Passar por esse recorte não
+estabelece automaticamente uma sanção, suspensão de direitos políticos ou
+perda de direitos; procedimento, proporcionalidade e demais fundamentos ainda
+exigem avaliação. Acomodação de concursos e deveres funcionais permanece
+pendente, incluindo sua jurisprudência específica.
+
+O IX verifica independência de censura e licença prévia de expressão nas quatro
+atividades mencionadas, sem excluir responsabilidade posterior nem classificar
+toda regulação como censura. No XIII, as qualificações aplicáveis devem ser
+juridicamente válidas e satisfeitas; sua constitucionalidade não decorre da
+mera edição de lei. O XV modela o âmbito de paz e os requisitos legais para
+entrada, permanência e saída com bens. Resultado fora desse âmbito não declara
+inexistência de liberdade de locomoção por outras garantias.
+
+No XVII, a finalidade lícita não salva caráter paramilitar. No XVIII, criação
+sem autorização estatal e forma legal da cooperativa são requisitos distintos.
+Interferência estatal vedada é classificada externamente, sem abranger
+automaticamente fiscalização legítima ou as decisões judiciais do XIX.
+O XX impede tanto associação forçada quanto permanência compulsória, mesmo
+depois de ingresso voluntário. Registros, personalidade jurídica, contribuições
+e outras condições legais das organizações ainda não são decididos aqui.

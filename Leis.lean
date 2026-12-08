@@ -25,3 +25,4 @@ import Leis.Constitution.ProceduralGuarantees
 import Leis.Constitution.CriminalGuarantees
 import Leis.Constitution.HumanRightsTreaties
 import Leis.Constitution.PropertyGuarantees
+import Leis.Constitution.FundamentalFreedoms
