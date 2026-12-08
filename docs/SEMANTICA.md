@@ -1,0 +1,31 @@
+# Constituição: decisões de modelagem
+
+Edição de referência: o snapshot identificado em `sources/manifest.json`.
+Os totais de 513 Deputados e 81 Senadores aparecem em exemplos aritméticos;
+os teoremas recebem o tamanho de cada Casa como parâmetro.
+
+| Dispositivo | Representação | Propriedades verificadas | Limites |
+| --- | --- | --- | --- |
+| Art. 47 | `Ballot`, `ordinaryApproved` | Sem maioria absoluta de presentes não há aprovação; empate não aprova | Votação binária; abstenções fora dos votos válidos; sem desempate regimental; regra geral condicionada à ausência de regra especial |
+| Art. 69 | `complementaryApproved` | Aprovação exige mais da metade dos membros; implica presença suficiente e maioria simples | Não representa por si só todo o procedimento de lei complementar |
+| Art. 60, I–III | `AmendmentInitiative`, `initiativeValid` | Limites de um terço em cada Casa; mais da metade das Assembleias | Contagens parlamentares pressupõem subscritores distintos; Assembleias têm identificadores distintos e certificação explícita de maioria relativa |
+| Art. 60, § 1º | `EmergencyContext` | Intervenção, defesa e sítio impedem a aprovação modelada | A identificação da vigência dessas situações é entrada do modelo |
+| Art. 60, § 2º | `AmendmentVotes` | Quatro votações com três quintos dos membros; cada turno tem presença suficiente | Não verifica identidade do texto votado, interstícios ou regras regimentais |
+| Art. 60, § 3º | `AmendmentPromulgator` | Representa as Mesas das duas Casas como autoridade promulgadora | Ainda sem máquina de estados de promulgação |
+| Art. 60, § 4º | `ProtectedChange` | Classificação de abolição da separação dos Poderes impede admissibilidade | A classificação jurídica das quatro cláusulas é externa; não há interpretação automática de propostas |
+| Art. 60, § 5º | `amendmentResubmissionAllowed` | Mesma matéria rejeitada/prejudicada não retorna na mesma sessão | Identidade material e identidade da sessão são entradas |
+
+`amendmentPasses` reúne as condições modeladas de admissibilidade e votação.
+Seu nome não declara validade constitucional integral nem promulgação. É
+possível satisfazer o modelo e faltar requisito fora deste recorte.
+
+As estruturas de votação impedem mais presenças que membros e exigem
+`favoráveis + contrários + abstenções = presentes`. Provas de desigualdades
+usam aritmética natural sem divisão truncada, evitando erros de arredondamento.
+
+`TestCases/Constitution.lean` contém cenários positivos e negativos nos limites,
+inclusive aprovação conjunta fictícia que falha no quórum separado do Senado.
+As provas usam `decide` e táticas que produzem termos conferidos pelo kernel.
+
+Todos os demais artigos estão, por enquanto, representados como texto. Não
+se deve contar a importação literal como formalização semântica.

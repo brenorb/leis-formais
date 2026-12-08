@@ -5,6 +5,9 @@ defaultTargets = ["Leis", "verification"]
 [[lean_lib]]
 name = "Leis"
 
+[[lean_lib]]
+name = "TestCases"
+
 [[lean_exe]]
 name = "verification"
 root = "Verification"

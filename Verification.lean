@@ -1,4 +1,5 @@
 import Leis
+import TestCases.Constitution
 
 open Leis.Constitution
 

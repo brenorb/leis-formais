@@ -7,7 +7,7 @@ Estadual, distrital e municipal ficam para uma etapa posterior.
 ## Inspiração
 
 - [Publicação de Eli Vieira](https://x.com/elivieira/status/2130290411076002183).
-- [Publicação de Lexi fina](https://x.com/lexifinadotcom/status/2129733723381706938).
+- [Publicação de @lexifinadotcom](https://x.com/lexifinadotcom/status/2129733723381706938).
 
 Referências de inspiração indicadas por Breno; a fonte dos textos legais é o
 acervo de `ctresb/leis` identificado abaixo.
@@ -53,3 +53,6 @@ uv run --with pytest python -m pytest -q
 
 A importação conserva também as regras constitucionais relativas a Estados e
 Municípios; o adiamento dessas esferas refere-se às suas legislações próprias.
+
+As [decisões de modelagem e os limites de cada prova](docs/SEMANTICA.md) indicam
+quais dispositivos já possuem semântica e quais ainda estão apenas transcritos.
