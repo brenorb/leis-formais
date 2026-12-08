@@ -33,6 +33,7 @@ import TestCases.PublicProcurement
 import TestCases.AdministrativeGovernance
 import TestCases.PublicRemunerationRules
 import TestCases.PublicPayCeiling
+import TestCases.PublicServicePersonnel
 
 namespace Leis.Tests
 

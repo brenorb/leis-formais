@@ -1334,3 +1334,54 @@ com origem e finalidade qualificadas. Apoio de outra finalidade, sozinho,
 não prova essa condição; isso não declara a entidade livre de todo teto ou
 regime jurídico. Não se fixa o valor atual dos subsídios, resolvem todas as
 parcelas ou executam automaticamente cortes/restituições de folha.
+
+### Critérios e garantias de pessoal do art. 39
+
+`PublicServicePersonnel.lean` recorta §§ 1º–4º, 6º e 9º do art. 39. A
+fixação dos padrões considera natureza/responsabilidade/complexidade,
+requisitos de investidura e peculiaridades, com avaliação material certificada.
+Escolas de governo são obrigação expressa de União, Estados e DF no § 2º;
+isso não impede escolas municipais nem decide suas obrigações por outras
+fontes. Participação em cursos é um requisito de promoção no caso coberto,
+sem dispensar os demais requisitos aplicáveis. Convênio/contrato entre entes
+não é convertido em requisito obrigatório de toda escola.
+
+O catálogo de remissões do § 3º conserva exatamente IV, VII–IX, XII–XIII,
+XV–XX e XXII e XXX do art. 7º. Ausência de inciso desse catálogo não nega
+proteção decorrente de outro dispositivo, como a irredutibilidade do art. 37.
+Para casos e bases monetárias qualificados, reutilizam-se os predicados já
+verificados de horas extras (mínimo de 50%), férias acrescidas de um terço e
+licença-maternidade de pelo menos 120 dias com cargo/remuneração preservados.
+Não se revogam garantias legais mais favoráveis nem se declaram inteiramente
+modelados todos os direitos remissivos. Requisitos diferenciados de admissão
+precisam de lei e de necessidade decorrente da natureza do cargo, sem afastar
+igualdade, acessibilidade ou outras condições constitucionais.
+
+No § 4º, a parcela mensal ordinária qualificada não admite acréscimo
+remuneratório mensal positivo, e os requisitos de art. 37 X/XI são certificados.
+Isso não é uma proibição genérica de todo pagamento anual ou indenizatório.
+A compatibilidade de 13º e terço de férias segue o
+[Tema 484 do STF](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=484),
+com direito legal específico, classificação e demais condições certificados;
+compatibilidade não cria pagamento automático. Outros pagamentos e regimes
+especiais ficam fora dessa rota. A ligação de toda a folha aos cálculos de
+teto e formação legal ainda exige integração adicional.
+
+O § 6º compara o catálogo completo de cargos/empregos com os efetivamente
+publicados, exige fidelidade dos valores e publicação no ciclo civil anual
+aplicável. Ordem dos identificadores não importa, e omitir um cargo exigível
+falha. Não se presume que publicar identificadores, sozinho, publique valores;
+esse fato tem certificado próprio. A avaliação não decide toda a transparência
+de dados pessoais ou o calendário por conversão fixa em dias.
+
+O § 9º é combinado com o
+[art. 13 da EC 103/2019](../sources/support/emc-103-2019-11-12.md): incorporação
+à remuneração efetiva de vantagem temporária, ligada a função de confiança
+ou cargo em comissão só passa pelo recorte temporal se já efetivada até o
+marco de vigência e juridicamente estabelecida. Datas são índices de ordem
+civil comuns e qualificados, sem supor que antigo exercício de função prove
+incorporação. Coincidência de data não convalida incorporação ilegal. O marco
+de vigência e o sentido jurídico da efetivação são externos; proventos,
+direitos adquiridos de outras espécies e todas as transições previdenciárias
+não são decididos. Caput/ADI 2135, §§ 5º, 7º e 8º e demais partes permanecem
+pendentes, sem declaração de completude do artigo.

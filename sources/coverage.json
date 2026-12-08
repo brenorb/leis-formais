@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 44,
+  "partially_modeled_articles": 45,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 480,
-  "lean_scenarios": 1226,
+  "authored_named_theorems": 485,
+  "lean_scenarios": 1267,
   "articles": [
     {
       "section": "permanent",
@@ -939,8 +939,20 @@
       "number": "39",
       "start_line": 1217,
       "end_line": 1242,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "§§ 1º–4º, 6º e 9º: critérios, escolas/promoção, direitos remissivos, núcleo mensal do subsídio, publicação anual e incorporação com transição EC 103",
+        "modules": [
+          "PublicServicePersonnel"
+        ],
+        "theorems": [
+          "school_course_alone_does_not_establish_all_promotion_requirements",
+          "public_service_vacation_pay_retains_constitutional_third",
+          "positive_monthly_gratification_does_not_fit_single_parcel_subsidy",
+          "annual_pay_publication_must_cover_every_qualified_post",
+          "temporary_advantage_incorporation_after_ec103_cutoff_blocked"
+        ]
+      }
     },
     {
       "section": "permanent",

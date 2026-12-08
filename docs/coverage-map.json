@@ -149,6 +149,11 @@
     "modules": ["PublicAccumulation"],
     "theorems": ["mayor_mandate_requires_leave_despite_schedule_compatibility", "incompatible_councilor_has_mayor_leave_and_pay_choice", "compatible_councilor_keeps_public_job_and_both_remunerations", "elected_mandate_leave_does_not_count_for_merit_promotion", "election_does_not_authorize_switching_origin_rpps"]
   },
+  "39": {
+    "scope": "§§ 1º–4º, 6º e 9º: critérios, escolas/promoção, direitos remissivos, núcleo mensal do subsídio, publicação anual e incorporação com transição EC 103",
+    "modules": ["PublicServicePersonnel"],
+    "theorems": ["school_course_alone_does_not_establish_all_promotion_requirements", "public_service_vacation_pay_retains_constitutional_third", "positive_monthly_gratification_does_not_fit_single_parcel_subsidy", "annual_pay_publication_must_cover_every_qualified_post", "temporary_advantage_incorporation_after_ec103_cutoff_blocked"]
+  },
   "41": {
     "scope": "caput e §§ 1º–4º: aquisição de estabilidade, rotas de perda, reintegração, ocupante estável e disponibilidade; art. 169 permanece qualificado externamente",
     "modules": ["PublicServiceStability"],
