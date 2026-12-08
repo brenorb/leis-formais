@@ -27,3 +27,4 @@ import Leis.Constitution.HumanRightsTreaties
 import Leis.Constitution.PropertyGuarantees
 import Leis.Constitution.FundamentalFreedoms
 import Leis.Constitution.InformationPrivacy
+import Leis.Constitution.CreativeEconomicRights

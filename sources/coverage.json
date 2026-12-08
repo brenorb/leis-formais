@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 28,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 305,
-  "lean_scenarios": 721,
+  "authored_named_theorems": 316,
+  "lean_scenarios": 764,
   "articles": [
     {
       "section": "permanent",
@@ -91,7 +91,7 @@
       "end_line": 282,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto; XXII–XXVI e XXX–XXXI: propriedade, desapropriação geral, requisição, pequena propriedade rural e sucessão; II–III, VI–IX, XIII, XV, XVII–XVIII e XX: liberdades individuais e associativas; IV–V, X, XII, XIV, XXXIII–XXXIV e LXXIX: expressão, informação, privacidade e dados",
+        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto; XXII–XXVI e XXX–XXXI: propriedade, desapropriação geral, requisição, pequena propriedade rural e sucessão; II–III, VI–IX, XIII, XV, XVII–XVIII e XX: liberdades individuais e associativas; IV–V, X, XII, XIV, XXXIII–XXXIV e LXXIX: expressão, informação, privacidade e dados; XXVII–XXIX e XXXII: direitos autorais, propriedade industrial e consumidor",
         "modules": [
           "FundamentalRights",
           "ConstitutionalRemedies",
@@ -101,7 +101,8 @@
           "HumanRightsTreaties",
           "PropertyGuarantees",
           "FundamentalFreedoms",
-          "InformationPrivacy"
+          "InformationPrivacy",
+          "CreativeEconomicRights"
         ],
         "theorems": [
           "judicial_entry_alone_requires_daytime",
@@ -198,7 +199,17 @@
           "indispensable_security_secrecy_blocks_specified_disclosure_duty",
           "response_after_legal_deadline_not_timely",
           "personal_situation_certificate_has_independent_fee_guarantee",
-          "digital_data_protection_does_not_replace_non_digital_protection"
+          "digital_data_protection_does_not_replace_non_digital_protection",
+          "publication_right_does_not_replace_reproduction_right",
+          "inherited_economic_right_window_excludes_first_instant_after_term",
+          "inherited_economic_right_window_excludes_before_start",
+          "unestablished_succession_cannot_support_heir_economic_right_claim",
+          "sports_context_does_not_remove_image_and_voice_guarantees",
+          "qualified_interpreter_cannot_be_denied_exploitation_oversight",
+          "industrial_policy_cannot_omit_social_interest",
+          "unlimited_industrial_invention_privilege_fails_temporary_requirement",
+          "industrial_invention_temporary_privilege_has_finite_end",
+          "legal_form_alone_does_not_replace_state_consumer_defense_promotion"
         ]
       }
     },

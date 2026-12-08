@@ -14,6 +14,7 @@ import TestCases.HumanRightsTreaties
 import TestCases.PropertyGuarantees
 import TestCases.FundamentalFreedoms
 import TestCases.InformationPrivacy
+import TestCases.CreativeEconomicRights
 
 namespace Leis.Tests
 

@@ -577,3 +577,41 @@ de direitos ou esclarecimento pessoal. Não se exige pobreza nessas definições
 O resultado negativo não determina cobrança por outras fontes. O LXXIX exige
 garantia de proteção de dados pessoais digitais e não digitais na forma da lei;
 não é uma formalização integral da LGPD, de suas bases legais ou exceções.
+
+## Direitos autorais, propriedade industrial e consumidor
+
+`CreativeEconomicRights.lean` acrescenta recortes dos incisos XXVII–XXIX e
+XXXII. As garantias autorais verificam utilização, publicação e reprodução
+exclusivas e transmissibilidade aos herdeiros no termo legal. A janela
+sucessória recebe titularidade dos direitos patrimoniais e período legal
+certificados; não fixa setenta anos ou outro prazo a partir da Constituição.
+O início pertence à janela e o marco final representa o primeiro instante fora
+dela. Autoria, cessão, coautoria, direitos morais, exceções de uso, contagem
+civil e particularidades de obras permanecem externos. Falhar nessa janela
+não declara extinção de toda proteção autoral.
+
+Participação individual em obra coletiva, imagem e voz têm proteções distintas
+sob a lei. O contexto esportivo não dispensa nenhuma delas e não é tratado
+como licença de reprodução. Fiscalização do aproveitamento econômico abrange
+criador, intérprete e respectivas representações sindicais e associativas,
+com titularidade e pertinência certificadas. Isso não autoriza exploração da
+obra ou representa qualquer sindicato como titular de toda criação.
+
+A política industrial verifica separadamente inventos, criações, marcas,
+nomes empresariais e demais signos distintivos. Interesse social e objetivos
+de desenvolvimento tecnológico e econômico são compromissos certificados,
+sem afirmar resultados já alcançados. A exigência de privilégio temporário
+de invento não é aplicada como se todas as marcas tivessem o mesmo prazo.
+
+O registro de privilégio de invento modela concessão qualificada com duração
+positiva e termo legal certificados. `expiresAt = none` significa pretensão
+ilimitada, não desconhecimento do prazo. É provado que satisfazer o recorte
+temporário exige um término finito posterior ao início. Datas são índices
+abstratos; prazo legal específico, depósito, concessão, exceções, nulidade,
+caducidade e licenciamento compulsório ainda não são calculados. Estes
+predicados não concedem patente nem decidem sua validade integral.
+
+O XXXII exige promoção estatal da defesa do consumidor sob forma legal
+certificada. A mera previsão de forma legal não comprova atuação do Estado.
+Relação de consumo, vulnerabilidade, deveres de fornecedores, sanções e
+procedimentos do CDC ainda não recebem semântica deste módulo.
