@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 28,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 292,
-  "lean_scenarios": 673,
+  "authored_named_theorems": 305,
+  "lean_scenarios": 721,
   "articles": [
     {
       "section": "permanent",
@@ -91,7 +91,7 @@
       "end_line": 282,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto; XXII–XXVI e XXX–XXXI: propriedade, desapropriação geral, requisição, pequena propriedade rural e sucessão; II–III, VI–IX, XIII, XV, XVII–XVIII e XX: liberdades individuais e associativas",
+        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto; XXII–XXVI e XXX–XXXI: propriedade, desapropriação geral, requisição, pequena propriedade rural e sucessão; II–III, VI–IX, XIII, XV, XVII–XVIII e XX: liberdades individuais e associativas; IV–V, X, XII, XIV, XXXIII–XXXIV e LXXIX: expressão, informação, privacidade e dados",
         "modules": [
           "FundamentalRights",
           "ConstitutionalRemedies",
@@ -100,7 +100,8 @@
           "CriminalGuarantees",
           "HumanRightsTreaties",
           "PropertyGuarantees",
-          "FundamentalFreedoms"
+          "FundamentalFreedoms",
+          "InformationPrivacy"
         ],
         "theorems": [
           "judicial_entry_alone_requires_daytime",
@@ -185,7 +186,19 @@
           "profession_with_applicable_qualifications_requires_them",
           "lawful_label_does_not_save_paramilitary_association",
           "cooperative_legal_form_does_not_authorize_prior_state_permission",
-          "voluntary_joining_does_not_allow_compulsory_remaining"
+          "voluntary_joining_does_not_allow_compulsory_remaining",
+          "proportionate_reply_does_not_replace_due_compensation",
+          "compensation_does_not_replace_due_reply",
+          "honor_protection_does_not_replace_image_protection",
+          "judicial_order_alone_does_not_supply_criminal_interception_purpose",
+          "criminal_investigation_does_not_replace_judicial_order",
+          "judicial_interception_still_requires_statutory_form",
+          "identified_expression_compatible_with_professional_source_secrecy",
+          "public_information_duty_independent_of_interest_kind",
+          "indispensable_security_secrecy_blocks_specified_disclosure_duty",
+          "response_after_legal_deadline_not_timely",
+          "personal_situation_certificate_has_independent_fee_guarantee",
+          "digital_data_protection_does_not_replace_non_digital_protection"
         ]
       }
     },

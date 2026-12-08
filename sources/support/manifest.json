@@ -68,6 +68,14 @@
       "sha256": "6684bdd07af29a2ebd44989c6a9bc18cab88f866ae3097fdce64a9efe188a4ff",
       "bytes": 1374,
       "purpose": "Art. 5º LXVII: vedação de prisão civil de depositário infiel em qualquer modalidade."
+    },
+    {
+      "local_path": "lei-9296-1996-07-24.md",
+      "upstream_path": "federal/leis-ordinarias/1996/lei-9296-1996-07-24.md",
+      "git_blob_sha1": "52fe24259e0c3408ac06fb7999c0439388aa9846",
+      "sha256": "27e2c83b67e8967521bec95589f133ea902bb2228eb3c0215a8c929db862d5ff",
+      "bytes": 8583,
+      "purpose": "Art. 5º XII: referência complementar do regime de interceptação telefônica e fluxo informático/telemático; lei integral ainda não formalizada."
     }
   ]
 }

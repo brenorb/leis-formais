@@ -531,3 +531,49 @@ automaticamente fiscalização legítima ou as decisões judiciais do XIX.
 O XX impede tanto associação forçada quanto permanência compulsória, mesmo
 depois de ingresso voluntário. Registros, personalidade jurídica, contribuições
 e outras condições legais das organizações ainda não são decididos aqui.
+
+## Informação, expressão e privacidade
+
+`InformationPrivacy.lean` acrescenta recortes dos incisos IV–V, X, XII, XIV,
+XXXIII–XXXIV e LXXIX. O anonimato vedado no IV é classificado juridicamente;
+pseudônimo, denúncia anônima e confidencialidade da fonte não são equiparados
+automaticamente a essa vedação. Uma prova mostra a compatibilidade entre
+expressão identificada e sigilo da fonte necessário ao exercício profissional.
+As condições legais de revelação e os limites de cada espécie de manifestação
+permanecem externos.
+
+Resposta proporcional e indenização devida são garantias cumulativas. O modelo
+não converte todo agravo em obrigação de indenizar sem qualificação jurídica.
+A proteção do X inclui intimidade, vida privada, honra, imagem e reconhecimento
+do direito à reparação por dano material ou moral decorrente. Colisões de
+direitos, prova do dano, presunções e quantificação não são decididas aqui.
+
+O regime de interceptação exige ordem judicial, competência, finalidade penal,
+hipóteses e forma legais certificadas. O enquadramento abrange fluxos de
+informática e telemática quando juridicamente aplicável, conforme art. 1º da
+[Lei 9.296 preservada](../sources/support/lei-9296-1996-07-24.md), da mesma
+revisão da fonte. Não se afirma que só telefonia de voz possa ser interceptada.
+Busca de dados armazenados, acesso cadastral, gravação por interlocutor,
+captação ambiental, outros sigilos e regimes de defesa ou sítio precisam de
+avaliação própria. Falhar por estar fora deste regime não é decisão de ilicitude
+global. A lei integral e sua jurisprudência ainda não estão formalizadas:
+prazo, renovações, necessidade, requerimentos e demais condições continuam
+incluídos nas certificações ou pendentes. O teste não usa a mera existência
+de ordem judicial como autorização para qualquer acesso.
+
+O XXXIII distingue interesse particular, coletivo e geral. O dever de resposta
+confirmado exige custódia pública, ausência do sigilo indispensável à segurança
+da sociedade e do Estado e observância dos demais limites constitucionais,
+incluindo privacidade. Estes não são dispensados por interesse coletivo.
+A contagem legal fornece um prazo certificado; a resposta prestada deve estar
+entre o recebimento e esse marco. O modelo não declara mora antes de vencimento,
+não cria prazo genérico nem calcula as prorrogações da LAI. Sanções por atraso,
+classificação/desclassificação de sigilo e recursos administrativos ficam
+pendentes. A falta de confirmação deste dever não autoriza recusa arbitrária.
+
+O XXXIV tem dois fundamentos próprios de independência de taxas: petição aos
+Poderes Públicos nas finalidades constitucionais e certidão pública para defesa
+de direitos ou esclarecimento pessoal. Não se exige pobreza nessas definições.
+O resultado negativo não determina cobrança por outras fontes. O LXXIX exige
+garantia de proteção de dados pessoais digitais e não digitais na forma da lei;
+não é uma formalização integral da LGPD, de suas bases legais ou exceções.

@@ -13,6 +13,7 @@ import TestCases.CriminalGuarantees
 import TestCases.HumanRightsTreaties
 import TestCases.PropertyGuarantees
 import TestCases.FundamentalFreedoms
+import TestCases.InformationPrivacy
 
 namespace Leis.Tests
 
