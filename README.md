@@ -68,5 +68,5 @@ projeto são alcançados pela auditoria.
 Para repetir a segunda conferência de provas localmente:
 
 ```sh
-lake env leanchecker Leis TestCases.Constitution Verification Audit
+python3 scripts/recheck_proofs.py
 ```
