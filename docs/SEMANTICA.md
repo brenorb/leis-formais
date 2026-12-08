@@ -321,3 +321,42 @@ sem equiparar automaticamente toda absolvição após prisão provisória a esse
 fundamentos. Valores, prova da responsabilidade, execução penal, audiência de
 custódia, regimes militares e demais garantias permanecem pendentes. O recorte
 de HC do outro módulo também não esgota as limitações específicas militares.
+
+## Garantias processuais e extradição
+
+`ProceduralGuarantees.lean` contém requisitos dos incisos XXXV, XXXVII, LI–LX
+e LXXVIII. A extradição de brasileiro nato é excluída mesmo no caso de tráfico.
+Para naturalizado, o modelo exige crime comum anterior à naturalização ou
+envolvimento comprovado em tráfico na forma da lei; para estrangeiro, bloqueia
+crime político ou de opinião. Superar essas barreiras específicas não autoriza
+extradição: tratados, demais vedações, temporalidade da nacionalidade, dupla
+tipicidade, procedimento e prova continuam pendentes. Não são regras de entrega
+ao Tribunal Penal Internacional, deportação ou expulsão.
+
+Competência é exigida tanto para processar como para sentenciar. Devido
+processo é exigido nas privações de bens e de liberdade. Contraditório e ampla
+defesa com meios e recursos abrangem litigantes judiciais e administrativos
+e acusados em geral. O módulo consome avaliações jurídicas certificadas destes
+requisitos; não constrói uma noção completa de devido processo a partir de
+eventos. Prova obtida ilicitamente não pode ser admitida no recorte do LVI;
+a classificação da ilicitude, prova derivada e discussões de exceções ainda
+não são resolvidas pelo modelo.
+
+Há uma prova conjunta de que um fundamento de prisão do LXI pode estar presente
+sem que se possa tratar a pessoa como culpada antes de condenação penal
+transitada em julgado. O trânsito é condição necessária do predicado do LVII,
+não uma função que automaticamente atribui culpa. Execução provisória e suas
+hipóteses jurisprudenciais específicas não são decididas por esse predicado.
+
+Identificação criminal de pessoa civilmente identificada exige hipótese legal
+certificada. A ação privada subsidiária exige falta de promoção da ação pública
+no prazo legal, sem equiparar discordância do requerente a omissão. Restrição
+à publicidade exige lei e necessidade por intimidade ou interesse social;
+alegação genérica de privacidade não é tratada como certificação de necessidade.
+
+Os recortes de acesso à Justiça e vedação de tribunais de exceção dependem da
+classificação jurídica das medidas. Requisitos processuais legítimos não são
+automaticamente classificados como exclusão de apreciação judicial. Duração
+razoável e meios de celeridade são condições cumulativas; o projeto não inventa
+um prazo único para todos os processos. Organização do júri, limites completos
+à atuação estatal e outras garantias do art. 5º ainda permanecem pendentes.

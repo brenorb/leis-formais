@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 28,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 232,
-  "lean_scenarios": 472,
+  "authored_named_theorems": 246,
+  "lean_scenarios": 512,
   "articles": [
     {
       "section": "permanent",
@@ -91,11 +91,12 @@
       "end_line": 282,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização",
+        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais",
         "modules": [
           "FundamentalRights",
           "ConstitutionalRemedies",
-          "CustodyGuarantees"
+          "CustodyGuarantees",
+          "ProceduralGuarantees"
         ],
         "theorems": [
           "judicial_entry_alone_requires_daytime",
@@ -125,7 +126,19 @@
           "applicable_provisional_freedom_excludes_continued_custody",
           "literal_deposit_exception_not_sufficient_for_applicable_custody",
           "civil_debt_custody_requires_qualified_maintenance_default",
-          "excessive_sentence_custody_compensation_does_not_require_wrongful_conviction"
+          "excessive_sentence_custody_compensation_does_not_require_wrongful_conviction",
+          "native_brazilian_extradition_bar_has_no_drug_exception",
+          "foreign_political_extradition_blocked",
+          "sentencing_requires_competent_authority",
+          "property_deprivation_requires_due_process",
+          "administrative_litigant_has_defense_guarantees",
+          "illicit_evidence_cannot_be_admitted_under_LVI",
+          "judicial_arrest_ground_does_not_establish_guilt",
+          "civil_identification_blocks_criminal_identification_without_legal_exception",
+          "subsidiary_private_action_needs_public_action_deadline_failure",
+          "statutory_secrecy_without_constitutional_ground_insufficient",
+          "threatened_right_cannot_be_legislatively_excluded_from_review",
+          "celerity_means_do_not_replace_reasonable_duration"
         ]
       }
     },

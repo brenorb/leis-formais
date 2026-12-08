@@ -21,3 +21,4 @@ import Leis.Constitution.IndividualLabourRights
 import Leis.Constitution.SocialCollectiveRights
 import Leis.Constitution.ConstitutionalRemedies
 import Leis.Constitution.CustodyGuarantees
+import Leis.Constitution.ProceduralGuarantees

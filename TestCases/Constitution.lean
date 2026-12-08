@@ -8,6 +8,7 @@ import TestCases.IndividualLabourRights
 import TestCases.SocialCollectiveRights
 import TestCases.ConstitutionalRemedies
 import TestCases.CustodyGuarantees
+import TestCases.ProceduralGuarantees
 
 namespace Leis.Tests
 
