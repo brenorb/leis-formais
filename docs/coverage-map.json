@@ -94,6 +94,11 @@
     "modules": ["FederativeOrganization"],
     "theorems": ["public_interest_collaboration_does_not_allow_state_cult_establishment", "art19_public_document_faith_rule_applies_to_every_entity"]
   },
+  "20": {
+    "scope": "fundamentos alternativos de domínio: terras devolutas, águas e parcelas de ilhas, demais categorias certificadas, participação/compensação e limite da faixa de fronteira; cadastro e regras legais pendentes",
+    "modules": ["UnionAssets"],
+    "theorems": ["established_union_asset_basis_survives_additional_alternative_bases", "multi_state_water_basis_requires_two_distinct_recorded_states", "coastal_municipal_seat_parcel_needs_preserved_federal_area_basis", "state_domain_exclusion_blocks_this_coastal_island_basis", "municipal_seat_island_exception_does_not_remove_certified_marine_land_basis", "qualified_resource_compensation_satisfies_alternative_without_participation", "constitutional_border_width_does_not_supply_vacant_land_classification"]
+  },
   "47": {
     "scope": "caput: quórum de presença e maioria de votos em votação binária",
     "modules": ["Voting"],

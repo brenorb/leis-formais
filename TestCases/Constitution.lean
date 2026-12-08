@@ -18,6 +18,7 @@ import TestCases.CreativeEconomicRights
 import TestCases.LegalCertaintyCustody
 import TestCases.RightsFramework
 import TestCases.FederativeOrganization
+import TestCases.UnionAssets
 
 namespace Leis.Tests
 

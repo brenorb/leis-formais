@@ -729,3 +729,47 @@ proibidas. Isso não presume autenticidade de documento nem classifica toda
 política regional ou diferença constitucional legítima como discriminação.
 Atos concretos, fé documental, limites da colaboração e jurisprudência
 específica ainda dependem de formalização mais detalhada.
+
+## Bens da União
+
+`UnionAssets.lean` acrescenta recortes do art. 20. Cada fundamento usa fatos
+jurídicos certificados. Um resultado negativo não estabelece domínio estadual,
+municipal ou privado. Fundamentos alternativos referem-se ao **mesmo bem
+individualizado**; não se podem reunir certificados de bens diferentes como
+se fossem títulos da mesma área. Um novo fundamento não elimina os anteriores.
+
+As terras devolutas exigem essa classificação, indispensabilidade pertinente
+e definição legal. A faixa de fronteira, por si só, não transforma terra
+privada em devoluta. O limite constitucional de largura usa metros e verifica
+apenas o teto de 150 km; localização geodésica, largura legal efetiva, títulos
+anteriores, alienações e regularização fundiária continuam externos. A distinção
+entre faixa e domínio é tratada pelo
+[STJ](https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=08%2F10%2F2012&num_registro=200500728650).
+
+Águas têm rotas distintas: domínio territorial da União, dois ou mais Estados
+com identificadores sem repetição, fronteira internacional, extensão ao exterior
+ou proveniência estrangeira. A identificação dos Estados e o contato com o
+corpo d'água são certificados. Terrenos marginais e praias fluviais exigem a
+conexão qualificada com águas federais; não se torna toda margem de qualquer
+rio federal. Potencial hidráulico e recurso mineral são objetos próprios, sem
+transferência automática do domínio do solo ou de toda a água correspondente.
+
+A regra das ilhas costeiras avalia uma parcela. A exceção de sede municipal
+mantém avaliação específica de afetação ao serviço público preservadora do
+domínio federal, unidade ambiental federal e exclusão de domínio estadual do
+art. 26 II. A existência de uma pequena unidade federal não federaliza toda
+a ilha. Parcelas oceânicas têm enquadramento constitucional certificado próprio.
+Praias marítimas e terrenos de marinha/acrescidos são fundamentos separados;
+falhar pela regra costeira não afasta título estabelecido por outra regra,
+distinção discutida pelo
+[STF](https://portal.stf.jus.br/jurisprudenciaRepercussao/verPronunciamento.asp?pronunciamento=4579946).
+
+Os demais incisos recebem categorias com classificação certificada, inclusive
+recursos da plataforma/ZEE, mar territorial, cavidades naturais, sítios
+arqueológicos/pré-históricos e terras tradicionalmente indígenas. A enumeração
+não demarca áreas, declara título, resolve posse indígena ou determina todas
+as regras de exploração. O § 1º admite participação **ou** compensação sob
+escopo territorial e legal certificado, sem criar percentual, base de cálculo
+ou direito de propriedade para o beneficiário. Leis patrimoniais, marcos
+históricos, registros, exploração, royalties e jurisprudência integral seguem
+pendentes; não há declaração de completude do art. 20.
