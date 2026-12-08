@@ -62,6 +62,14 @@ Municípios; o adiamento dessas esferas refere-se às suas legislações própri
 As [decisões de modelagem e os limites de cada prova](docs/SEMANTICA.md) indicam
 quais dispositivos já possuem semântica e quais ainda estão apenas transcritos.
 
+As referências complementares em `sources/support/manifest.json` usam o mesmo
+commit e têm hashes próprios. Incluem as ECs 103/2019 e 135/2024, com transições
+de vantagens e parcelas indenizatórias, e a Súmula Vinculante 37. Preservar uma
+referência integral não significa formalizar integralmente seu conteúdo. O
+registro da SV 37 na fonte contém metadados de histórico que não são usados
+para inferir datas de julgamento, aprovação ou vigência; seu enunciado é
+conferido separadamente na fonte oficial ao desenvolver o modelo.
+
 ## Verificação contínua
 
 Cada push executa os testes de importação, `lake build`, auditoria transitiva

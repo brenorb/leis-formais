@@ -76,6 +76,33 @@
       "sha256": "27e2c83b67e8967521bec95589f133ea902bb2228eb3c0215a8c929db862d5ff",
       "bytes": 8583,
       "purpose": "Art. 5º XII: referência complementar do regime de interceptação telefônica e fluxo informático/telemático; lei integral ainda não formalizada."
+    },
+    {
+      "local_path": "sumula-vinculante-37.md",
+      "upstream_path": "jurisprudencia/stf/sumulas-vinculantes/sumula-vinculante-37.md",
+      "git_blob_sha1": "686819cc094b16aacc28efdbd746316119639d26",
+      "sha256": "e03ef6ed097dddbb57d493f74ac92d53cab24ae6f82e3a8b1291c73c92470979",
+      "bytes": 1464,
+      "encoding": "utf-8",
+      "purpose": "Art. 37 X e XIII: vedação de aumento judicial de vencimentos sob fundamento de isonomia."
+    },
+    {
+      "local_path": "emc-135-2024-12-20.md",
+      "upstream_path": "federal/emendas-constitucionais/2024/emc-135-2024-12-20.md",
+      "git_blob_sha1": "adc677bc98d06f8c11deece26233fbd5a86d3bc6",
+      "sha256": "8e83e4170e70e3e5951e9ac16506e16d4d9cd46e497ebdcc21ceca4c337c580a",
+      "bytes": 8615,
+      "encoding": "utf-8",
+      "purpose": "Art. 37 § 11 e art. 3º da EC 135/2024: regra nacional de parcelas indenizatórias e transição; demais dispositivos ainda não formalizados."
+    },
+    {
+      "local_path": "emc-103-2019-11-12.md",
+      "upstream_path": "federal/emendas-constitucionais/2019/emc-103-2019-11-12.md",
+      "git_blob_sha1": "fafb2d38e62a8ea383c31fabeb20bbb98a4977f4",
+      "sha256": "3b965eaafea881bd5adc3bb2e3a663521aaed299139996efa8ce60ecf540ee88",
+      "bytes": 85143,
+      "encoding": "utf-8",
+      "purpose": "Art. 39 § 9º e art. 13 da EC 103/2019: vedação de incorporação de vantagens temporárias e proteção temporal; reforma previdenciária integral ainda não formalizada."
     }
   ]
 }
