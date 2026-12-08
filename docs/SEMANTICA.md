@@ -1513,3 +1513,42 @@ ação ou impedir reconhecimento de outros óbices processuais. Novos marcos
 prescricionais qualificados não antecedem a publicação da reforma, em relógio
 de ordem comum certificado. Não se convertem oito anos em dias fixos nem se
 extraem datas normativas dos metadados de histórico dos precedentes.
+
+### Informações privilegiadas e transições de aposentadoria
+
+`PublicServiceTransitions.lean` recorta art. 37 XII e §§ 7º, 14–15. O XII
+compara vencimentos e referências executivas juridicamente comparáveis, sem
+conceder aumento por isonomia ou escolher automaticamente o cargo de referência.
+O § 7º exige requisitos e restrições definidos na lei aplicável e seu
+cumprimento, quando o cargo/emprego direto ou indireto qualificado permite
+acesso a informação privilegiada. Não se equipara todo dado pessoal ou
+sigiloso a essa categoria nem se formaliza integralmente a lei de conflitos
+de interesses, quarentena ou cada restrição funcional.
+
+No § 14, a aposentadoria já concedida identifica as origens contributivas
+efetivamente usadas. O rompimento por esse fundamento exige tempo oriundo de
+cargo/emprego/função pública daquele vínculo, incidência temporal qualificada
+e ausência da ressalva do [art. 6º da EC 103/2019](../sources/support/emc-103-2019-11-12.md).
+Aposentadoria RGPS concedida até o marco de vigência não entra nessa regra.
+O modelo não presume que todos os demais benefícios antigos estejam sujeitos
+retroativamente ao § 14: demais condições de incidência têm certificado próprio.
+A interpretação relativa ao emprego público é também tratada no
+[Tema 606 do STF](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=606).
+
+A lista de rompimentos sob o § 14 tem identidades distintas, inclui todos os
+vínculos exigidos e não pode atingir vínculo sem a origem contributiva
+qualificada. Tempo privado ou tempo público não utilizado não basta para esse
+fundamento. Isso não garante permanência/reintegração por outras normas nem
+decide acumulação de proventos, demais hipóteses de vacância ou toda a competência
+processual; esses controles precisam ser combinados com os modelos próprios.
+
+O § 15 é modelado com duas bases alternativas: regime complementar dos
+§§ 14–16 do art. 40 ou lei de extinção de RPPS, com requisitos concretos.
+Essa leitura das ressalvas segue o
+[guia do Ministério da Previdência](https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/arquivos/2025/copy_of_GuiaOrientativoSobreExtinoRPPSVersao116_02_2024.pdf),
+sem transformar a construção negativa do texto em exigência simultânea das
+duas bases. A ressalva do art. 7º da EC 103 refere-se à complementação já
+concedida até o marco de vigência, não apenas à aposentadoria antiga ou a
+expectativa de complemento. A proteção temporal não convalida direito ilegal.
+Ordens civis são comuns e certificadas, sem conversão fixa em dias. Não se
+calcula benefício ou se declara inteiro o regime de previdência complementar.

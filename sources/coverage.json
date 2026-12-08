@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 46,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 509,
-  "lean_scenarios": 1350,
+  "authored_named_theorems": 515,
+  "lean_scenarios": 1377,
   "articles": [
     {
       "section": "permanent",
@@ -825,7 +825,7 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária; X, XIII–XV: reserva de lei, revisão geral com data/índice uniformes, omissão, vinculação, não cascata e irredutibilidade; XI e §§ 9º, 11–12: soma da base, exclusões indenizatórias com transição EC 135, referências e subtetos qualificados; VI–VII: associação civil, greve, segurança pública, mediação e tratamento financeiro da paralisação; VIII: reserva legal, alocação de vagas distintas e adaptações físicas qualificadas; §§ 4º–5º: tipificação dolosa atual, efetivação de sanções, indisponibilidade agregada, créditos de ressarcimento e prescrição/transição",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária; X, XIII–XV: reserva de lei, revisão geral com data/índice uniformes, omissão, vinculação, não cascata e irredutibilidade; XI e §§ 9º, 11–12: soma da base, exclusões indenizatórias com transição EC 135, referências e subtetos qualificados; VI–VII: associação civil, greve, segurança pública, mediação e tratamento financeiro da paralisação; VIII: reserva legal, alocação de vagas distintas e adaptações físicas qualificadas; §§ 4º–5º: tipificação dolosa atual, efetivação de sanções, indisponibilidade agregada, créditos de ressarcimento e prescrição/transição; XII e §§ 7º, 14–15: comparação de vencimentos, informação privilegiada, vínculos contributivos e complementação com transições EC 103",
         "modules": [
           "PublicRecruitment",
           "PublicAccumulation",
@@ -838,7 +838,8 @@
           "PublicPayCeiling",
           "PublicServiceCollectiveRights",
           "DisabilityPublicAccess",
-          "AdministrativeImprobity"
+          "AdministrativeImprobity",
+          "PublicServiceTransitions"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -936,7 +937,13 @@
           "accounts_court_title_not_automatically_imprescriptible_under_tema897",
           "tema897_restitution_classification_does_not_require_prior_final_improbity_conviction",
           "culpa_repeal_alone_does_not_automatically_undo_protected_final_improbity_judgment",
-          "new_improbity_prescription_marker_cannot_predate_reform_publication"
+          "new_improbity_prescription_marker_cannot_predate_reform_publication",
+          "comparable_branch_wage_above_executive_reference_fails_art37XII",
+          "privileged_access_requirements_do_not_replace_legal_restrictions",
+          "old_rgps_retirement_does_not_require_bond_termination_under_paragraph14",
+          "paragraph14_termination_response_cannot_target_unrelated_bond",
+          "paragraph14_response_must_include_every_required_origin_bond",
+          "new_public_pension_supplement_requires_qualified_constitutional_basis"
         ]
       }
     },

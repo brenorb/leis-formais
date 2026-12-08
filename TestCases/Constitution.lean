@@ -37,6 +37,7 @@ import TestCases.PublicServicePersonnel
 import TestCases.PublicServiceCollectiveRights
 import TestCases.DisabilityPublicAccess
 import TestCases.AdministrativeImprobity
+import TestCases.PublicServiceTransitions
 
 namespace Leis.Tests
 
