@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 44,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 438,
-  "lean_scenarios": 1068,
+  "authored_named_theorems": 447,
+  "lean_scenarios": 1094,
   "articles": [
     {
       "section": "permanent",
@@ -823,12 +823,13 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz",
         "modules": [
           "PublicRecruitment",
           "PublicAccumulation",
           "PublicCivilLiability",
-          "PublicServiceStability"
+          "PublicServiceStability",
+          "AdministrativeEntities"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -861,7 +862,16 @@
           "positive_agent_recovery_requires_established_fault",
           "no_established_agent_fault_keeps_recovery_zero",
           "compatible_readaptation_does_not_waive_destination_schooling",
-          "readaptation_preserves_original_position_remuneration"
+          "readaptation_preserves_original_position_remuneration",
+          "federal_administrative_statute_text_approved_by_both_houses",
+          "ordinary_law_alone_does_not_meet_foundation_area_complementary_requirement",
+          "private_foundation_institution_requires_area_framework",
+          "administrative_entity_history_retains_specific_legislative_basis",
+          "private_entity_authorization_not_direct_constitution",
+          "constituted_entity_legislative_basis_has_bicameral_text",
+          "constituted_entity_has_no_creation_successor",
+          "subsidiary_authority_requires_matching_parent_effect",
+          "creation_of_parent_not_itself_subsidiary_authorization"
         ]
       }
     },

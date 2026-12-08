@@ -1117,3 +1117,44 @@ habilitação e escolaridade de destino. Preserva-se a remuneração do cargo de
 origem em comparação monetária qualificada. Não se escolhe cargo de destino,
 calcula toda a folha, decide incapacidade previdenciária ou determina o que
 ocorre após cessar a limitação.
+
+### Constituição de entidades da administração indireta
+
+`AdministrativeEntities.lean` recorta os incisos XIX–XX do art. 37. O estatuto
+federal contém um `IntroducedBillHistory` já modelado, estado promulgado,
+eficácia/demais requisitos de formação e extração fiel de efeitos certificados.
+Prova-se que a versão da lei administrativa foi aprovada por ambas as Casas;
+não se admite trocar o texto ao extrair sua base legislativa. Isso não é prova
+automática de constitucionalidade material nem de toda a iniciativa reservada.
+Identidades de entidades, efeitos materiais e especificidade são qualificações
+externas ligadas a esse texto, não análise semântica automática de português.
+
+O histórico de criação distingue ausência, instituição autorizada e pessoa
+constituída. Autarquia, incluindo fundação autárquica juridicamente qualificada,
+é criada pela lei específica eficaz. Empresa pública, sociedade de economia
+mista e fundação pública de direito privado passam por autorização e posterior
+constituição, com atos constitutivos e registros exigíveis certificados. Não
+há passo direto de ausência para pessoa privada apenas pela autorização.
+Todo histórico iniciado conserva uma lei específica com efeito correspondente
+à identidade e à forma da entidade. O estado constituído encerra este protocolo;
+alteração, extinção e desestatização exigirão modelos próprios.
+
+A natureza de uma fundação depende de qualificação jurídica, conforme a
+[ADI 191 do STF](https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?classe=ADI&numero=191).
+Na constituição da fundação de direito privado, exige-se área coberta por lei
+complementar ou legislação pré-constitucional recebida com essa força e
+aplicável. Não se exige que toda base tenha sido originalmente editada com
+nome de lei complementar: a recepção do DL 200/1967 foi reconhecida na
+[ADI 4197, informativo 1085 do STF](https://www.stf.jus.br/arquivo/informativo/documento/informativo1085.htm).
+A avaliação da área ocorre no passo de constituição, sem certificar validade
+integral de toda lei autorizativa ou enumerar atividades fundacionais.
+
+No XX, a entidade matriz deve estar qualificada no XIX e a operação concreta
+coberta pelo escopo legislativo. Autorização para subsidiárias e para participar
+de empresa privada são efeitos distintos; criar ou autorizar a matriz não
+concede automaticamente ambos. Admite-se autorização geral pertinente à
+matriz, conforme a [ADI 1649 do STF](https://noticias.stf.jus.br/postsnoticias/supremo-julga-improcedente-adi-contra-lei-que-permite-petrobras-criar-subsidiarias/),
+sem exigir nova lei específica para cada subsidiária. Identidade da matriz,
+alcance material e condições societárias permanecem certificados. O modelo
+não autoriza genericamente operações fora desse alcance nem decide alienação
+de controle, regras concorrenciais ou todo o regime de empresas estatais.

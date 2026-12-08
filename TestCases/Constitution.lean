@@ -28,6 +28,7 @@ import TestCases.PublicRecruitment
 import TestCases.PublicAccumulation
 import TestCases.PublicCivilLiability
 import TestCases.PublicServiceStability
+import TestCases.AdministrativeEntities
 
 namespace Leis.Tests
 
