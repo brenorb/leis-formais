@@ -9,6 +9,30 @@
       "sha256": "8a62db87ed90efd4fbabab15aec8c8c000142ad7df6cff665f9e0faeff51a635",
       "bytes": 18361,
       "purpose": "Referência complementar ao art. 62 da CF: suspensão dos prazos no recesso (art. 18)."
+    },
+    {
+      "local_path": "emc-97-2017-10-04.md",
+      "upstream_path": "federal/emendas-constitucionais/2017/emc-97-2017-10-04.md",
+      "git_blob_sha1": "bf4cb7c9e7c9decb154877d906eae72614179b11",
+      "sha256": "05fed54cb26506d1651efcb12e231cf5b07657a8bda8df9e20f627b51e346a13",
+      "bytes": 6829,
+      "purpose": "Transições do art. 17: cláusula de desempenho por eleição e coligações proporcionais."
+    },
+    {
+      "local_path": "emc-117-2022-04-05.md",
+      "upstream_path": "federal/emendas-constitucionais/2022/emc-117-2022-04-05.md",
+      "git_blob_sha1": "852052d9868f95789920fb0a88750ac5ba46f4fa",
+      "sha256": "d2dcc3cdf82eecb01483a1ecfe592e746297667ee6c76d2d737e65a7a873d37c",
+      "bytes": 5269,
+      "purpose": "Art. 17 §§ 7º–8º: recursos para participação política e candidaturas de mulheres."
+    },
+    {
+      "local_path": "emc-133-2024-08-22.md",
+      "upstream_path": "federal/emendas-constitucionais/2024/emc-133-2024-08-22.md",
+      "git_blob_sha1": "6ecea43c1fad29af74d391155672411f1a681ab6",
+      "sha256": "c47099976cff9407a3a883536c831d4e8e4ba103b98a8b2f3188c1c955397664",
+      "bytes": 8137,
+      "purpose": "Art. 17 § 9º: financiamento de candidaturas pretas e pardas e disposições de transição."
     }
   ]
 }

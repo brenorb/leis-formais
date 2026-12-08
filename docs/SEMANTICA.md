@@ -15,6 +15,7 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 14, §§ 5º–7º e 10 | `executiveHeadNextTermMeetsArt14Paragraph5`, `ElectoralFamilyContext` | Terceiro período executivo consecutivo bloqueado; antecedência de seis meses para renúncia; parentesco e exceção de titular em reeleição; prazo e provas na impugnação | Contagem de substituições, parentesco, calendário e enquadramento territorial certificados; sem julgamento de inelegibilidades ou ação judicial |
 | Art. 15 | `PoliticalRightsRestrictionFacts` | Cassação vedada; efeitos de condenação penal requerem trânsito em julgado e duração atual; deficiência isolada não é fundamento | Não escolhe perda ou suspensão para cada hipótese nem formaliza estatutos, tratados ou procedimento judicial |
 | Art. 16 | `ElectoralProcessLawTiming` | Vigência pode coexistir com inaplicabilidade ao pleito | Enquadramento na janela constitucional anual é certificado; sem calendário ou escolha de interpretação para aniversário exato |
+| Art. 17, § 3º e EC 97/2017 art. 3º | `PartyPerformanceFacts`, `partyPerformanceThresholdMet` | Vias por votos ou cadeiras são alternativas; UF distintas; um terço exige arredondamento para cima; critério definitivo implica o de 2026 | Dados de votos, titulares e distribuição de cadeiras são certificados; não calcula apuração nem concede acesso aos fundos |
 | Art. 5º, XI e XVI | `HomeEntryContext`, `MeetingContext` | Ordem judicial isolada exige dia; socorro é exceção independente; reunião armada ou que frustre anterior não satisfaz o inciso | Consentimento válido, flagrante, socorro, aviso e demais fatos são certificados; jurisprudência não modelada |
 | Art. 5º, XIX | `associationRestrictionMeetsArt5XIX` | Dissolução compulsória exige decisão final; suspensão exige decisão judicial | Verifica só essas condições, sem procedimento processual |
 | Art. 5º, XXXIX e XL | `criminalLegalityMeetsArt5XXXIX`, `penalTemporalApplicationMeetsArt5XL` | Lei posterior prejudicial não retroage; definição e pena exigem anterioridade; retroatividade benéfica admitida | Tempos são instantes de vigência certificados; benefício ao réu é classificação externa |
@@ -103,3 +104,25 @@ necessárias separadas. O projeto ainda não os reúne em uma decisão completa 
 registro de candidatura, nem formaliza todas as causas de inelegibilidade da
 legislação complementar. O parâmetro de ausência de outros impedimentos deve
 ser juridicamente comprovado; não é calculado pelo modelo.
+
+## Transição da cláusula de desempenho partidário
+
+O texto definitivo do art. 17 § 3º deve ser lido com o art. 3º da
+[EC 97/2017 preservada na fonte](../sources/support/emc-97-2017-10-04.md).
+O ciclo selecionado é o da eleição para a Câmara dos Deputados que determina
+o acesso na legislatura seguinte. Os regimes anteriores a 2018 ainda não estão
+modelados. As cotas das ECs 117/2022 e 133/2024 também estão preservadas como
+fontes complementares identificadas por blob e SHA-256.
+
+| Eleição de referência | Votos válidos nacionais | Votos por UF qualificada | Deputados eleitos pela via alternativa | Dispersão em cada via |
+| --- | ---: | ---: | ---: | --- |
+| 2018 | 1,5% | 1% | 9 | Pelo menos 1/3 das UF |
+| 2022 | 2% | 1% | 11 | Pelo menos 1/3 das UF |
+| 2026 | 2,5% | 1,5% | 13 | Pelo menos 1/3 das UF |
+| 2030 e seguintes | 3% | 2% | 15 | Pelo menos 1/3 das UF |
+
+Os percentuais usam multiplicação inteira em milésimos, com denominadores
+positivos e limites físicos de votos e cadeiras. Identificadores finitos e
+provas de não duplicação impedem contar a mesma UF várias vezes. As UF da
+via de cadeiras têm, cada uma, pelo menos um eleito; o número de UF não pode
+superar o total de deputados informado.

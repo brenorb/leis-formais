@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 21 / 424 |
+| Artigos com algum modelo semântico parcial | 22 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 142 |
-| Cenários Lean positivos e negativos | 225 |
+| Teoremas nomeados escritos nos módulos semânticos | 148 |
+| Cenários Lean positivos e negativos | 243 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -34,6 +34,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | 14 | §§ 1º–7º e 10: voto, elegibilidade, idades, reeleição, renúncia, parentesco e impugnação; regras militares e outros recortes pendentes | [`mandatory_voting_requires_age_range`](Leis/Constitution/PoliticalRights.lean#L52); [`illiterate_person_never_has_mandatory_vote`](Leis/Constitution/PoliticalRights.lean#L65); [`conscript_vote_unavailable`](Leis/Constitution/PoliticalRights.lean#L70); [`presidential_candidate_requires_native_nationality`](Leis/Constitution/PoliticalRights.lean#L124); [`unregistered_candidate_blocked`](Leis/Constitution/PoliticalRights.lean#L130); [`illiterate_candidate_blocked`](Leis/Constitution/PoliticalRights.lean#L135); [`third_consecutive_executive_period_blocked`](Leis/Constitution/PoliticalRights.lean#L149); [`existing_mandate_reelection_exception`](Leis/Constitution/PoliticalRights.lean#L201); [`mandate_challenge_requires_evidence`](Leis/Constitution/PoliticalRights.lean#L221) |
 | 15 | vedação de cassação e fundamentos necessários de perda ou suspensão, com classificações legais certificadas | [`political_rights_cassation_always_forbidden`](Leis/Constitution/PoliticalRights.lean#L255); [`disability_alone_not_a_political_rights_loss_ground`](Leis/Constitution/PoliticalRights.lean#L259); [`criminal_effects_without_final_judgment_insufficient`](Leis/Constitution/PoliticalRights.lean#L264) |
 | 16 | distinção entre vigência e aplicabilidade eleitoral, com janela anual certificada externamente | [`in_force_does_not_entail_electoral_applicability`](Leis/Constitution/PoliticalRights.lean#L292); [`law_within_one_year_window_not_applicable`](Leis/Constitution/PoliticalRights.lean#L297) |
+| 17 | § 3º e EC 97/2017 art. 3º: duas vias de cláusula de desempenho e transições de 2018 a 2030 | [`one_third_spread_uses_ceiling`](Leis/Constitution/PartyPerformance.lean#L90); [`positive_seat_allocations_bound_unit_count`](Leis/Constitution/PartyPerformance.lean#L93); [`party_vote_route_sufficient`](Leis/Constitution/PartyPerformance.lean#L102); [`party_seat_route_sufficient`](Leis/Constitution/PartyPerformance.lean#L107); [`party_both_failed_routes_block_threshold`](Leis/Constitution/PartyPerformance.lean#L112); [`final_party_rule_implies_2026_rule`](Leis/Constitution/PartyPerformance.lean#L122) |
 | 47 | caput: quórum de presença e maioria de votos em votação binária | [`no_ordinary_without_attendance`](Leis/Constitution/Voting.lean#L53); [`tied_vote_not_ordinary`](Leis/Constitution/Voting.lean#L58) |
 | 59 | incisos I–VII: sete espécies normativas | [`legislative_instruments_complete`](Leis/Constitution/Legislation.lean#L27); [`seven_legislative_instruments`](Leis/Constitution/Legislation.lean#L31) |
 | 60 | iniciativa e condições modeladas dos §§ 1º–5º; promulgação como tipo | [`amendment_all_rounds_have_attendance`](Leis/Constitution/Amendment.lean#L139); [`intervention_blocks_amendment`](Leis/Constitution/Amendment.lean#L151); [`defense_blocks_amendment`](Leis/Constitution/Amendment.lean#L160); [`siege_blocks_amendment`](Leis/Constitution/Amendment.lean#L169); [`protected_separation_blocks`](Leis/Constitution/Amendment.lean#L178); [`no_same_session_resubmission`](Leis/Constitution/Amendment.lean#L184) |
@@ -69,7 +70,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 14 | [linha 457](sources/constituicao.md#L457) | parcial |
 | CF | 15 | [linha 525](sources/constituicao.md#L525) | parcial |
 | CF | 16 | [linha 537](sources/constituicao.md#L537) | parcial |
-| CF | 17 | [linha 541](sources/constituicao.md#L541) | texto |
+| CF | 17 | [linha 541](sources/constituicao.md#L541) | parcial |
 | CF | 18 | [linha 577](sources/constituicao.md#L577) | texto |
 | CF | 19 | [linha 587](sources/constituicao.md#L587) | texto |
 | CF | 20 | [linha 597](sources/constituicao.md#L597) | texto |

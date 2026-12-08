@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 21,
+  "partially_modeled_articles": 22,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 142,
-  "lean_scenarios": 225,
+  "authored_named_theorems": 148,
+  "lean_scenarios": 243,
   "articles": [
     {
       "section": "permanent",
@@ -261,8 +261,21 @@
       "number": "17",
       "start_line": 541,
       "end_line": 572,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "§ 3º e EC 97/2017 art. 3º: duas vias de cláusula de desempenho e transições de 2018 a 2030",
+        "modules": [
+          "PartyPerformance"
+        ],
+        "theorems": [
+          "one_third_spread_uses_ceiling",
+          "positive_seat_allocations_bound_unit_count",
+          "party_vote_route_sufficient",
+          "party_seat_route_sufficient",
+          "party_both_failed_routes_block_threshold",
+          "final_party_rule_implies_2026_rule"
+        ]
+      }
     },
     {
       "section": "permanent",
