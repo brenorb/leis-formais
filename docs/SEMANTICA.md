@@ -643,3 +643,43 @@ incompatíveis. Pessoas do mesmo grupo podem ser alocadas em unidades diferentes
 As provas não classificam pessoas, nem decidem identidade de gênero, adequação
 de instalações, lotação, regime de cumprimento ou todas as normas da execução
 penal. Esses enquadramentos e a jurisprudência específica permanecem externos.
+
+## Estrutura geral dos direitos fundamentais
+
+`RightsFramework.lean` acrescenta recortes do caput, I e §§ 1º, 2º e 4º do
+art. 5º. O catálogo do caput contém vida, liberdade, igualdade, segurança e
+propriedade; a garantia institucional exige proteção de cada item, igualdade
+perante a lei e ausência de discriminação constitucionalmente injustificada.
+A completude da enumeração é uma prova de dados; o enquadramento jurídico e
+a concretização integral de cada direito continuam externos.
+
+O âmbito pessoal inclui brasileiros, estrangeiros residentes e outras
+hipóteses de proteção fundamental certificadas. Não se usa a ausência de
+residência para excluir todo direito fundamental de estrangeiros, distinção
+reconhecida pelo [STF](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=5&abrirBase=CF).
+Falta de certificação desse âmbito não prova inexistência de direitos. O I
+controla distinções de direitos e de obrigações entre homens e mulheres com
+justificações constitucionais certificadas separadamente, sem exigir tratamento
+idêntico em qualquer situação nem declarar válida uma distinção por constar
+em lei. O modelo não classifica identidade de gênero ou esgota a igualdade
+material, as ações afirmativas e os direitos de outras pessoas.
+
+No § 1º, aplicação imediata não é definida como concretização automática de
+todos os efeitos sem regulamentação. As provas preservam a compatibilidade
+entre aplicabilidade reconhecida e necessidade de medidas regulatórias, sem
+permitir que esta elimine o requisito de aplicabilidade imediata. Eficácia,
+omissão e medidas judiciais cabíveis ainda exigem modelos próprios.
+
+O § 2º proíbe excluir um direito qualificado apenas por não estar expresso
+no texto. Derivação do regime ou dos princípios é certificada; a fonte de
+tratado exige também que o Brasil seja parte. Não se cria hierarquia
+constitucional automática para todos os tratados. Ausência de qualificação
+por uma fonte não afasta eventual fundamento por outra. O § 3º continua
+tratado no protocolo de aprovação qualificada e com incorporação externa.
+
+O § 4º verifica reconhecimento da submissão à jurisdição do TPI cuja criação
+teve adesão do Brasil. Há prova de compatibilidade desse reconhecimento com
+a vedação de extradição do brasileiro nato: são relações distintas. O modelo
+não decide competência do TPI, complementaridade, admissibilidade, entrega,
+imunidades ou execução de ordens em um caso concreto. Nenhum destes recortes
+declara o art. 5º semanticamente completo.

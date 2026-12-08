@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 28,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 323,
-  "lean_scenarios": 777,
+  "authored_named_theorems": 333,
+  "lean_scenarios": 795,
   "articles": [
     {
       "section": "permanent",
@@ -91,7 +91,7 @@
       "end_line": 282,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto; XXII–XXVI e XXX–XXXI: propriedade, desapropriação geral, requisição, pequena propriedade rural e sucessão; II–III, VI–IX, XIII, XV, XVII–XVIII e XX: liberdades individuais e associativas; IV–V, X, XII, XIV, XXXIII–XXXIV e LXXIX: expressão, informação, privacidade e dados; XXVII–XXIX e XXXII: direitos autorais, propriedade industrial e consumidor; XXXVI e XLVIII: segurança jurídica e cadastro de separação penal",
+        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto; XXII–XXVI e XXX–XXXI: propriedade, desapropriação geral, requisição, pequena propriedade rural e sucessão; II–III, VI–IX, XIII, XV, XVII–XVIII e XX: liberdades individuais e associativas; IV–V, X, XII, XIV, XXXIII–XXXIV e LXXIX: expressão, informação, privacidade e dados; XXVII–XXIX e XXXII: direitos autorais, propriedade industrial e consumidor; XXXVI e XLVIII: segurança jurídica e cadastro de separação penal; caput, I e §§ 1º, 2º e 4º: igualdade, âmbito pessoal, aplicação, catálogo aberto e TPI",
         "modules": [
           "FundamentalRights",
           "ConstitutionalRemedies",
@@ -103,7 +103,8 @@
           "FundamentalFreedoms",
           "InformationPrivacy",
           "CreativeEconomicRights",
-          "LegalCertaintyCustody"
+          "LegalCertaintyCustody",
+          "RightsFramework"
         ],
         "theorems": [
           "judicial_entry_alone_requires_daytime",
@@ -216,7 +217,16 @@
           "legal_certainty_checks_accumulate",
           "incompatible_penal_groups_require_distinct_establishments",
           "removing_penal_placements_preserves_separation",
-          "adding_penal_placement_requires_compatibility_with_existing_roster"
+          "adding_penal_placement_requires_compatibility_with_existing_roster",
+          "art5_core_rights_catalogue_complete",
+          "established_person_protection_includes_every_core_right",
+          "nonresident_foreigner_can_have_established_fundamental_protection_scope",
+          "equality_in_rights_does_not_excuse_unjustified_unequal_obligations",
+          "immediate_applicability_compatible_with_need_for_regulation",
+          "need_for_regulation_does_not_remove_immediate_applicability_requirement",
+          "principle_derived_fundamental_right_cannot_be_excluded_solely_for_not_being_written",
+          "treaty_not_binding_brazil_does_not_establish_this_open_catalogue_basis",
+          "ICC_jurisdiction_recognition_does_not_negate_native_extradition_bar"
         ]
       }
     },

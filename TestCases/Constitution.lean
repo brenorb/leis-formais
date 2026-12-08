@@ -16,6 +16,7 @@ import TestCases.FundamentalFreedoms
 import TestCases.InformationPrivacy
 import TestCases.CreativeEconomicRights
 import TestCases.LegalCertaintyCustody
+import TestCases.RightsFramework
 
 namespace Leis.Tests
 
