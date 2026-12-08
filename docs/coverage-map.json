@@ -45,9 +45,9 @@
     "theorems": ["in_force_does_not_entail_electoral_applicability", "law_within_one_year_window_not_applicable"]
   },
   "17": {
-    "scope": "§ 3º e EC 97/2017 art. 3º: duas vias de cláusula de desempenho e transições de 2018 a 2030",
-    "modules": ["PartyPerformance"],
-    "theorems": ["one_third_spread_uses_ceiling", "positive_seat_allocations_bound_unit_count", "party_vote_route_sufficient", "party_seat_route_sufficient", "party_both_failed_routes_block_threshold", "final_party_rule_implies_2026_rule"]
+    "scope": "caput e §§ 1º–6º: condições de funcionamento, registro, coligações, desempenho por ciclo e migração partidária; cotas pendentes",
+    "modules": ["PartyPerformance", "PoliticalParties"],
+    "theorems": ["one_third_spread_uses_ceiling", "positive_seat_allocations_bound_unit_count", "party_vote_route_sufficient", "party_seat_route_sufficient", "party_both_failed_routes_block_threshold", "final_party_rule_implies_2026_rule", "foreign_entity_financing_blocks_party_operation", "paramilitary_organization_blocks_party_operation", "post2020_proportional_coalition_forbidden", "performance_exception_prevents_party_departure_loss", "party_consent_prevents_departure_loss", "migration_does_not_change_election_funding_reference"]
   },
   "47": {
     "scope": "caput: quórum de presença e maioria de votos em votação binária",

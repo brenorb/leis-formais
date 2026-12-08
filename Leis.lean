@@ -14,3 +14,4 @@ import Leis.Constitution.Foundations
 import Leis.Constitution.Nationality
 import Leis.Constitution.PoliticalRights
 import Leis.Constitution.PartyPerformance
+import Leis.Constitution.PoliticalParties

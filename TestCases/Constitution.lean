@@ -1,6 +1,7 @@
 import Leis
 import TestCases.PoliticalRights
 import TestCases.PartyPerformance
+import TestCases.PoliticalParties
 
 namespace Leis.Tests
 
