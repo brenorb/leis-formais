@@ -30,6 +30,7 @@ import TestCases.PublicCivilLiability
 import TestCases.PublicServiceStability
 import TestCases.AdministrativeEntities
 import TestCases.PublicProcurement
+import TestCases.AdministrativeGovernance
 
 namespace Leis.Tests
 

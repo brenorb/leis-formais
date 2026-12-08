@@ -1194,3 +1194,57 @@ preservar as condições efetivas da proposta nos termos da lei. Não se equipar
 essa preservação à imutabilidade de preço nominal: revisão, reajuste e
 reequilíbrio dependem de qualificação legal externa. Critério de julgamento,
 habilitação integral, fases regimentais, impugnações e execução ficam pendentes.
+
+### Publicidade, participação e governança administrativa
+
+`AdministrativeGovernance.lean` recorta o art. 37 XVIII, XXII e §§ 1º, 3º,
+8º e 16. A publicidade institucional tem âmbito/conteúdo qualificados,
+finalidades educativas, informativas ou de orientação social e elementos
+identificadores sem promoção pessoal qualificada de autoridade/servidor.
+Uma finalidade educativa não neutraliza nome, símbolo, imagem ou slogan
+promocional; a qualificação segue a distinção presente na
+[jurisprudência do STF](https://noticias.stf.jus.br/postsnoticias/stf-derruba-regras-do-df-sobre-divulgacao-de-atos-de-autoridades-publicas/).
+Identificação legítima não é tratada como proibição automática de todo nome.
+Não se classifica conteúdo audiovisual automaticamente nem se afasta a
+necessidade de observar outras normas constitucionais e eleitorais.
+
+O framework do § 3º exige formas de participação e reclamações reguladas,
+serviços de atendimento mantidos, avaliações periódicas externa e interna,
+acesso regulado com garantias do art. 5º e representação por exercício
+negligente/abusivo. Os fatos de implementação são certificados, sem afirmar
+que todo serviço brasileiro cumpre esses deveres. A resposta concreta a pedido
+qualificado reutiliza `PublicInformationRequest`: se o dever de divulgação
+estiver estabelecido, exige fornecimento dentro do relógio legal já modelado.
+Participação não remove privacidade, sigilos ou outros limites constitucionais.
+Quando esse dever específico não está estabelecido, o predicado não decide
+todo o regime de resposta, fundamentação de negativa ou acesso parcial.
+A [Lei 13.460/2017](https://planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm)
+e a LAI ainda dependem de formalização própria; não se fixam prazos ou
+periodicidades legais como se fossem números enunciados pela Constituição.
+
+No § 8º, contrato de ampliação de autonomia tem âmbito administrativo e
+partes competentes certificados, metas fixadas não vazias e disciplina legal
+de duração, controles/critérios de avaliação, direitos/obrigações/responsabilidade
+dos dirigentes e remuneração. Metas não substituem controles; contrato não
+autoriza livre alteração de salários ou dispensa de outras reservas legais.
+Esse é um recorte constitucional; a [Lei 13.934/2019](https://planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13934.htm)
+e a execução/inexecução do contrato ainda não são formalizadas. Fixação de
+metas não é prova de resultado alcançado.
+
+No § 16, a avaliação qualificada precisa ser realizada e divulgar objeto e
+resultados na forma da lei, respeitando salvaguardas constitucionais. A
+representação de avaliadores exige uma identidade no modo individual ou
+duas ou mais distintas no conjunto: repetir uma identidade não cria cooperação.
+Essa condição expressa o modo representado, não um quórum constitucional
+autônomo. Avaliação de uma política não prova avaliação de todas as políticas,
+sucesso da política ou cumprimento material de todos os seus objetivos.
+
+O XVIII verifica precedência sobre os demais setores administrativos quando
+competência/jurisdição e aplicação legal estão qualificadas, sem criar
+superioridade genérica sobre outros Poderes. No XXII, exigem-se carreiras
+específicas, recursos prioritários, atuação integrada, mecanismos de
+compartilhamento de cadastros/informações fiscais na forma da lei ou convênio
+e salvaguardas de sigilo. Compartilhamento administrativo não significa
+divulgação pública irrestrita, nem prioridade corresponde a percentual fixo
+de orçamento. Competência concreta, vínculos funcionais e regimes de acesso
+e cooperação continuam certificados externamente.

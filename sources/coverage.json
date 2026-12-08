@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 44,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 454,
-  "lean_scenarios": 1124,
+  "authored_named_theorems": 463,
+  "lean_scenarios": 1167,
   "articles": [
     {
       "section": "permanent",
@@ -823,14 +823,15 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária",
         "modules": [
           "PublicRecruitment",
           "PublicAccumulation",
           "PublicCivilLiability",
           "PublicServiceStability",
           "AdministrativeEntities",
-          "PublicProcurement"
+          "PublicProcurement",
+          "AdministrativeGovernance"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -879,7 +880,16 @@
           "direct_contracting_requires_concretely_qualified_legal_exception",
           "tender_cannot_award_to_unlisted_competitor",
           "procurement_contract_must_reference_selected_proposal",
-          "explicit_payment_clause_does_not_replace_effective_proposal_conditions"
+          "explicit_payment_clause_does_not_replace_effective_proposal_conditions",
+          "educational_purpose_does_not_excuse_personal_promotion",
+          "internal_service_review_does_not_replace_external_assessment",
+          "qualified_user_access_requires_timely_response",
+          "user_participation_does_not_remove_constitutional_disclosure_guards",
+          "autonomy_contract_without_fixed_performance_targets_fails",
+          "performance_targets_do_not_replace_management_controls",
+          "repeating_same_evaluator_does_not_create_joint_evaluation",
+          "completed_policy_assessment_does_not_replace_result_disclosure",
+          "integrated_tax_action_does_not_waive_sharing_legal_basis"
         ]
       }
     },
