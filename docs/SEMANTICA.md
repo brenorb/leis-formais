@@ -231,3 +231,18 @@ representação eleita não é modelada como substituta do sindicato em negocia�
 coletiva. Também permanecem pendentes a prescrição do art. 7º XXIX, o regime
 de contribuição do art. 8º IV e as condições legais das categorias do seu
 parágrafo único, entre outros recortes dos direitos trabalhistas.
+
+## Fontes complementares das garantias individuais
+
+O manifesto complementar preserva as Súmulas
+[629](../sources/support/sumula-629.md),
+[630](../sources/support/sumula-630.md) e
+[Vinculante 25](../sources/support/sumula-vinculante-25.md) da mesma revisão
+de `ctresb/leis`. Os dois primeiros enunciados distinguem o mandado de segurança
+coletivo da representação associativa geral. O terceiro afasta prisão civil de
+depositário infiel, qualquer que seja a modalidade de depósito, conforme
+[referência oficial do STF](https://jurisprudencia.stf.jus.br/pages/search/seq-sumula774/false).
+O registro reproduzido do CNJ contém metadados históricos que não usamos como
+datas de aprovação ou vigência da súmula: a rastreabilidade dos bytes da fonte
+não certifica a correção de todos os seus metadados. A inclusão destes arquivos
+não aumenta, por si só, a cobertura semântica.

@@ -44,6 +44,30 @@
       "upstream_captured_on": "2026-10-20",
       "encoding": "cp1252",
       "purpose": "Transições, vigência, proteção salarial e exceções do art. 7º da CF."
+    },
+    {
+      "local_path": "sumula-629.md",
+      "upstream_path": "jurisprudencia/stf/sumulas/sumula-629.md",
+      "git_blob_sha1": "c42ff59316b7fdffb6c478680c4705b77af652df",
+      "sha256": "2678b8bf1e3ed0f0934e92d3624d350541849a76d3e7f0a827bbbd4e2262af74",
+      "bytes": 1178,
+      "purpose": "Art. 5º LXX: dispensa de autorização dos associados no mandado de segurança coletivo por entidade de classe."
+    },
+    {
+      "local_path": "sumula-630.md",
+      "upstream_path": "jurisprudencia/stf/sumulas/sumula-630.md",
+      "git_blob_sha1": "c2a06f20a7a3b68bc08ef6bbf71a2cc81943cd09",
+      "sha256": "09eefae645c2dc74104f7f8d8906198c11118426d8cf82b3811d8509d706c261",
+      "bytes": 842,
+      "purpose": "Art. 5º LXX: defesa de apenas parte da categoria no mandado de segurança coletivo."
+    },
+    {
+      "local_path": "sumula-vinculante-25.md",
+      "upstream_path": "jurisprudencia/stf/sumulas-vinculantes/sumula-vinculante-25.md",
+      "git_blob_sha1": "f18e6f7b75b5b6e0c75aa6f8c73dc68b469ea8b3",
+      "sha256": "6684bdd07af29a2ebd44989c6a9bc18cab88f866ae3097fdce64a9efe188a4ff",
+      "bytes": 1374,
+      "purpose": "Art. 5º LXVII: vedação de prisão civil de depositário infiel em qualquer modalidade."
     }
   ]
 }
