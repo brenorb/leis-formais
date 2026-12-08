@@ -1,0 +1,10 @@
+name = "leis_formais"
+version = "0.1.0"
+defaultTargets = ["Leis", "verification"]
+
+[[lean_lib]]
+name = "Leis"
+
+[[lean_exe]]
+name = "verification"
+root = "Verification"

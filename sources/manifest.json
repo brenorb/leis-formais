@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/ctresb/leis",
+  "commit": "c9f21b4ab11aa0d7ca6fe861d75028e94219c2d6",
+  "path": "constituicao.md",
+  "git_blob_sha1": "7640b498b022aaa94babf7772fd225f6780606e2",
+  "sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
+  "bytes": 722006,
+  "captured_on": "2026-12-08",
+  "source_edition": "texto compilado do Planalto, obtido pela fonte em 2026-10-20",
+  "official_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+}
