@@ -23,3 +23,4 @@ import Leis.Constitution.ConstitutionalRemedies
 import Leis.Constitution.CustodyGuarantees
 import Leis.Constitution.ProceduralGuarantees
 import Leis.Constitution.CriminalGuarantees
+import Leis.Constitution.HumanRightsTreaties

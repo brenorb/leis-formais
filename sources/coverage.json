@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 28,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 259,
-  "lean_scenarios": 553,
+  "authored_named_theorems": 271,
+  "lean_scenarios": 581,
   "articles": [
     {
       "section": "permanent",
@@ -91,13 +91,14 @@
       "end_line": 282,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial",
+        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial; § 3º: histórico de quatro turnos qualificados de tratados de direitos humanos, com identidade de texto",
         "modules": [
           "FundamentalRights",
           "ConstitutionalRemedies",
           "CustodyGuarantees",
           "ProceduralGuarantees",
-          "CriminalGuarantees"
+          "CriminalGuarantees",
+          "HumanRightsTreaties"
         ],
         "theorems": [
           "judicial_entry_alone_requires_daytime",
@@ -151,7 +152,17 @@
           "successor_without_transferred_property_has_no_positive_execution",
           "successor_budget_cannot_be_reused_for_each_execution",
           "positive_successor_reparation_requires_legal_extension",
-          "general_penalty_law_does_not_replace_individual_assessment"
+          "general_penalty_law_does_not_replace_individual_assessment",
+          "treaty_step_preserves_procedure_invariant",
+          "treaty_history_preserves_procedure_invariant",
+          "completed_human_rights_treaty_history_has_qualified_approval",
+          "qualified_treaty_has_exactly_four_rounds",
+          "treaty_different_senate_text_cannot_be_reachable",
+          "qualified_treaty_every_round_has_attendance",
+          "qualified_treaty_records_two_distinct_turns",
+          "completed_treaty_history_has_no_further_voting_step",
+          "non_human_rights_subject_cannot_gain_qualified_treaty_approval",
+          "qualified_votes_alone_do_not_establish_domestic_treaty_equivalence"
         ]
       }
     },

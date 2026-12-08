@@ -409,3 +409,39 @@ permanecem externos. O modelo não transmite multa penal como dívida hereditár
 O XLVI verifica disciplina legal e avaliação individual certificada, sem ainda
 formalizar a dosimetria, a lista aberta de espécies de pena ou todos os critérios
 de individualização. Estes recortes permanecem parciais.
+
+## Tratados de direitos humanos: aprovação qualificada
+
+`HumanRightsTreaties.lean` formaliza um protocolo restrito do art. 5º § 3º.
+Cada passo acrescenta uma votação de uma Casa a um texto fixo. O registro
+contém o índice do turno, os votos e a versão aprovada. O primeiro registro
+da Casa deve ser do primeiro turno e o segundo, do segundo; o mesmo registro
+não pode substituir dois turnos. Os denominadores são os membros de cada Casa,
+com presença e totais físicos verificados pelo tipo `Ballot`.
+
+Por indução no histórico, são provados o máximo de dois turnos por Casa, a
+ordem dos turnos em cada Casa, a identidade textual e o quórum de três quintos
+em todos os registros. A aprovação qualificada exige exatamente dois turnos
+em cada Casa e matéria de direitos humanos certificada. Maioria conjunta,
+votação excedente em outro turno ou aprovação de uma versão diferente não
+compensam a insuficiência. A conclusão também implica quórum de presença em
+todos os turnos e impede novo passo neste protocolo já completo.
+
+Não é imposta ordem entre as Casas por este recorte do § 3º. A possibilidade
+de um histórico começar no Senado nos testes expressa essa ausência no modelo,
+não afirma que qualquer rito regimental concreto permita tal início. Iniciativa
+de PEC, promulgação por duas Mesas e outras regras específicas do art. 60 não
+são incorporadas ao rito por mera semelhança de quórum.
+
+A aprovação qualificada e a incorporação são resultados distintos. O predicado
+de equivalência constitucional interna também exige certificação externa de
+incorporação. Ele não produz celebração, decreto legislativo, ratificação,
+vigência ou promulgação executiva. A distinção entre essas fases é discutida
+pelo [STF no RE 349703](https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?classe=RE&numero=349703).
+Não se presume vigência doméstica apenas porque o Congresso aprovou o texto.
+
+Reservas, declarações interpretativas, emendas durante a tramitação, mudanças
+de composição das Casas, intervalos regimentais e todo o rito de incorporação
+continuam pendentes. A igualdade de String compara versões certificadas; não
+resolve se duas redações, idiomas ou reservas são juridicamente equivalentes.
+Os §§ 1º, 2º e 4º do art. 5º ainda não recebem semântica deste módulo.
