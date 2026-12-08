@@ -25,9 +25,9 @@
     "theorems": ["popular_initiative_requires_five_states", "below_one_percent_blocks", "insufficient_states_blocks", "insufficient_local_signatures_blocks", "reserved_subject_requires_president", "citizen_petition_cannot_override_presidential_reservation", "citizen_introduction_requires_qualifying_petition", "introduced_promulgated_bill_preserves_bicameral_approval"]
   },
   "62": {
-    "scope": "caput, § 1º, prazos, recesso, reedição e exceções dos §§ 11–12; §§ 2º, 5º, 6º e 9º pendentes",
-    "modules": ["ProvisionalMeasure"],
-    "theorems": ["recess_pauses_mp_clock", "mp_without_urgency_blocked", "complementary_subject_blocks_mp", "pending_mp_expires_after_extension", "altered_conversion_preserves_mp", "mp_cannot_have_third_pending_period", "rejected_mp_cannot_return_in_same_session"]
+    "scope": "caput e recortes dos §§ 1º–12: matéria, tributação, prazos, parecer, juízo de cada Casa, urgência, reedição e preservação",
+    "modules": ["ProvisionalMeasure", "MPDeliberation"],
+    "theorems": ["recess_pauses_mp_clock", "mp_without_urgency_blocked", "complementary_subject_blocks_mp", "pending_mp_expires_after_extension", "altered_conversion_preserves_mp", "mp_cannot_have_third_pending_period", "rejected_mp_cannot_return_in_same_session", "ordinary_tax_increase_requires_conversion_in_issue_year", "future_commission_report_cannot_authorize_merit", "senate_requires_own_prior_admissibility", "mp_joint_session_cannot_replace_separate_merit", "mp_does_not_block_other_house", "mp_out_of_scope_item_not_blocked"]
   },
   "63": {
     "scope": "vedações de aumento de despesa com classificação e exceção certificadas",

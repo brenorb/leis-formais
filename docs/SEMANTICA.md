@@ -28,7 +28,10 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Arts. 47, 65, 66 e 69 | `BillStep`, `BillReachable` | Todo histórico alcançável preserva aprovações necessárias; promulgação exige a mesma versão aprovada nas duas Casas; arquivamento e promulgação encerram o protocolo | Iniciativa, certificação de atos, calendários e publicação são externos; sem veto parcial, rejeição seletiva de emendas ou disposições constitucionais especiais de votação |
 | Art. 62, caput e § 1º | `MPSubject`, `mpIssuanceMeetsModeledConditions` | Urgência e relevância necessárias; matérias vedadas bloqueiam; exceção de crédito extraordinário exige certificação | Outras vedações constitucionais, avaliação material dos pressupostos e jurisprudência ainda pendentes |
 | Art. 62, §§ 3º, 4º, 7º e 12 | `NonRecessDayIndex`, `mpOperationalStatus` | Recesso suspende relógio; período inicial e única extensão; § 12 impede expiração automática no modelo | Fase processual é certificada; não há rastreamento do histórico de conversão ou sanção |
-| Art. 62, §§ 10 e 11 | `mpReissuanceAllowed`, `relationsPreservedByMP` | Reedição bloqueada na mesma sessão; preservação só para atos durante vigência sem decreto após prazo | Identidade material e regime do decreto são entradas; §§ 2º, 5º, 6º e 9º pendentes |
+| Art. 62, §§ 10 e 11 | `mpReissuanceAllowed`, `relationsPreservedByMP` | Reedição bloqueada na mesma sessão; preservação só para atos durante vigência sem decreto após prazo | Identidade material e regime do decreto são entradas |
+| Art. 62, § 2º | `mpTaxNextYearMeetsArt62Paragraph2` | Majoração de imposto fora das cinco exceções exige conversão até fim do ano de edição para efeitos no exercício seguinte | Não resolve anterioridades, calendário, validade ou efeitos em outros exercícios |
+| Art. 62, §§ 5º e 9º | `MPMeritEvidence` | Parecer e juízo próprio de admissibilidade devem anteceder mérito; sessão conjunta não substitui sessões separadas | Tempos e teor dos atos são certificados; não reconstrói o processo de emissão do parecer |
+| Art. 62, § 6º | `mpUrgencyRequired`, `mpUrgencyBlocksHouseItem` | Janela de 45 dias não reinicia na outra Casa; bloqueio só na Casa em tramitação e para item no alcance certificado | Regimento suspende no recesso; classificação dos itens e interpretação do MS 27.931 são externas |
 | Art. 63 | `expenditureAmendmentAllowedUnderArt63` | Aumento de despesa administrativa é vedado; iniciativa presidencial exige exceção orçamentária | Enquadramento da matéria e exceção do art. 166 são certificados externamente |
 | Art. 68 | `delegationMeetsModeledConditions`, `delegatedReviewConforms` | Matérias vedadas, resolução com conteúdo e termos, revisão em votação única sem emendas | Não representa edição, assinatura, publicação ou controle judicial da lei delegada |
 
@@ -61,3 +64,14 @@ art. 61 § 1º no âmbito da administração dos Territórios. O caso `other` n�
 significa iniciativa livre: apenas não aciona a reserva desse parágrafo.
 `IntroducedBillHistory` combina requisitos de iniciativa modelados com a prova
 de tramitação; a combinação continua sujeita às limitações dos dois módulos.
+
+Os módulos de MPs descrevem o regime posterior à EC 32/2001; as MPs anteriores
+mantidas pelo art. 2º da emenda têm regime próprio ainda não modelado. A
+[Resolução 1/2002-CN](../sources/support/rcn-1-2002-05-08.md), art. 18, é referência
+complementar para a suspensão de prazos no recesso e foi preservada no mesmo
+commit de `ctresb/leis` usado para a Constituição, com manifesto próprio.
+
+O alcance do sobrestamento não é tratado como proibição de votar qualquer
+espécie normativa. A decisão do [STF no MS 27.931](https://noticias.stf.jus.br/postsnoticias/stf-decide-que-trancamento-de-pauta-da-camara-por-mps-nao-alcanca-todos-os-projetos-e-propostas/)
+é referência para a necessidade de classificar o item da pauta; a decisão
+completa e sua interpretação ainda não estão formalizadas neste projeto.

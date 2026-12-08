@@ -9,3 +9,4 @@ import Leis.Constitution.LegislativeConstraints
 import Leis.Constitution.FundamentalRights
 import Leis.Constitution.BillProcedure
 import Leis.Constitution.LawInitiative
+import Leis.Constitution.MPDeliberation

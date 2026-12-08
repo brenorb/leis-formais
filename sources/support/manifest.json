@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/ctresb/leis",
+  "commit": "c9f21b4ab11aa0d7ca6fe861d75028e94219c2d6",
+  "files": [
+    {
+      "local_path": "rcn-1-2002-05-08.md",
+      "upstream_path": "federal/resolucoes-congresso/2002/rcn-1-2002-05-08.md",
+      "git_blob_sha1": "155aadac9dfa3c516f8de7dd400f82d54e09beac",
+      "sha256": "8a62db87ed90efd4fbabab15aec8c8c000142ad7df6cff665f9e0faeff51a635",
+      "bytes": 18361,
+      "purpose": "Referência complementar ao art. 62 da CF: suspensão dos prazos no recesso (art. 18)."
+    }
+  ]
+}

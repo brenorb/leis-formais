@@ -306,4 +306,24 @@ example : ¬ billIntroductionMeetsModeledRules (states := 27)
 example : IntroducedBillHistory 27 procedureConfig "versão 1" procedureSent := by
   exact ⟨⟨.other, .citizens, some popularAtThreshold, by decide⟩, procedureSentReachable⟩
 
+example : ¬ mpTaxNextYearMeetsArt62Paragraph2 .otherImposto true false := by decide
+example : mpTaxNextYearMeetsArt62Paragraph2 .otherImposto true true := by decide
+example : mpTaxNextYearMeetsArt62Paragraph2 .otherImposto false false := by decide
+example : mpTaxNextYearMeetsArt62Paragraph2 .financialOperations153V true false := by decide
+example : mpTaxNextYearMeetsArt62Paragraph2 .extraordinaryWar154II true false := by decide
+example : mpMeritMeetsArt62Paragraphs5And9 ⟨some 10, some 11, some 12⟩ .chamber 13 := by decide
+example : mpMeritMeetsArt62Paragraphs5And9 ⟨some 10, some 11, some 12⟩ .senate 13 := by decide
+example : ¬ mpMeritMeetsArt62Paragraphs5And9 ⟨some 10, some 11, some 12⟩ .jointSession 13 := by decide
+example : ¬ mpMeritMeetsArt62Paragraphs5And9 ⟨some 13, some 11, some 12⟩ .senate 13 := by decide
+example : ¬ mpMeritMeetsArt62Paragraphs5And9 ⟨some 14, some 11, some 12⟩ .senate 13 := by decide
+example : ¬ mpMeritMeetsArt62Paragraphs5And9 ⟨some 10, some 11, none⟩ .senate 13 := by decide
+example : ¬ mpMeritMeetsArt62Paragraphs5And9 ⟨none, some 11, some 12⟩ .chamber 13 := by decide
+example : ¬ mpUrgencyRequired ⟨45⟩ .initial := by decide
+example : mpUrgencyRequired ⟨46⟩ .initial := by decide
+example : mpUrgencyRequired ⟨46⟩ .afterChamber := by decide
+example : mpUrgencyBlocksHouseItem ⟨46⟩ .afterChamber .senate true := by decide
+example : ¬ mpUrgencyBlocksHouseItem ⟨46⟩ .afterChamber .chamber true := by decide
+example : ¬ mpUrgencyBlocksHouseItem ⟨46⟩ .afterChamber .senate false := by decide
+example : ¬ mpUrgencyBlocksHouseItem ⟨46⟩ .completed .senate true := by decide
+
 end Leis.Tests
