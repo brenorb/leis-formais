@@ -1,0 +1,2973 @@
+{
+  "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
+  "articles": [
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "1",
+      "start_line": 13,
+      "end_line": 26
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "2",
+      "start_line": 27,
+      "end_line": 28
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "3",
+      "start_line": 29,
+      "end_line": 38
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "4",
+      "start_line": 39,
+      "end_line": 62
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "5",
+      "start_line": 67,
+      "end_line": 282
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "6",
+      "start_line": 285,
+      "end_line": 288
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "7",
+      "start_line": 289,
+      "end_line": 368
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "8",
+      "start_line": 369,
+      "end_line": 388
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "9",
+      "start_line": 389,
+      "end_line": 394
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "10",
+      "start_line": 395,
+      "end_line": 396
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "11",
+      "start_line": 397,
+      "end_line": 398
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "12",
+      "start_line": 401,
+      "end_line": 448
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "13",
+      "start_line": 449,
+      "end_line": 454
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "14",
+      "start_line": 457,
+      "end_line": 524
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "15",
+      "start_line": 525,
+      "end_line": 536
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "16",
+      "start_line": 537,
+      "end_line": 538
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "17",
+      "start_line": 541,
+      "end_line": 572
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "18",
+      "start_line": 577,
+      "end_line": 586
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "19",
+      "start_line": 587,
+      "end_line": 594
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "20",
+      "start_line": 597,
+      "end_line": 624
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "21",
+      "start_line": 625,
+      "end_line": 698
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "22",
+      "start_line": 699,
+      "end_line": 762
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "23",
+      "start_line": 763,
+      "end_line": 790
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "24",
+      "start_line": 791,
+      "end_line": 832
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "25",
+      "start_line": 835,
+      "end_line": 842
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "26",
+      "start_line": 843,
+      "end_line": 852
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "27",
+      "start_line": 853,
+      "end_line": 862
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "28",
+      "start_line": 863,
+      "end_line": 868
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "29",
+      "start_line": 871,
+      "end_line": 960
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "29-A",
+      "start_line": 961,
+      "end_line": 986
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "30",
+      "start_line": 987,
+      "end_line": 1006
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "31",
+      "start_line": 1007,
+      "end_line": 1016
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "32",
+      "start_line": 1021,
+      "end_line": 1030
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "33",
+      "start_line": 1033,
+      "end_line": 1040
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "34",
+      "start_line": 1043,
+      "end_line": 1072
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "35",
+      "start_line": 1073,
+      "end_line": 1082
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "36",
+      "start_line": 1083,
+      "end_line": 1100
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "37",
+      "start_line": 1105,
+      "end_line": 1200
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "38",
+      "start_line": 1201,
+      "end_line": 1212
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "39",
+      "start_line": 1217,
+      "end_line": 1242
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "40",
+      "start_line": 1243,
+      "end_line": 1322
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "41",
+      "start_line": 1323,
+      "end_line": 1338
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "42",
+      "start_line": 1343,
+      "end_line": 1350
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "43",
+      "start_line": 1353,
+      "end_line": 1374
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "44",
+      "start_line": 1383,
+      "end_line": 1386
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "45",
+      "start_line": 1387,
+      "end_line": 1392
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "46",
+      "start_line": 1393,
+      "end_line": 1400
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "47",
+      "start_line": 1401,
+      "end_line": 1402
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "48",
+      "start_line": 1405,
+      "end_line": 1436
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "49",
+      "start_line": 1437,
+      "end_line": 1474
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "50",
+      "start_line": 1475,
+      "end_line": 1480
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "51",
+      "start_line": 1483,
+      "end_line": 1494
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "52",
+      "start_line": 1497,
+      "end_line": 1542
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "53",
+      "start_line": 1545,
+      "end_line": 1562
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "54",
+      "start_line": 1563,
+      "end_line": 1580
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "55",
+      "start_line": 1581,
+      "end_line": 1602
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "56",
+      "start_line": 1603,
+      "end_line": 1614
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "57",
+      "start_line": 1617,
+      "end_line": 1646
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "58",
+      "start_line": 1649,
+      "end_line": 1670
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "59",
+      "start_line": 1675,
+      "end_line": 1692
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "60",
+      "start_line": 1695,
+      "end_line": 1720
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "61",
+      "start_line": 1723,
+      "end_line": 1744
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "62",
+      "start_line": 1745,
+      "end_line": 1786
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "63",
+      "start_line": 1787,
+      "end_line": 1792
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "64",
+      "start_line": 1793,
+      "end_line": 1802
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "65",
+      "start_line": 1803,
+      "end_line": 1806
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "66",
+      "start_line": 1807,
+      "end_line": 1822
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "67",
+      "start_line": 1823,
+      "end_line": 1824
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "68",
+      "start_line": 1825,
+      "end_line": 1838
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "69",
+      "start_line": 1839,
+      "end_line": 1840
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "70",
+      "start_line": 1843,
+      "end_line": 1846
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "71",
+      "start_line": 1847,
+      "end_line": 1878
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "72",
+      "start_line": 1879,
+      "end_line": 1884
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "73",
+      "start_line": 1885,
+      "end_line": 1906
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "74",
+      "start_line": 1907,
+      "end_line": 1920
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "75",
+      "start_line": 1921,
+      "end_line": 1924
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "76",
+      "start_line": 1929,
+      "end_line": 1930
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "77",
+      "start_line": 1931,
+      "end_line": 1942
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "78",
+      "start_line": 1943,
+      "end_line": 1946
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "79",
+      "start_line": 1947,
+      "end_line": 1950
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "80",
+      "start_line": 1951,
+      "end_line": 1952
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "81",
+      "start_line": 1953,
+      "end_line": 1958
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "82",
+      "start_line": 1959,
+      "end_line": 1960
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "83",
+      "start_line": 1961,
+      "end_line": 1962
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "84",
+      "start_line": 1965,
+      "end_line": 2028
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "85",
+      "start_line": 2031,
+      "end_line": 2048
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "86",
+      "start_line": 2049,
+      "end_line": 2062
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "87",
+      "start_line": 2065,
+      "end_line": 2076
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "88",
+      "start_line": 2077,
+      "end_line": 2078
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "89",
+      "start_line": 2083,
+      "end_line": 2098
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "90",
+      "start_line": 2099,
+      "end_line": 2108
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "91",
+      "start_line": 2111,
+      "end_line": 2140
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "92",
+      "start_line": 2145,
+      "end_line": 2168
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "93",
+      "start_line": 2169,
+      "end_line": 2214
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "94",
+      "start_line": 2215,
+      "end_line": 2218
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "95",
+      "start_line": 2219,
+      "end_line": 2238
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "96",
+      "start_line": 2239,
+      "end_line": 2268
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "97",
+      "start_line": 2269,
+      "end_line": 2270
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "98",
+      "start_line": 2271,
+      "end_line": 2280
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "99",
+      "start_line": 2281,
+      "end_line": 2296
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "100",
+      "start_line": 2297,
+      "end_line": 2414
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "101",
+      "start_line": 2417,
+      "end_line": 2420
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "102",
+      "start_line": 2421,
+      "end_line": 2480
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "103",
+      "start_line": 2481,
+      "end_line": 2508
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "103-A",
+      "start_line": 2509,
+      "end_line": 2516
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "103-B",
+      "start_line": 2517,
+      "end_line": 2578
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "104",
+      "start_line": 2581,
+      "end_line": 2588
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "105",
+      "start_line": 2589,
+      "end_line": 2650
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "106",
+      "start_line": 2653,
+      "end_line": 2658
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "107",
+      "start_line": 2659,
+      "end_line": 2670
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "108",
+      "start_line": 2671,
+      "end_line": 2686
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "109",
+      "start_line": 2687,
+      "end_line": 2722
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "110",
+      "start_line": 2723,
+      "end_line": 2726
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "111",
+      "start_line": 2735,
+      "end_line": 2744
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "111-A",
+      "start_line": 2745,
+      "end_line": 2760
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "112",
+      "start_line": 2761,
+      "end_line": 2762
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "113",
+      "start_line": 2763,
+      "end_line": 2764
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "114",
+      "start_line": 2765,
+      "end_line": 2790
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "115",
+      "start_line": 2791,
+      "end_line": 2800
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "116",
+      "start_line": 2801,
+      "end_line": 2804
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "117",
+      "start_line": 2805,
+      "end_line": 2806
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "118",
+      "start_line": 2809,
+      "end_line": 2818
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "119",
+      "start_line": 2819,
+      "end_line": 2830
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "120",
+      "start_line": 2831,
+      "end_line": 2846
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "121",
+      "start_line": 2847,
+      "end_line": 2866
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "122",
+      "start_line": 2869,
+      "end_line": 2874
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "123",
+      "start_line": 2875,
+      "end_line": 2882
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "124",
+      "start_line": 2883,
+      "end_line": 2886
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "125",
+      "start_line": 2889,
+      "end_line": 2904
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "126",
+      "start_line": 2905,
+      "end_line": 2908
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "127",
+      "start_line": 2915,
+      "end_line": 2928
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "128",
+      "start_line": 2929,
+      "end_line": 2976
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "129",
+      "start_line": 2977,
+      "end_line": 3006
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "130",
+      "start_line": 3007,
+      "end_line": 3008
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "130-A",
+      "start_line": 3009,
+      "end_line": 3048
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "131",
+      "start_line": 3053,
+      "end_line": 3060
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "132",
+      "start_line": 3061,
+      "end_line": 3064
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "133",
+      "start_line": 3069,
+      "end_line": 3070
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "134",
+      "start_line": 3075,
+      "end_line": 3084
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "135",
+      "start_line": 3085,
+      "end_line": 3086
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "136",
+      "start_line": 3093,
+      "end_line": 3126
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "137",
+      "start_line": 3129,
+      "end_line": 3136
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "138",
+      "start_line": 3137,
+      "end_line": 3144
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "139",
+      "start_line": 3145,
+      "end_line": 3162
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "140",
+      "start_line": 3165,
+      "end_line": 3166
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "141",
+      "start_line": 3167,
+      "end_line": 3170
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "142",
+      "start_line": 3173,
+      "end_line": 3200
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "143",
+      "start_line": 3201,
+      "end_line": 3206
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "144",
+      "start_line": 3209,
+      "end_line": 3256
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "145",
+      "start_line": 3263,
+      "end_line": 3278
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "146",
+      "start_line": 3279,
+      "end_line": 3312
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "146-A",
+      "start_line": 3313,
+      "end_line": 3314
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "147",
+      "start_line": 3315,
+      "end_line": 3316
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "148",
+      "start_line": 3317,
+      "end_line": 3324
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "149",
+      "start_line": 3325,
+      "end_line": 3350
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "149-A",
+      "start_line": 3351,
+      "end_line": 3354
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "149-B",
+      "start_line": 3355,
+      "end_line": 3366
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "149-C",
+      "start_line": 3367,
+      "end_line": 3374
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "150",
+      "start_line": 3377,
+      "end_line": 3420
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "151",
+      "start_line": 3421,
+      "end_line": 3428
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "152",
+      "start_line": 3429,
+      "end_line": 3430
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "153",
+      "start_line": 3433,
+      "end_line": 3498
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "154",
+      "start_line": 3499,
+      "end_line": 3504
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "155",
+      "start_line": 3507,
+      "end_line": 3644
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "156",
+      "start_line": 3647,
+      "end_line": 3682
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "156-A",
+      "start_line": 3689,
+      "end_line": 3814
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "156-B",
+      "start_line": 3815,
+      "end_line": 3868
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "157",
+      "start_line": 3871,
+      "end_line": 3876
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "158",
+      "start_line": 3877,
+      "end_line": 3906
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "159",
+      "start_line": 3907,
+      "end_line": 3934
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "159-A",
+      "start_line": 3935,
+      "end_line": 3956
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "160",
+      "start_line": 3957,
+      "end_line": 3966
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "161",
+      "start_line": 3967,
+      "end_line": 3976
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "162",
+      "start_line": 3977,
+      "end_line": 3980
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "163",
+      "start_line": 3985,
+      "end_line": 4016
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "163-A",
+      "start_line": 4017,
+      "end_line": 4018
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "164",
+      "start_line": 4019,
+      "end_line": 4026
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "164-A",
+      "start_line": 4027,
+      "end_line": 4030
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "165",
+      "start_line": 4033,
+      "end_line": 4102
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "166",
+      "start_line": 4103,
+      "end_line": 4174
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "166-A",
+      "start_line": 4175,
+      "end_line": 4204
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "167",
+      "start_line": 4205,
+      "end_line": 4248
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "167-A",
+      "start_line": 4249,
+      "end_line": 4304
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "167-B",
+      "start_line": 4305,
+      "end_line": 4306
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "167-C",
+      "start_line": 4307,
+      "end_line": 4308
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "167-D",
+      "start_line": 4309,
+      "end_line": 4312
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "167-E",
+      "start_line": 4313,
+      "end_line": 4314
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "167-F",
+      "start_line": 4315,
+      "end_line": 4330
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "167-G",
+      "start_line": 4331,
+      "end_line": 4338
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "168",
+      "start_line": 4339,
+      "end_line": 4344
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "169",
+      "start_line": 4345,
+      "end_line": 4368
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "170",
+      "start_line": 4373,
+      "end_line": 4394
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "171",
+      "start_line": 4395,
+      "end_line": 4396
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "172",
+      "start_line": 4397,
+      "end_line": 4398
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "173",
+      "start_line": 4399,
+      "end_line": 4420
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "174",
+      "start_line": 4421,
+      "end_line": 4430
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "175",
+      "start_line": 4431,
+      "end_line": 4442
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "176",
+      "start_line": 4443,
+      "end_line": 4452
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "177",
+      "start_line": 4453,
+      "end_line": 4494
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "178",
+      "start_line": 4495,
+      "end_line": 4498
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "179",
+      "start_line": 4499,
+      "end_line": 4500
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "180",
+      "start_line": 4501,
+      "end_line": 4502
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "181",
+      "start_line": 4503,
+      "end_line": 4504
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "182",
+      "start_line": 4507,
+      "end_line": 4522
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "183",
+      "start_line": 4523,
+      "end_line": 4530
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "184",
+      "start_line": 4533,
+      "end_line": 4544
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "185",
+      "start_line": 4545,
+      "end_line": 4552
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "186",
+      "start_line": 4553,
+      "end_line": 4562
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "187",
+      "start_line": 4563,
+      "end_line": 4584
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "188",
+      "start_line": 4585,
+      "end_line": 4590
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "189",
+      "start_line": 4591,
+      "end_line": 4594
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "190",
+      "start_line": 4595,
+      "end_line": 4596
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "191",
+      "start_line": 4597,
+      "end_line": 4600
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "192",
+      "start_line": 4603,
+      "end_line": 4630
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "193",
+      "start_line": 4635,
+      "end_line": 4638
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "194",
+      "start_line": 4643,
+      "end_line": 4660
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "195",
+      "start_line": 4661,
+      "end_line": 4716
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "196",
+      "start_line": 4719,
+      "end_line": 4720
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "197",
+      "start_line": 4721,
+      "end_line": 4722
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "198",
+      "start_line": 4723,
+      "end_line": 4780
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "199",
+      "start_line": 4781,
+      "end_line": 4790
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "200",
+      "start_line": 4791,
+      "end_line": 4808
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "201",
+      "start_line": 4811,
+      "end_line": 4866
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "202",
+      "start_line": 4867,
+      "end_line": 4880
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "203",
+      "start_line": 4883,
+      "end_line": 4896
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "204",
+      "start_line": 4897,
+      "end_line": 4910
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "205",
+      "start_line": 4915,
+      "end_line": 4916
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "206",
+      "start_line": 4917,
+      "end_line": 4938
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "207",
+      "start_line": 4939,
+      "end_line": 4944
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "208",
+      "start_line": 4945,
+      "end_line": 4966
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "209",
+      "start_line": 4967,
+      "end_line": 4972
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "210",
+      "start_line": 4973,
+      "end_line": 4978
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "211",
+      "start_line": 4979,
+      "end_line": 4994
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "212",
+      "start_line": 4995,
+      "end_line": 5014
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "212-A",
+      "start_line": 5015,
+      "end_line": 5080
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "213",
+      "start_line": 5081,
+      "end_line": 5090
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "214",
+      "start_line": 5091,
+      "end_line": 5104
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "215",
+      "start_line": 5107,
+      "end_line": 5124
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "216",
+      "start_line": 5125,
+      "end_line": 5154
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "216-A",
+      "start_line": 5155,
+      "end_line": 5206
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "217",
+      "start_line": 5209,
+      "end_line": 5224
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "218",
+      "start_line": 5229,
+      "end_line": 5244
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "219",
+      "start_line": 5245,
+      "end_line": 5248
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "219-A",
+      "start_line": 5249,
+      "end_line": 5250
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "219-B",
+      "start_line": 5251,
+      "end_line": 5256
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "220",
+      "start_line": 5259,
+      "end_line": 5276
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "221",
+      "start_line": 5277,
+      "end_line": 5286
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "222",
+      "start_line": 5287,
+      "end_line": 5298
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "223",
+      "start_line": 5299,
+      "end_line": 5310
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "224",
+      "start_line": 5311,
+      "end_line": 5312
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "225",
+      "start_line": 5315,
+      "end_line": 5346
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "226",
+      "start_line": 5351,
+      "end_line": 5368
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "227",
+      "start_line": 5369,
+      "end_line": 5408
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "228",
+      "start_line": 5409,
+      "end_line": 5410
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "229",
+      "start_line": 5411,
+      "end_line": 5412
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "230",
+      "start_line": 5413,
+      "end_line": 5418
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "231",
+      "start_line": 5421,
+      "end_line": 5436
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "232",
+      "start_line": 5437,
+      "end_line": 5438
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "233",
+      "start_line": 5441,
+      "end_line": 5442
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "234",
+      "start_line": 5443,
+      "end_line": 5444
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "235",
+      "start_line": 5445,
+      "end_line": 5476
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "236",
+      "start_line": 5477,
+      "end_line": 5484
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "237",
+      "start_line": 5485,
+      "end_line": 5486
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "238",
+      "start_line": 5487,
+      "end_line": 5488
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "239",
+      "start_line": 5489,
+      "end_line": 5502
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "240",
+      "start_line": 5503,
+      "end_line": 5504
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "241",
+      "start_line": 5505,
+      "end_line": 5506
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "242",
+      "start_line": 5507,
+      "end_line": 5512
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "243",
+      "start_line": 5513,
+      "end_line": 5516
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "244",
+      "start_line": 5517,
+      "end_line": 5518
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "245",
+      "start_line": 5519,
+      "end_line": 5520
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "246",
+      "start_line": 5521,
+      "end_line": 5522
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "247",
+      "start_line": 5523,
+      "end_line": 5526
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "248",
+      "start_line": 5527,
+      "end_line": 5528
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "249",
+      "start_line": 5529,
+      "end_line": 5530
+    },
+    {
+      "section": "permanent",
+      "kind": "article",
+      "number": "250",
+      "start_line": 5531,
+      "end_line": 5532
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "1",
+      "start_line": 5545,
+      "end_line": 5546
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "2",
+      "start_line": 5547,
+      "end_line": 5552
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "3",
+      "start_line": 5553,
+      "end_line": 5554
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "4",
+      "start_line": 5555,
+      "end_line": 5564
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "5",
+      "start_line": 5565,
+      "end_line": 5576
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "6",
+      "start_line": 5577,
+      "end_line": 5582
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "7",
+      "start_line": 5583,
+      "end_line": 5584
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "8",
+      "start_line": 5585,
+      "end_line": 5596
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "9",
+      "start_line": 5597,
+      "end_line": 5600
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "10",
+      "start_line": 5601,
+      "end_line": 5616
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "11",
+      "start_line": 5617,
+      "end_line": 5620
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "12",
+      "start_line": 5621,
+      "end_line": 5632
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "13",
+      "start_line": 5633,
+      "end_line": 5656
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "14",
+      "start_line": 5657,
+      "end_line": 5666
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "15",
+      "start_line": 5667,
+      "end_line": 5668
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "16",
+      "start_line": 5669,
+      "end_line": 5676
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "17",
+      "start_line": 5677,
+      "end_line": 5682
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "18",
+      "start_line": 5683,
+      "end_line": 5684
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "18-A",
+      "start_line": 5685,
+      "end_line": 5686
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "19",
+      "start_line": 5687,
+      "end_line": 5694
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "20",
+      "start_line": 5695,
+      "end_line": 5696
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "21",
+      "start_line": 5697,
+      "end_line": 5700
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "22",
+      "start_line": 5701,
+      "end_line": 5702
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "23",
+      "start_line": 5703,
+      "end_line": 5706
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "24",
+      "start_line": 5707,
+      "end_line": 5708
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "25",
+      "start_line": 5709,
+      "end_line": 5724
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "26",
+      "start_line": 5725,
+      "end_line": 5730
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "27",
+      "start_line": 5731,
+      "end_line": 5758
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "28",
+      "start_line": 5759,
+      "end_line": 5762
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "29",
+      "start_line": 5763,
+      "end_line": 5774
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "30",
+      "start_line": 5775,
+      "end_line": 5776
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "31",
+      "start_line": 5777,
+      "end_line": 5778
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "32",
+      "start_line": 5779,
+      "end_line": 5780
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "33",
+      "start_line": 5781,
+      "end_line": 5784
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "34",
+      "start_line": 5785,
+      "end_line": 5822
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "35",
+      "start_line": 5823,
+      "end_line": 5844
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "36",
+      "start_line": 5845,
+      "end_line": 5846
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "37",
+      "start_line": 5847,
+      "end_line": 5848
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "38",
+      "start_line": 5849,
+      "end_line": 5860
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "39",
+      "start_line": 5861,
+      "end_line": 5864
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "40",
+      "start_line": 5865,
+      "end_line": 5868
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "41",
+      "start_line": 5869,
+      "end_line": 5876
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "42",
+      "start_line": 5877,
+      "end_line": 5884
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "43",
+      "start_line": 5885,
+      "end_line": 5886
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "44",
+      "start_line": 5887,
+      "end_line": 5894
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "45",
+      "start_line": 5895,
+      "end_line": 5898
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "46",
+      "start_line": 5899,
+      "end_line": 5910
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "47",
+      "start_line": 5911,
+      "end_line": 5940
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "48",
+      "start_line": 5941,
+      "end_line": 5942
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "49",
+      "start_line": 5943,
+      "end_line": 5952
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "50",
+      "start_line": 5953,
+      "end_line": 5954
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "51",
+      "start_line": 5955,
+      "end_line": 5962
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "52",
+      "start_line": 5963,
+      "end_line": 5970
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "53",
+      "start_line": 5971,
+      "end_line": 5986
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "54",
+      "start_line": 5987,
+      "end_line": 5994
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "54-A",
+      "start_line": 5995,
+      "end_line": 5996
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "55",
+      "start_line": 5997,
+      "end_line": 5998
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "56",
+      "start_line": 5999,
+      "end_line": 6000
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "57",
+      "start_line": 6001,
+      "end_line": 6010
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "58",
+      "start_line": 6011,
+      "end_line": 6014
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "59",
+      "start_line": 6015,
+      "end_line": 6018
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "60",
+      "start_line": 6019,
+      "end_line": 6056
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "60-A",
+      "start_line": 6057,
+      "end_line": 6058
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "61",
+      "start_line": 6059,
+      "end_line": 6060
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "62",
+      "start_line": 6061,
+      "end_line": 6062
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "63",
+      "start_line": 6063,
+      "end_line": 6066
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "64",
+      "start_line": 6067,
+      "end_line": 6068
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "65",
+      "start_line": 6069,
+      "end_line": 6070
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "66",
+      "start_line": 6071,
+      "end_line": 6072
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "67",
+      "start_line": 6073,
+      "end_line": 6074
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "68",
+      "start_line": 6075,
+      "end_line": 6076
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "69",
+      "start_line": 6077,
+      "end_line": 6078
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "70",
+      "start_line": 6079,
+      "end_line": 6080
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "71",
+      "start_line": 6081,
+      "end_line": 6088
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "72",
+      "start_line": 6089,
+      "end_line": 6112
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "73",
+      "start_line": 6113,
+      "end_line": 6114
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "74",
+      "start_line": 6115,
+      "end_line": 6124
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "75",
+      "start_line": 6125,
+      "end_line": 6132
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "76",
+      "start_line": 6133,
+      "end_line": 6146
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "76-A",
+      "start_line": 6147,
+      "end_line": 6160
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "76-B",
+      "start_line": 6161,
+      "end_line": 6178
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "77",
+      "start_line": 6179,
+      "end_line": 6198
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "78",
+      "start_line": 6199,
+      "end_line": 6208
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "79",
+      "start_line": 6209,
+      "end_line": 6212
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "80",
+      "start_line": 6213,
+      "end_line": 6230
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "81",
+      "start_line": 6231,
+      "end_line": 6238
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "82",
+      "start_line": 6239,
+      "end_line": 6244
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "83",
+      "start_line": 6245,
+      "end_line": 6246
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "84",
+      "start_line": 6247,
+      "end_line": 6264
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "85",
+      "start_line": 6265,
+      "end_line": 6288
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "86",
+      "start_line": 6289,
+      "end_line": 6302
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "87",
+      "start_line": 6303,
+      "end_line": 6310
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "88",
+      "start_line": 6311,
+      "end_line": 6316
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "89",
+      "start_line": 6317,
+      "end_line": 6322
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "90",
+      "start_line": 6323,
+      "end_line": 6328
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "91",
+      "start_line": 6329,
+      "end_line": 6330
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "92",
+      "start_line": 6331,
+      "end_line": 6332
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "92-A",
+      "start_line": 6333,
+      "end_line": 6334
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "92-B",
+      "start_line": 6335,
+      "end_line": 6354
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "93",
+      "start_line": 6355,
+      "end_line": 6356
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "94",
+      "start_line": 6357,
+      "end_line": 6358
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "95",
+      "start_line": 6359,
+      "end_line": 6360
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "96",
+      "start_line": 6361,
+      "end_line": 6362
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "97",
+      "start_line": 6363,
+      "end_line": 6464
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "98",
+      "start_line": 6465,
+      "end_line": 6470
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "99",
+      "start_line": 6471,
+      "end_line": 6482
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "100",
+      "start_line": 6483,
+      "end_line": 6484
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "101",
+      "start_line": 6485,
+      "end_line": 6522
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "102",
+      "start_line": 6523,
+      "end_line": 6528
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "103",
+      "start_line": 6529,
+      "end_line": 6532
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "104",
+      "start_line": 6533,
+      "end_line": 6544
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "105",
+      "start_line": 6545,
+      "end_line": 6552
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "106",
+      "start_line": 6553,
+      "end_line": 6554
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "107",
+      "start_line": 6555,
+      "end_line": 6556
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "107-A",
+      "start_line": 6557,
+      "end_line": 6590
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "108",
+      "start_line": 6591,
+      "end_line": 6592
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "109",
+      "start_line": 6593,
+      "end_line": 6594
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "110",
+      "start_line": 6595,
+      "end_line": 6596
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "111",
+      "start_line": 6597,
+      "end_line": 6598
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "111-A",
+      "start_line": 6599,
+      "end_line": 6600
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "112",
+      "start_line": 6601,
+      "end_line": 6602
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "113",
+      "start_line": 6603,
+      "end_line": 6604
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "114",
+      "start_line": 6605,
+      "end_line": 6606
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "115",
+      "start_line": 6607,
+      "end_line": 6622
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "116",
+      "start_line": 6623,
+      "end_line": 6688
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "116-A",
+      "start_line": 6689,
+      "end_line": 6692
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "117",
+      "start_line": 6693,
+      "end_line": 6700
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "118",
+      "start_line": 6701,
+      "end_line": 6702
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "119",
+      "start_line": 6703,
+      "end_line": 6706
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "120",
+      "start_line": 6707,
+      "end_line": 6726
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "121",
+      "start_line": 6727,
+      "end_line": 6730
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "122",
+      "start_line": 6731,
+      "end_line": 6732
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "123",
+      "start_line": 6733,
+      "end_line": 6734
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "124",
+      "start_line": 6735,
+      "end_line": 6738
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "125",
+      "start_line": 6739,
+      "end_line": 6752
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "126",
+      "start_line": 6753,
+      "end_line": 6768
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "127",
+      "start_line": 6769,
+      "end_line": 6772
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "128",
+      "start_line": 6773,
+      "end_line": 6788
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "129",
+      "start_line": 6789,
+      "end_line": 6790
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "130",
+      "start_line": 6791,
+      "end_line": 6852
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "131",
+      "start_line": 6853,
+      "end_line": 6902
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "132",
+      "start_line": 6903,
+      "end_line": 6918
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "133",
+      "start_line": 6919,
+      "end_line": 6920
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "134",
+      "start_line": 6921,
+      "end_line": 6948
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "135",
+      "start_line": 6949,
+      "end_line": 6950
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "136",
+      "start_line": 6951,
+      "end_line": 6962
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "137",
+      "start_line": 6963,
+      "end_line": 6964
+    },
+    {
+      "section": "adct",
+      "kind": "article",
+      "number": "138",
+      "start_line": 6965,
+      "end_line": 6966
+    }
+  ]
+}

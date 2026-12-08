@@ -25,3 +25,23 @@ Não há dependências externas ao Lean/Std.
 
 Não há declaração de verificação integral do ordenamento. O progresso e as
 limitações de cada módulo serão registrados no repositório.
+
+## Texto constitucional
+
+O snapshot `c9f21b4ab11aa0d7ca6fe861d75028e94219c2d6` contém 424 artigos:
+276 no corpo permanente (incluindo artigos com letras) e 148 no ADCT.
+O Markdown integral está em `sources/constituicao.md`; sua identidade SHA-256,
+blob Git e edição estão em `sources/manifest.json`. É a edição da fonte,
+obtida por ela em 20/10/2026; não há atualização automática para o texto atual.
+
+`Leis/Constitution/Text.lean` preserva todo o texto como fatias literais e prova
+as contagens por seção. O importador confere a reprodução byte a byte; os
+artigos têm índices de linhas em `sources/articles.json`.
+
+```sh
+python3 scripts/import_constitution.py --check
+uv run --with pytest python -m pytest -q
+```
+
+A importação conserva também as regras constitucionais relativas a Estados e
+Municípios; o adiamento dessas esferas refere-se às suas legislações próprias.
