@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 28,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 246,
-  "lean_scenarios": 512,
+  "authored_named_theorems": 259,
+  "lean_scenarios": 553,
   "articles": [
     {
       "section": "permanent",
@@ -91,12 +91,13 @@
       "end_line": 282,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais",
+        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização; XXXV, XXXVII, LI–LX e LXXVIII: acesso, extradição e garantias processuais; XXXVIII e XLI–XLVI: júri, restrições penais e sucessão patrimonial",
         "modules": [
           "FundamentalRights",
           "ConstitutionalRemedies",
           "CustodyGuarantees",
-          "ProceduralGuarantees"
+          "ProceduralGuarantees",
+          "CriminalGuarantees"
         ],
         "theorems": [
           "judicial_entry_alone_requires_daytime",
@@ -138,7 +139,19 @@
           "subsidiary_private_action_needs_public_action_deadline_failure",
           "statutory_secrecy_without_constitutional_ground_insufficient",
           "threatened_right_cannot_be_legislatively_excluded_from_review",
-          "celerity_means_do_not_replace_reasonable_duration"
+          "celerity_means_do_not_replace_reasonable_duration",
+          "jury_sovereignty_does_not_replace_ballot_secrecy",
+          "discrimination_punishment_duty_does_not_supply_prior_crime_definition",
+          "listed_special_crime_cannot_receive_bail",
+          "racism_class_requires_no_prescription",
+          "overlapping_crime_classes_accumulate_restrictions",
+          "constitutional_bail_bar_compatible_with_qualified_provisional_freedom",
+          "omission_role_requires_ability_to_prevent",
+          "personal_penalty_cannot_pass_to_distinct_successor",
+          "successor_without_transferred_property_has_no_positive_execution",
+          "successor_budget_cannot_be_reused_for_each_execution",
+          "positive_successor_reparation_requires_legal_extension",
+          "general_penalty_law_does_not_replace_individual_assessment"
         ]
       }
     },

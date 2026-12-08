@@ -360,3 +360,52 @@ automaticamente classificados como exclusão de apreciação judicial. Duração
 razoável e meios de celeridade são condições cumulativas; o projeto não inventa
 um prazo único para todos os processos. Organização do júri, limites completos
 à atuação estatal e outras garantias do art. 5º ainda permanecem pendentes.
+
+## Júri, restrições penais e sucessão patrimonial
+
+`CriminalGuarantees.lean` acrescenta recortes dos incisos XXXVIII e XLI–XLVI.
+As garantias institucionais do júri são cumulativas: organização legal,
+plenitude de defesa, sigilo das votações, soberania e competência material
+certificadas. Soberania não é definida como proibição de recursos. Exceções
+constitucionais de competência, organização do julgamento e efeitos concretos
+do veredicto ainda não são calculados pelo modelo.
+
+O dever de punir discriminação atentatória a direitos fundamentais não é
+transformado em tipo penal automaticamente aplicável sem lei anterior.
+Para XLII–XLIV, o módulo enumera **restrições expressas** por categoria:
+
+| Categoria certificada | Sem fiança | Imprescritibilidade expressa | Sem graça/anistia expressamente | Previsão de reclusão |
+| --- | --- | --- | --- | --- |
+| Racismo | Sim | Sim | Não especificado neste inciso | Sim |
+| Tortura, tráfico, terrorismo e hediondos legais | Sim | Não especificado neste inciso | Sim | Não especificado neste inciso |
+| Grupos armados contra ordem constitucional e Estado Democrático | Sim | Sim | Não especificado neste inciso | Não especificado neste inciso |
+
+Campo não especificado não autoriza benefício nem afasta restrições de outras
+fontes. Uma conduta pode receber várias categorias certificadas; o predicado
+acumula todas as restrições. Regras legais de tipificação, enquadramento de
+condutas, alterações jurisprudenciais e hipóteses particulares, como tráfico
+privilegiado, não são inferidas pela enumeração. A classificação precisa refletir
+o regime jurídico aplicável, sem presumir que toda referência coloquial a um
+crime corresponda a uma dessas categorias.
+
+Há prova de compatibilidade entre inafiançabilidade e liberdade provisória
+sem fiança, quando os requisitos legais desta estão certificados, distinção
+explicada pelo [STF no HC 104339](https://www.stf.jus.br/arquivo/informativo/documento/informativo665.htm).
+Isso não concede liberdade automaticamente nem afasta medidas cautelares
+cabíveis. O âmbito de papéis do XLIII inclui mandantes, executores e quem se
+omite podendo evitar o crime; não se dispensa comprovação dos demais elementos
+de responsabilidade penal.
+
+A pena pessoal exige identidade entre o condenado e seu destinatário. O
+orçamento de execução contra sucessores contém apenas reparação e perdimento
+qualificados nos termos da lei, sob um teto patrimonial agregado. Os valores
+devem representar a mesma base sucessória e unidade de avaliação; a base não
+é recalculada independentemente para cada execução. São provados o bloqueio
+da soma acima do patrimônio transferido e a impossibilidade de execução positiva
+quando nada foi transferido. Partilha, concorrência entre credores, avaliação,
+regime de bens e distinções entre perdimento e outras medidas patrimoniais
+permanecem externos. O modelo não transmite multa penal como dívida hereditária.
+
+O XLVI verifica disciplina legal e avaliação individual certificada, sem ainda
+formalizar a dosimetria, a lista aberta de espécies de pena ou todos os critérios
+de individualização. Estes recortes permanecem parciais.

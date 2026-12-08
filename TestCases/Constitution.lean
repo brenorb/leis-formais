@@ -9,6 +9,7 @@ import TestCases.SocialCollectiveRights
 import TestCases.ConstitutionalRemedies
 import TestCases.CustodyGuarantees
 import TestCases.ProceduralGuarantees
+import TestCases.CriminalGuarantees
 
 namespace Leis.Tests
 
