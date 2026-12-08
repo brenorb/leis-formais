@@ -19,6 +19,8 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 64, caput | `requiredStartingHouse` | Iniciativa presidencial inicia na Câmara | Regras de urgência ainda pendentes |
 | Art. 65 | `reviewOutcome`, `House.other` | Casa revisora distinta; rejeição arquiva e emenda devolve | Ainda sem histórico completo de tramitação nem comparação de textos |
 | Art. 67 | `rejectedBillResubmissionAllowed` | Reapresentação na mesma sessão exige maioria absoluta em uma das Casas | Identidade material é entrada; contagens de apoio devem ser certificadas |
+| Art. 66, §§ 1º–3º | `vetoTimely`, `tacitSanction`, `PartialVetoTarget` | Silêncio após o prazo implica sanção no modelo; não cabe veto de palavras nem frações de unidades | Índices de dias úteis certificados, sem calendário; fundamentos materiais e comunicação não integram máquina de tramitação |
+| Art. 66, §§ 4º–7º | `vetoRejected`, `vetoAgendaBlocked`, `fallbackPromulgator` | Derrubada exige maioria absoluta em cada Casa; sucessão das janelas de 48 horas | Sobrestamento é predicado abstrato; sucessão só se aplica aos casos dos §§ 3º e 5º sem promulgação anterior |
 
 `amendmentPasses` reúne as condições modeladas de admissibilidade e votação.
 Seu nome não declara validade constitucional integral nem promulgação. É

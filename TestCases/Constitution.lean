@@ -115,4 +115,24 @@ example : rejectedBillResubmissionAllowed true 513 81 0 41 := by decide
 example : ¬ rejectedBillResubmissionAllowed true 513 81 256 40 := by decide
 example : rejectedBillResubmissionAllowed false 513 81 0 0 := by decide
 
+example : vetoTimely ⟨15⟩ := by decide
+example : ¬ vetoTimely ⟨16⟩ := by decide
+example : ¬ tacitSanction ⟨15⟩ true := by decide
+example : tacitSanction ⟨16⟩ true := by decide
+example : ¬ tacitSanction ⟨16⟩ false := by decide
+example : vetoCommunicationTimely ⟨48⟩ := by decide
+example : ¬ vetoCommunicationTimely ⟨49⟩ := by decide
+example : (PartialVetoTarget.mk .inciso true).valid := by decide
+example : ¬ (PartialVetoTarget.mk .inciso false).valid := by decide
+example : ¬ (PartialVetoTarget.mk .word true).valid := by decide
+example : vetoRejected (fullBallot 513 257) (fullBallot 81 41) := by decide
+example : ¬ vetoRejected (fullBallot 513 513) (fullBallot 81 40) := by decide
+example : ¬ vetoAgendaBlocked ⟨30⟩ false := by decide
+example : vetoAgendaBlocked ⟨31⟩ false := by decide
+example : ¬ vetoAgendaBlocked ⟨31⟩ true := by decide
+example : fallbackPromulgator ⟨48⟩ = .president := by decide
+example : fallbackPromulgator ⟨49⟩ = .senatePresident := by decide
+example : fallbackPromulgator ⟨96⟩ = .senatePresident := by decide
+example : fallbackPromulgator ⟨97⟩ = .senateVicePresident := by decide
+
 end Leis.Tests
