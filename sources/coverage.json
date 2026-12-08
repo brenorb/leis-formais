@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 44,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 447,
-  "lean_scenarios": 1094,
+  "authored_named_theorems": 454,
+  "lean_scenarios": 1124,
   "articles": [
     {
       "section": "permanent",
@@ -823,13 +823,14 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato",
         "modules": [
           "PublicRecruitment",
           "PublicAccumulation",
           "PublicCivilLiability",
           "PublicServiceStability",
-          "AdministrativeEntities"
+          "AdministrativeEntities",
+          "PublicProcurement"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -871,7 +872,14 @@
           "constituted_entity_legislative_basis_has_bicameral_text",
           "constituted_entity_has_no_creation_successor",
           "subsidiary_authority_requires_matching_parent_effect",
-          "creation_of_parent_not_itself_subsidiary_authorization"
+          "creation_of_parent_not_itself_subsidiary_authorization",
+          "tender_cannot_include_dispensable_technical_or_economic_requirement",
+          "equal_qualification_rule_transfers_to_comparable_competitor",
+          "unlisted_qualification_cannot_be_imposed_on_tender_competitor",
+          "direct_contracting_requires_concretely_qualified_legal_exception",
+          "tender_cannot_award_to_unlisted_competitor",
+          "procurement_contract_must_reference_selected_proposal",
+          "explicit_payment_clause_does_not_replace_effective_proposal_conditions"
         ]
       }
     },

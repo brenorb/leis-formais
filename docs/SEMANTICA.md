@@ -1158,3 +1158,39 @@ sem exigir nova lei específica para cada subsidiária. Identidade da matriz,
 alcance material e condições societárias permanecem certificados. O modelo
 não autoriza genericamente operações fora desse alcance nem decide alienação
 de controle, regras concorrenciais ou todo o regime de empresas estatais.
+
+### Contratação pública e condições de concorrência
+
+`PublicProcurement.lean` recorta o art. 37 XXI para obras, serviços, compras
+e alienações com âmbito constitucional certificado. A rota é licitação pública
+ou exceção efetiva especificada na legislação, com fatos concretos enquadrados
+e demais condições legais de contratação direta satisfeitas. O identificador
+da base legal não basta para provar a exceção. Não se enumeram todas as
+dispensas/inexigibilidades nem se formalizam integralmente as leis 14.133/2021
+e 13.303/2016 ou regimes constitucionais especiais de concessão.
+
+As exigências listadas são apenas as técnicas e econômicas; todas têm
+indispensabilidade certificada para garantir o cumprimento das obrigações.
+Isso não proíbe qualificações jurídicas, fiscais ou trabalhistas legalmente
+exigíveis, que ainda não são modeladas. Identidades de requisitos e concorrentes
+são únicas, e cada requisito imposto precisa constar do edital representado.
+Concorrentes da mesma classe constitucionalmente comparável recebem o mesmo
+conjunto de exigências; a ordem dos identificadores não altera essa igualdade.
+A prova transporta qualquer exigência de um concorrente para outro comparável,
+usando o fechamento do catálogo para impedir requisitos ocultos.
+
+As classes e o tratamento diferenciado precisam de qualificação jurídica
+externa, além dos demais requisitos de igualdade de condições. Essa entrada
+não permite criar uma classe arbitrária por concorrente para dispensar
+isonomia. Reservas e tratamentos legais especiais não são automaticamente
+discriminação ilícita. Regras de comparação, indispensabilidade e seu alcance
+constitucional exigirão aprofundamento material próprio.
+
+A proposta selecionada registra sua identidade, concorrente e origem/seleção
+legal certificados. Na licitação, esse concorrente deve constar dos participantes;
+um edital sem participantes não permite adjudicar por essa rota. O contrato
+deve referir-se à proposta selecionada, estabelecer obrigações de pagamento e
+preservar as condições efetivas da proposta nos termos da lei. Não se equipara
+essa preservação à imutabilidade de preço nominal: revisão, reajuste e
+reequilíbrio dependem de qualificação legal externa. Critério de julgamento,
+habilitação integral, fases regimentais, impugnações e execução ficam pendentes.

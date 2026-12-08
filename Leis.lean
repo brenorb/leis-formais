@@ -42,3 +42,4 @@ import Leis.Constitution.PublicAccumulation
 import Leis.Constitution.PublicCivilLiability
 import Leis.Constitution.PublicServiceStability
 import Leis.Constitution.AdministrativeEntities
+import Leis.Constitution.PublicProcurement
