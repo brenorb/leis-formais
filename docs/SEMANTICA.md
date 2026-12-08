@@ -10,9 +10,13 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 2º | `PowerArrangement` | Sem subordinação hierárquica entre Poderes distintos; compatibilidade abstrata com controle constitucionalmente autorizado | Harmonia e autorização de controles são certificadas; não decide conflitos concretos de competências |
 | Art. 3º | `ObjectiveProfile` | Cada objetivo exige compromisso; compromisso registrado não implica resultado alcançado | Avaliação de atuação e omissão estatal não modelada; compromisso declarado não prova cumprimento do dever |
 | Art. 4º | `InternationalPrinciple`, `LatinAmericanIntegrationCommitment` | Compromisso inclui direitos humanos e quatro dimensões de integração, com a finalidade indicada | Princípios permanecem conceitos abstratos; sem solução de conflitos internacionais ou ponderação |
+| Art. 6º | `SocialRightCatalogEntry`, `FamilyIncomeProgramFacts` | Catálogo e programa de renda permanente, com normas legais e observância fiscal | Reconhecimento não prova realização material; valor e acesso efetivo dependem de legislação não modelada |
 | Art. 7º XIII, XV e EC 141/2026 | `EC141Timeline`, `ec141ApplicableWeeklyLimit` | Patamares semanais de 44, 42 e 40 h; prazo máximo de adiamento de contratos públicos; exceções do art. 8º sem dispensa de repouso; salário e piso protegidos | Datas e enquadramentos certificados; sem cálculo civil de meses, regime diário compensatório, execução de medidas para pequenas empresas ou validação integral de componentes salariais |
 | Art. 7º VI, VII, IX, XIII–XIV, XVI–XVIII e XXI | `IndividualLabourRights` | Condição coletiva para redução salarial; mínimo na remuneração variável; superioridade do trabalho noturno; pisos de horas extras, férias, licença e aviso | Bases e períodos equivalentes certificados; sem cálculo integral de folha, remuneração de aposentadoria ou regulamentação das licenças |
 | Art. 7º XXV, XXVIII, XXXIII e § 1º | `MinorWorkFacts`, `domesticClauseExpresslyCoveredUnderArt7Paragraph1` | Faixa de assistência infantil; seguro não substitui indenização por dolo/culpa; aprendizagem não permite trabalho noturno de menor; listas domésticas disjuntas | Enquadramentos e condições legais certificados; não afasta responsabilidade objetiva nem esgota direitos de domésticos ou normas de proteção de menores |
+| Art. 8º I–III, V–VIII | `UnionInstitutionalFacts`, `UnionProtectionTimeline` | Registro distinto de autorização prévia; representação da categoria sem requisito de filiação; livre filiação; participação coletiva; direitos de aposentados; proteção desde candidatura até marco certificado | Unicidade, falta grave e datas certificados; sem contribuição confederativa, processo de apuração de falta grave ou legislação rural específica |
+| Art. 9º | `StrikeExerciseFacts` | Decisão pelos trabalhadores, atendimento de necessidades inadiáveis essenciais e base legal de responsabilidade por abuso | Sem aviso prévio legal, apuração de abusividade, contingentes mínimos ou regime de servidores públicos |
+| Arts. 10–11 | `publicCollegiateParticipationMeetsArt10`, `companyRepresentationMeetsArt11` | Participação de ambos os polos em colegiado relevante; dever a partir de 201 empregados; representante não dispensa participação sindical em negociação | Não calcula composição de colegiado ou comissão de empregados; enquadramento e finalidade certificados |
 | Art. 12 | `BirthNationalityFacts`, `ResidenceDuration`, `NationalityLossFacts` | Registro de filho de brasileiro no exterior dispensa opção após maioridade; naturalização extraordinária exige mais de quinze anos; reserva de cargos; renúncia não pode causar apatridia; outra nacionalidade sozinha não fundamenta perda | Fatos e competências certificados; sem concessão de naturalização, procedimento de perda ou reaquisição do § 5º; anos e frações não são calculados por calendário |
 | Art. 14, §§ 1º–4º | `ElectoralPerson`, `CandidateConditions` | Faixas de voto, vedação para conscritos, idades mínimas e condições necessárias de elegibilidade; Presidência exige brasileiro nato | Registro antecipado e datas legais de aferição não calculados; paridade portuguesa e requisito de filiação certificados; disciplina militar do § 8º pendente |
 | Art. 14, §§ 5º–7º e 10 | `executiveHeadNextTermMeetsArt14Paragraph5`, `ElectoralFamilyContext` | Terceiro período executivo consecutivo bloqueado; antecedência de seis meses para renúncia; parentesco e exceção de titular em reeleição; prazo e provas na impugnação | Contagem de substituições, parentesco, calendário e enquadramento territorial certificados; sem julgamento de inelegibilidades ou ação judicial |
@@ -201,3 +205,29 @@ baixo uma fração da unidade monetária mínima. Os índices constitucionais do
 condições legais. Uma condição não certificada não significa que a legislação
 vigente a tenha deixado de satisfazer; o projeto ainda não formalizou toda essa
 regulamentação.
+
+## Direitos sociais e coletivos do trabalho
+
+`SocialCollectiveRights.lean` distingue reconhecimento do catálogo do art. 6º,
+âmbito pessoal da renda básica e implementação do programa. Uma regra fiscal
+não é transformada em exclusão automática do âmbito pessoal. O modelo não
+determina benefício, montante ou acesso concreto a programa de transferência.
+
+A proteção sindical usa eventos ordenados e o marco certificado de um ano após
+o fim do mandato. Inclui a fase desde o registro da candidatura, quando o
+resultado ainda não havia ocorrido, e a eleição como suplente. A ausência desse
+impedimento específico não autoriza dispensa por qualquer outro fundamento;
+a falta grave precisa ser juridicamente estabelecida, sem presunção a partir
+de uma alegação do empregador.
+
+O campo de autorização pública não é requisito do recorte de greve do art. 9º.
+Isso não certifica a validade integral da paralisação: lei de greve, aviso,
+enquadramento essencial e demais requisitos processuais continuam pendentes.
+Os recortes aqui não são aplicados automaticamente ao regime de servidores.
+
+No art. 11, o limite é **mais de** duzentos empregados, não duzentos ou mais.
+Abaixo desse patamar, o predicado não afasta garantias de outras fontes. A
+representação eleita não é modelada como substituta do sindicato em negociação
+coletiva. Também permanecem pendentes a prescrição do art. 7º XXIX, o regime
+de contribuição do art. 8º IV e as condições legais das categorias do seu
+parágrafo único, entre outros recortes dos direitos trabalhistas.

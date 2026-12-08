@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 23,
+  "partially_modeled_articles": 28,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 188,
-  "lean_scenarios": 346,
+  "authored_named_theorems": 203,
+  "lean_scenarios": 383,
   "articles": [
     {
       "section": "permanent",
@@ -112,8 +112,18 @@
       "number": "6",
       "start_line": 285,
       "end_line": 288,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "catálogo de direitos sociais e requisitos do programa permanente de renda básica familiar; execução e acesso regulamentado pendentes",
+        "modules": [
+          "SocialCollectiveRights"
+        ],
+        "theorems": [
+          "social_rights_catalog_complete",
+          "art6_catalog_requires_housing_recognition",
+          "temporary_income_program_does_not_meet_permanence"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -155,8 +165,22 @@
       "number": "8",
       "start_line": 369,
       "end_line": 388,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "I–III e V–VIII: arranjo institucional, categoria, filiação, negociação, aposentados e proteção sindical; contribuição e condições rurais pendentes",
+        "modules": [
+          "SocialCollectiveRights"
+        ],
+        "theorems": [
+          "prior_state_authorization_demand_violates_union_rule",
+          "union_category_defense_does_not_require_affiliation",
+          "forced_remaining_in_union_forbidden",
+          "retirement_cannot_remove_affiliated_members_vote",
+          "union_candidate_protected_before_election_result",
+          "elected_union_alternate_protected_until_anniversary",
+          "union_specific_dismissal_bar_ends_after_anniversary"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -164,8 +188,17 @@
       "number": "9",
       "start_line": 389,
       "end_line": 394,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "decisão dos trabalhadores, necessidades inadiáveis em atividades essenciais e pressupostos de responsabilidade por abuso",
+        "modules": [
+          "SocialCollectiveRights"
+        ],
+        "theorems": [
+          "essential_strike_needs_urgent_community_services",
+          "strike_abuse_penalty_needs_legal_basis"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -173,8 +206,16 @@
       "number": "10",
       "start_line": 395,
       "end_line": 396,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "participação de trabalhadores e empregadores em colegiados públicos de interesse profissional ou previdenciário",
+        "modules": [
+          "SocialCollectiveRights"
+        ],
+        "theorems": [
+          "relevant_public_body_cannot_omit_employer_participation"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -182,8 +223,17 @@
       "number": "11",
       "start_line": 397,
       "end_line": 398,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "garantia de eleição de representante em empresas com mais de 200 empregados e finalidade exclusiva",
+        "modules": [
+          "SocialCollectiveRights"
+        ],
+        "theorems": [
+          "above_two_hundred_requires_election_guarantee",
+          "company_representative_does_not_waive_union_participation"
+        ]
+      }
     },
     {
       "section": "permanent",

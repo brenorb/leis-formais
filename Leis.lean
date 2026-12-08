@@ -18,3 +18,4 @@ import Leis.Constitution.PoliticalParties
 import Leis.Constitution.PartyResourceQuotas
 import Leis.Constitution.EC141WorkTime
 import Leis.Constitution.IndividualLabourRights
+import Leis.Constitution.SocialCollectiveRights
