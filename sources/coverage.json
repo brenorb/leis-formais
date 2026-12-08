@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 32,
+  "partially_modeled_articles": 34,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 352,
-  "lean_scenarios": 853,
+  "authored_named_theorems": 360,
+  "lean_scenarios": 866,
   "articles": [
     {
       "section": "permanent",
@@ -577,8 +577,23 @@
       "number": "22",
       "start_line": 699,
       "end_line": 762,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "vocabulário e índice dos incisos; autorização específica por LC federal, quóruns e escopo; classificação material e formação completa certificadas",
+        "modules": [
+          "LegislativeCompetence",
+          "Voting"
+        ],
+        "theorems": [
+          "art22_matter_maps_to_constitutional_clause",
+          "ordinary_law_cannot_supply_art22_delegation_authority",
+          "failed_senate_complementary_vote_blocks_art22_authorization",
+          "art22_authorization_requires_specific_question",
+          "unlisted_question_cannot_use_art22_authorization",
+          "municipality_cannot_use_art22_state_authorization_route",
+          "art22_authorization_votes_have_attendance"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -676,8 +691,16 @@
       "number": "32",
       "start_line": 1021,
       "end_line": 1030,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "§ 1º: capacidade legislativa estadual do DF para a via de autorização do art. 22; demais competências e dispositivos pendentes",
+        "modules": [
+          "LegislativeCompetence"
+        ],
+        "theorems": [
+          "federal_district_has_state_legislative_capacity_for_art22"
+        ]
+      }
     },
     {
       "section": "permanent",

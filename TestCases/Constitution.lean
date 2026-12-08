@@ -19,6 +19,7 @@ import TestCases.LegalCertaintyCustody
 import TestCases.RightsFramework
 import TestCases.FederativeOrganization
 import TestCases.UnionAssets
+import TestCases.LegislativeCompetence
 
 namespace Leis.Tests
 

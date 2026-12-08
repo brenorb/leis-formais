@@ -99,6 +99,16 @@
     "modules": ["UnionAssets"],
     "theorems": ["established_union_asset_basis_survives_additional_alternative_bases", "multi_state_water_basis_requires_two_distinct_recorded_states", "coastal_municipal_seat_parcel_needs_preserved_federal_area_basis", "state_domain_exclusion_blocks_this_coastal_island_basis", "municipal_seat_island_exception_does_not_remove_certified_marine_land_basis", "qualified_resource_compensation_satisfies_alternative_without_participation", "constitutional_border_width_does_not_supply_vacant_land_classification"]
   },
+  "22": {
+    "scope": "vocabulário e índice dos incisos; autorização específica por LC federal, quóruns e escopo; classificação material e formação completa certificadas",
+    "modules": ["LegislativeCompetence", "Voting"],
+    "theorems": ["art22_matter_maps_to_constitutional_clause", "ordinary_law_cannot_supply_art22_delegation_authority", "failed_senate_complementary_vote_blocks_art22_authorization", "art22_authorization_requires_specific_question", "unlisted_question_cannot_use_art22_authorization", "municipality_cannot_use_art22_state_authorization_route", "art22_authorization_votes_have_attendance"]
+  },
+  "32": {
+    "scope": "§ 1º: capacidade legislativa estadual do DF para a via de autorização do art. 22; demais competências e dispositivos pendentes",
+    "modules": ["LegislativeCompetence"],
+    "theorems": ["federal_district_has_state_legislative_capacity_for_art22"]
+  },
   "47": {
     "scope": "caput: quórum de presença e maioria de votos em votação binária",
     "modules": ["Voting"],

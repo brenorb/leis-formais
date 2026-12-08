@@ -32,3 +32,4 @@ import Leis.Constitution.LegalCertaintyCustody
 import Leis.Constitution.RightsFramework
 import Leis.Constitution.FederativeOrganization
 import Leis.Constitution.UnionAssets
+import Leis.Constitution.LegislativeCompetence

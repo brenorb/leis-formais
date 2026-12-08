@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 32 / 424 |
+| Artigos com algum modelo semântico parcial | 34 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 352 |
-| Cenários Lean positivos e negativos | 853 |
+| Teoremas nomeados escritos nos módulos semânticos | 360 |
+| Cenários Lean positivos e negativos | 866 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -45,6 +45,8 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | 18 | autonomia, Capital Federal, Territórios, aprovação de reorganização estadual e condições prospectivas de reorganização municipal; legislação própria e convalidações pendentes | [`art18_autonomous_entity_catalogue_complete`](Leis/Constitution/FederativeOrganization.lean#L48); [`art18_requires_municipal_autonomy`](Leis/Constitution/FederativeOrganization.lean#L66); [`federal_territory_not_an_autonomous_federative_entity`](Leis/Constitution/FederativeOrganization.lean#L102); [`congressional_state_reorganization_approval_cannot_replace_plebiscite`](Leis/Constitution/FederativeOrganization.lean#L121); [`subset_population_approval_insufficient_for_state_reorganization`](Leis/Constitution/FederativeOrganization.lean#L125); [`municipal_studies_publication_must_precede_plebiscite`](Leis/Constitution/FederativeOrganization.lean#L161); [`municipal_plebiscite_must_precede_state_law`](Leis/Constitution/FederativeOrganization.lean#L166); [`municipal_reorganization_outside_federal_law_period_blocked`](Leis/Constitution/FederativeOrganization.lean#L171) |
 | 19 | vedações aos entes: culto estatal, subvenção religiosa, interferência e aliança proibidas; colaboração qualificada, fé pública e distinções/preferências com classificações certificadas | [`public_interest_collaboration_does_not_allow_state_cult_establishment`](Leis/Constitution/FederativeOrganization.lean#L205); [`art19_public_document_faith_rule_applies_to_every_entity`](Leis/Constitution/FederativeOrganization.lean#L228) |
 | 20 | fundamentos alternativos de domínio: terras devolutas, águas e parcelas de ilhas, demais categorias certificadas, participação/compensação e limite da faixa de fronteira; cadastro e regras legais pendentes | [`established_union_asset_basis_survives_additional_alternative_bases`](Leis/Constitution/UnionAssets.lean#L116); [`multi_state_water_basis_requires_two_distinct_recorded_states`](Leis/Constitution/UnionAssets.lean#L123); [`coastal_municipal_seat_parcel_needs_preserved_federal_area_basis`](Leis/Constitution/UnionAssets.lean#L135); [`state_domain_exclusion_blocks_this_coastal_island_basis`](Leis/Constitution/UnionAssets.lean#L142); [`municipal_seat_island_exception_does_not_remove_certified_marine_land_basis`](Leis/Constitution/UnionAssets.lean#L149); [`qualified_resource_compensation_satisfies_alternative_without_participation`](Leis/Constitution/UnionAssets.lean#L173); [`constitutional_border_width_does_not_supply_vacant_land_classification`](Leis/Constitution/UnionAssets.lean#L192) |
+| 22 | vocabulário e índice dos incisos; autorização específica por LC federal, quóruns e escopo; classificação material e formação completa certificadas | [`art22_matter_maps_to_constitutional_clause`](Leis/Constitution/LegislativeCompetence.lean#L79); [`ordinary_law_cannot_supply_art22_delegation_authority`](Leis/Constitution/LegislativeCompetence.lean#L147); [`failed_senate_complementary_vote_blocks_art22_authorization`](Leis/Constitution/LegislativeCompetence.lean#L155); [`art22_authorization_requires_specific_question`](Leis/Constitution/LegislativeCompetence.lean#L162); [`unlisted_question_cannot_use_art22_authorization`](Leis/Constitution/LegislativeCompetence.lean#L168); [`municipality_cannot_use_art22_state_authorization_route`](Leis/Constitution/LegislativeCompetence.lean#L175); [`art22_authorization_votes_have_attendance`](Leis/Constitution/LegislativeCompetence.lean#L185) |
+| 32 | § 1º: capacidade legislativa estadual do DF para a via de autorização do art. 22; demais competências e dispositivos pendentes | [`federal_district_has_state_legislative_capacity_for_art22`](Leis/Constitution/LegislativeCompetence.lean#L182) |
 | 47 | caput: quórum de presença e maioria de votos em votação binária | [`no_ordinary_without_attendance`](Leis/Constitution/Voting.lean#L53); [`tied_vote_not_ordinary`](Leis/Constitution/Voting.lean#L58) |
 | 59 | incisos I–VII: sete espécies normativas | [`legislative_instruments_complete`](Leis/Constitution/Legislation.lean#L27); [`seven_legislative_instruments`](Leis/Constitution/Legislation.lean#L31) |
 | 60 | iniciativa e condições modeladas dos §§ 1º–5º; promulgação como tipo | [`amendment_all_rounds_have_attendance`](Leis/Constitution/Amendment.lean#L139); [`intervention_blocks_amendment`](Leis/Constitution/Amendment.lean#L151); [`defense_blocks_amendment`](Leis/Constitution/Amendment.lean#L160); [`siege_blocks_amendment`](Leis/Constitution/Amendment.lean#L169); [`protected_separation_blocks`](Leis/Constitution/Amendment.lean#L178); [`no_same_session_resubmission`](Leis/Constitution/Amendment.lean#L184) |
@@ -85,7 +87,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 19 | [linha 587](sources/constituicao.md#L587) | parcial |
 | CF | 20 | [linha 597](sources/constituicao.md#L597) | parcial |
 | CF | 21 | [linha 625](sources/constituicao.md#L625) | texto |
-| CF | 22 | [linha 699](sources/constituicao.md#L699) | texto |
+| CF | 22 | [linha 699](sources/constituicao.md#L699) | parcial |
 | CF | 23 | [linha 763](sources/constituicao.md#L763) | texto |
 | CF | 24 | [linha 791](sources/constituicao.md#L791) | texto |
 | CF | 25 | [linha 835](sources/constituicao.md#L835) | texto |
@@ -96,7 +98,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 29-A | [linha 961](sources/constituicao.md#L961) | texto |
 | CF | 30 | [linha 987](sources/constituicao.md#L987) | texto |
 | CF | 31 | [linha 1007](sources/constituicao.md#L1007) | texto |
-| CF | 32 | [linha 1021](sources/constituicao.md#L1021) | texto |
+| CF | 32 | [linha 1021](sources/constituicao.md#L1021) | parcial |
 | CF | 33 | [linha 1033](sources/constituicao.md#L1033) | texto |
 | CF | 34 | [linha 1043](sources/constituicao.md#L1043) | texto |
 | CF | 35 | [linha 1073](sources/constituicao.md#L1073) | texto |

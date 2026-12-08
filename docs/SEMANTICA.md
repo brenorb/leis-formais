@@ -773,3 +773,38 @@ escopo territorial e legal certificado, sem criar percentual, base de cálculo
 ou direito de propriedade para o beneficiário. Leis patrimoniais, marcos
 históricos, registros, exploração, royalties e jurisprudência integral seguem
 pendentes; não há declaração de completude do art. 20.
+
+## Competência legislativa privativa e autorização específica
+
+`LegislativeCompetence.lean` acrescenta recortes do art. 22 e do art. 32 § 1º.
+O vocabulário de matérias aponta para os trinta incisos, distinguindo os dez
+ramos do inciso I. Esse índice é prova de dados; não classifica automaticamente
+uma lei concreta. Competência comum, concorrente, local e suplementar e os
+limites entre normas gerais, procedimentos e direito processual permanecem
+fora deste módulo. O enquadramento no art. 22 deve refletir essa análise.
+
+A autorização exige instrumento federal de lei complementar, maioria absoluta
+dos membros em cada Casa, eficácia e demais requisitos de formação certificados.
+A forma de LC é exigida para **autorizar**, sem transformar todas as leis
+federais das matérias do art. 22 em leis complementares. Iniciativa, identidade
+do texto, sanção, promulgação e demais condições não são deduzidas apenas dos
+dois boletins: integram a certificação de formação ainda não vinculada aqui a
+todo o protocolo de tramitação do projeto.
+
+A questão precisa ser materialmente classificada, específica e constar do
+escopo fielmente extraído da lei eficaz. Duas questões do mesmo ramo não são
+automaticamente intercambiáveis. Identidades de questões são certificadas;
+igualdade de String não substitui interpretação de conteúdo ou extensão da
+autorização. Há provas de bloqueio por lei ordinária, insuficiência no Senado,
+questão não autorizada e transferência genérica de matéria. A especificidade
+também é discutida pelo [STF na ADI 4391](https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?classe=ADI&numero=4391).
+
+Estados e DF podem ser destinatários por essa via; o DF recebe a capacidade
+legislativa estadual pelo art. 32 § 1º. Isso não concede autorização por si só.
+Municípios não recebem essa autorização estadual, o que não afasta outras
+competências constitucionais municipais. A União tem competência originária,
+sem depender de uma autorização a si própria. O teste não valida uma lei
+estadual ou distrital concreta e não importa sua legislação própria. A LC
+103/2000 é exemplo real da via, conforme
+[registro oficial](https://legis.senado.leg.br/norma/572858), mas os testes usam
+questões hipotéticas e não formalizam integralmente seus requisitos ou alcance.
