@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 13,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 77,
-  "lean_scenarios": 104,
+  "authored_named_theorems": 84,
+  "lean_scenarios": 113,
   "articles": [
     {
       "section": "permanent",
@@ -690,14 +690,18 @@
       "end_line": 1806,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "revisão, arquivamento e devolução de projeto emendado",
+        "scope": "revisão, arquivamento e devolução; histórico bicameral com identidade de versão",
         "modules": [
-          "Legislation"
+          "Legislation",
+          "BillProcedure"
         ],
         "theorems": [
           "reviewing_house_distinct",
           "amended_bill_returns",
-          "rejected_bill_archived"
+          "rejected_bill_archived",
+          "bill_reachable_preserves_procedure_invariant",
+          "sent_bill_has_same_text_approved_by_both",
+          "archived_bill_has_no_next_step"
         ]
       }
     },
@@ -711,7 +715,8 @@
       "evidence": {
         "scope": "prazos, sanção tácita, veto parcial, quórum de rejeição e sucessão de promulgadores",
         "modules": [
-          "Sanction"
+          "Sanction",
+          "BillProcedure"
         ],
         "theorems": [
           "nonbusiness_day_pauses_veto_clock",
@@ -719,7 +724,9 @@
           "partial_unit_cannot_be_vetoed",
           "isolated_word_cannot_be_vetoed",
           "veto_cannot_be_rejected_without_senate_majority",
-          "promulgation_falls_to_vice_after_both_windows"
+          "promulgation_falls_to_vice_after_both_windows",
+          "promulgated_bill_has_same_text_approved_by_both",
+          "bill_without_senate_approval_cannot_be_promulgated"
         ]
       }
     },

@@ -61,7 +61,7 @@ def outputs() -> dict[Path, str]:
              "contagem do texto; não mede completude jurídica. Todos os modelos semânticos",
              "estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).", "",
              "## Próximos passos", "",
-             "1. Aprofundar os requisitos pendentes dos arts. 59–69 e a tramitação como histórico verificado.",
+             "1. Aprofundar os arts. 59–69, incluindo iniciativa reservada, veto parcial e rejeição seletiva de emendas.",
              "2. Formalizar os princípios fundamentais (arts. 1º–4º) e direitos e garantias do art. 5º.",
              "3. Ampliar artigo a artigo, preservando o ADCT e as regras de transição.",
              "4. Depois da Constituição, avançar no restante da esfera federal da fonte.", "",

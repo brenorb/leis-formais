@@ -21,10 +21,11 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 59 | `LegislativeInstrument` | Enumeração completa das sete espécies | Sem relações de validade ou hierarquia entre instrumentos |
 | Art. 61, caput e § 2º | `GeneralLawInitiator`, `PopularInitiative` | Cinco Estados distintos, 1% nacional e 0,3% local; insuficiência bloqueia | Reservas de iniciativa do § 1º e validação de assinaturas ainda pendentes |
 | Art. 64 | `requiredStartingHouse`, `presidentialUrgencyBlocksAgenda` | Iniciativa presidencial inicia na Câmara; 45 dias por Casa, ressalva para códigos e itens com prazo constitucional; dez dias para emendas do Senado | Contagem certificada; a janela de dez dias usa dias corridos e não interpreta regras regimentais de recesso |
-| Art. 65 | `reviewOutcome`, `House.other` | Casa revisora distinta; rejeição arquiva e emenda devolve | Ainda sem histórico completo de tramitação nem comparação de textos |
+| Art. 65 | `reviewOutcome`, `House.other`, `BillReachable` | Casa revisora distinta; rejeição arquiva e emenda devolve; histórico exige aprovação da mesma versão antes de envio | Protocolo cobre aprovação integral e aceite integral de emenda; rejeição seletiva de emendas e diferenças redacionais ainda pendentes |
 | Art. 67 | `rejectedBillResubmissionAllowed` | Reapresentação na mesma sessão exige maioria absoluta em uma das Casas | Identidade material é entrada; contagens de apoio devem ser certificadas |
 | Art. 66, §§ 1º–3º | `vetoTimely`, `tacitSanction`, `PartialVetoTarget` | Silêncio após o prazo implica sanção no modelo; não cabe veto de palavras nem frações de unidades | Índices de dias úteis certificados, sem calendário; fundamentos materiais e comunicação não integram máquina de tramitação |
 | Art. 66, §§ 4º–7º | `vetoRejected`, `vetoAgendaBlocked`, `fallbackPromulgator` | Derrubada exige maioria absoluta em cada Casa; sucessão das janelas de 48 horas | Sobrestamento é predicado abstrato; sucessão só se aplica aos casos dos §§ 3º e 5º sem promulgação anterior |
+| Arts. 47, 65, 66 e 69 | `BillStep`, `BillReachable` | Todo histórico alcançável preserva aprovações necessárias; promulgação exige a mesma versão aprovada nas duas Casas; arquivamento e promulgação encerram o protocolo | Iniciativa, certificação de atos, calendários e publicação são externos; sem veto parcial, rejeição seletiva de emendas ou disposições constitucionais especiais de votação |
 | Art. 62, caput e § 1º | `MPSubject`, `mpIssuanceMeetsModeledConditions` | Urgência e relevância necessárias; matérias vedadas bloqueiam; exceção de crédito extraordinário exige certificação | Outras vedações constitucionais, avaliação material dos pressupostos e jurisprudência ainda pendentes |
 | Art. 62, §§ 3º, 4º, 7º e 12 | `NonRecessDayIndex`, `mpOperationalStatus` | Recesso suspende relógio; período inicial e única extensão; § 12 impede expiração automática no modelo | Fase processual é certificada; não há rastreamento do histórico de conversão ou sanção |
 | Art. 62, §§ 10 e 11 | `mpReissuanceAllowed`, `relationsPreservedByMP` | Reedição bloqueada na mesma sessão; preservação só para atos durante vigência sem decreto após prazo | Identidade material e regime do decreto são entradas; §§ 2º, 5º, 6º e 9º pendentes |
@@ -45,3 +46,12 @@ As provas usam `decide` e táticas que produzem termos conferidos pelo kernel.
 
 Todos os demais artigos estão, por enquanto, representados como texto. Não
 se deve contar a importação literal como formalização semântica.
+
+O protocolo de projetos em `BillProcedure.lean` recebe uma Casa iniciadora e
+contagens de membros; não decide a legitimidade da iniciativa. O invariante é
+provado por indução sobre passos, para qualquer comprimento de histórico.
+As fases intermediárias registram a versão aprovada em cada Casa; a emenda
+da revisora mantém a aprovação anterior da iniciadora associada à versão
+antiga até um novo aceite. Os eventos de sanção expressa e rejeição representam
+atos certificados externamente. `promulgated` não significa publicação ou
+início de vigência.

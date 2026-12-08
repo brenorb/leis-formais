@@ -196,4 +196,89 @@ example : penaltyKindMeetsArt5XLVII .death true := by decide
 example : ¬ penaltyKindMeetsArt5XLVII .cruel true := by decide
 example : ¬ penaltyKindMeetsArt5XLVII .perpetual true := by decide
 
+def procedureConfig : BillConfiguration := ⟨.complementary, 513, 81, .chamber⟩
+def procedureDraft : BillState := initialBillState "versão 1"
+def procedureFirst : BillState := ⟨.firstHouseApproved, "versão 1", some "versão 1", none⟩
+def procedureReturned : BillState :=
+  ⟨.returnedWithAmendment, "versão 2", some "versão 1", some "versão 2"⟩
+def procedureBoth : BillState :=
+  ⟨.bothHousesApproved, "versão 2", some "versão 2", some "versão 2"⟩
+def procedureSent : BillState := { procedureBoth with stage := .sentToPresident }
+def procedureTacit : BillState := { procedureSent with stage := .tacitlySanctioned }
+def procedurePromulgated : BillState := { procedureTacit with stage := .promulgated }
+
+theorem procedureFirstReachable : BillReachable procedureConfig "versão 1" procedureFirst := by
+  exact .next .initial (.firstApproval procedureDraft rfl (fullBallot 513 257) (by decide))
+
+theorem procedureReturnedReachable : BillReachable procedureConfig "versão 1" procedureReturned := by
+  exact .next procedureFirstReachable
+    (.reviewAmendment procedureFirst rfl "versão 2" (fullBallot 81 41) (by decide))
+
+theorem procedureBothReachable : BillReachable procedureConfig "versão 1" procedureBoth := by
+  exact .next procedureReturnedReachable
+    (.acceptReturnedVersion procedureReturned rfl (fullBallot 513 257) (by decide))
+
+theorem procedureSentReachable : BillReachable procedureConfig "versão 1" procedureSent := by
+  exact .next procedureBothReachable (.sendToPresident procedureBoth rfl)
+
+theorem procedureTacitReachable : BillReachable procedureConfig "versão 1" procedureTacit := by
+  exact .next procedureSentReachable (.tacitSanction procedureSent rfl ⟨16⟩ true (by decide))
+
+example : BillReachable procedureConfig "versão 1" procedurePromulgated := by
+  exact .next procedureTacitReachable
+    (.promulgateFallback procedureTacit (.inl rfl) ⟨49⟩ .senatePresident (by decide))
+
+example : procedurePromulgated.sameTextApprovedByBoth := by decide
+example : ¬ procedureReturned.sameTextApprovedByBoth := by decide
+
+-- Sem novo aceite da Câmara, a versão 2 não pode ser enviada à Presidência.
+def bypassReturnedVersion : BillState := { procedureReturned with stage := .sentToPresident }
+example : ¬ BillReachable procedureConfig "versão 1" bypassReturnedVersion := by
+  intro history
+  have approved := sent_bill_has_same_text_approved_by_both procedureConfig "versão 1"
+    bypassReturnedVersion history rfl
+  have missing : ¬ bypassReturnedVersion.sameTextApprovedByBoth := by decide
+  exact missing approved
+
+example : ¬ procedureConfig.kind.votePasses (fullBallot 513 256) := by decide
+example : ¬ procedureConfig.kind.votePasses (fullBallot 81 40) := by decide
+
+example (next : BillState) :
+    ¬ BillStep procedureConfig { procedureFirst with stage := .archived } next := by
+  exact archived_bill_has_no_next_step procedureConfig _ next rfl
+
+-- A derrubada do veto segue para promulgação e mantém a aprovação bicameral.
+example : ∃ state, BillReachable procedureConfig "versão 1" state ∧ state.stage = .promulgated := by
+  let vetoed := { procedureSent with stage := BillStage.vetoed }
+  let overridden := { vetoed with stage := BillStage.vetoOverridden }
+  let promulgated := { overridden with stage := BillStage.promulgated }
+  have vetoHistory : BillReachable procedureConfig "versão 1" vetoed :=
+    .next procedureSentReachable (.veto procedureSent rfl ⟨15⟩ .unconstitutional (by decide))
+  have overrideHistory : BillReachable procedureConfig "versão 1" overridden :=
+    .next vetoHistory (.overrideVeto vetoed rfl (fullBallot 513 257) (fullBallot 81 41)
+      (by constructor <;> decide))
+  have finalHistory : BillReachable procedureConfig "versão 1" promulgated :=
+    .next overrideHistory (.promulgateFallback overridden (.inr rfl) ⟨97⟩ .senateVicePresident (by decide))
+  exact ⟨promulgated, finalHistory, rfl⟩
+
+-- Caminho inverso: lei ordinária iniciada no Senado, sem emendas e com sanção expressa.
+example : ∃ state, BillReachable ⟨.ordinary, 513, 81, .senate⟩ "original" state ∧
+    state.stage = .promulgated := by
+  let cfg : BillConfiguration := ⟨.ordinary, 513, 81, .senate⟩
+  let draft := initialBillState "original"
+  let first := ({ draft with stage := BillStage.firstHouseApproved }.markApproval .senate)
+  let both := ({ first with stage := BillStage.bothHousesApproved }.markApproval .chamber)
+  let sent := { both with stage := BillStage.sentToPresident }
+  let sanctioned := { sent with stage := BillStage.expresslySanctioned }
+  let final := { sanctioned with stage := BillStage.promulgated }
+  have firstHistory : BillReachable cfg "original" first :=
+    .next .initial (.firstApproval draft rfl (fullBallot 81 41) (by decide))
+  have bothHistory : BillReachable cfg "original" both :=
+    .next firstHistory (.reviewApproval first rfl (fullBallot 513 257) (by decide))
+  have sentHistory : BillReachable cfg "original" sent :=
+    .next bothHistory (.sendToPresident both rfl)
+  have sanctionedHistory : BillReachable cfg "original" sanctioned :=
+    .next sentHistory (.expressSanction sent rfl)
+  exact ⟨final, .next sanctionedHistory (.promulgateExpressly sanctioned rfl), rfl⟩
+
 end Leis.Tests

@@ -7,8 +7,8 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Artigos com texto integral representado em Lean | 424 / 424 |
 | Artigos com algum modelo semântico parcial | 13 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 77 |
-| Cenários Lean positivos e negativos | 104 |
+| Teoremas nomeados escritos nos módulos semânticos | 84 |
+| Cenários Lean positivos e negativos | 113 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -16,7 +16,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 
 ## Próximos passos
 
-1. Aprofundar os requisitos pendentes dos arts. 59–69 e a tramitação como histórico verificado.
+1. Aprofundar os arts. 59–69, incluindo iniciativa reservada, veto parcial e rejeição seletiva de emendas.
 2. Formalizar os princípios fundamentais (arts. 1º–4º) e direitos e garantias do art. 5º.
 3. Ampliar artigo a artigo, preservando o ADCT e as regras de transição.
 4. Depois da Constituição, avançar no restante da esfera federal da fonte.
@@ -33,8 +33,8 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | 62 | caput, § 1º, prazos, recesso, reedição e exceções dos §§ 11–12; §§ 2º, 5º, 6º e 9º pendentes | [`recess_pauses_mp_clock`](Leis/Constitution/ProvisionalMeasure.lean#L20); [`mp_without_urgency_blocked`](Leis/Constitution/ProvisionalMeasure.lean#L62); [`complementary_subject_blocks_mp`](Leis/Constitution/ProvisionalMeasure.lean#L67); [`pending_mp_expires_after_extension`](Leis/Constitution/ProvisionalMeasure.lean#L99); [`altered_conversion_preserves_mp`](Leis/Constitution/ProvisionalMeasure.lean#L104); [`mp_cannot_have_third_pending_period`](Leis/Constitution/ProvisionalMeasure.lean#L108); [`rejected_mp_cannot_return_in_same_session`](Leis/Constitution/ProvisionalMeasure.lean#L122) |
 | 63 | vedações de aumento de despesa com classificação e exceção certificadas | [`administrative_expenditure_increase_blocked`](Leis/Constitution/LegislativeConstraints.lean#L31); [`presidential_expenditure_exception_required`](Leis/Constitution/LegislativeConstraints.lean#L36) |
 | 64 | Casa inicial, urgência de 45 dias por Casa, códigos e itens com prazo constitucional; janela de dez dias | [`presidential_law_starts_in_chamber`](Leis/Constitution/Legislation.lean#L63); [`code_bill_not_subject_to_urgency_clock`](Leis/Constitution/LegislativeConstraints.lean#L54); [`constitutional_deadline_item_exempt`](Leis/Constitution/LegislativeConstraints.lean#L59) |
-| 65 | revisão, arquivamento e devolução de projeto emendado | [`reviewing_house_distinct`](Leis/Constitution/Legislation.lean#L52); [`amended_bill_returns`](Leis/Constitution/Legislation.lean#L151); [`rejected_bill_archived`](Leis/Constitution/Legislation.lean#L152) |
-| 66 | prazos, sanção tácita, veto parcial, quórum de rejeição e sucessão de promulgadores | [`nonbusiness_day_pauses_veto_clock`](Leis/Constitution/Sanction.lean#L27); [`tacit_sanction_excludes_timely_veto`](Leis/Constitution/Sanction.lean#L47); [`partial_unit_cannot_be_vetoed`](Leis/Constitution/Sanction.lean#L97); [`isolated_word_cannot_be_vetoed`](Leis/Constitution/Sanction.lean#L101); [`veto_cannot_be_rejected_without_senate_majority`](Leis/Constitution/Sanction.lean#L115); [`promulgation_falls_to_vice_after_both_windows`](Leis/Constitution/Sanction.lean#L149) |
+| 65 | revisão, arquivamento e devolução; histórico bicameral com identidade de versão | [`reviewing_house_distinct`](Leis/Constitution/Legislation.lean#L52); [`amended_bill_returns`](Leis/Constitution/Legislation.lean#L151); [`rejected_bill_archived`](Leis/Constitution/Legislation.lean#L152); [`bill_reachable_preserves_procedure_invariant`](Leis/Constitution/BillProcedure.lean#L142); [`sent_bill_has_same_text_approved_by_both`](Leis/Constitution/BillProcedure.lean#L155); [`archived_bill_has_no_next_step`](Leis/Constitution/BillProcedure.lean#L168) |
+| 66 | prazos, sanção tácita, veto parcial, quórum de rejeição e sucessão de promulgadores | [`nonbusiness_day_pauses_veto_clock`](Leis/Constitution/Sanction.lean#L27); [`tacit_sanction_excludes_timely_veto`](Leis/Constitution/Sanction.lean#L47); [`partial_unit_cannot_be_vetoed`](Leis/Constitution/Sanction.lean#L97); [`isolated_word_cannot_be_vetoed`](Leis/Constitution/Sanction.lean#L101); [`veto_cannot_be_rejected_without_senate_majority`](Leis/Constitution/Sanction.lean#L115); [`promulgation_falls_to_vice_after_both_windows`](Leis/Constitution/Sanction.lean#L149); [`promulgated_bill_has_same_text_approved_by_both`](Leis/Constitution/BillProcedure.lean#L149); [`bill_without_senate_approval_cannot_be_promulgated`](Leis/Constitution/BillProcedure.lean#L161) |
 | 67 | maioria absoluta de qualquer Casa para reapresentação de lei na mesma sessão | [`bill_can_return_with_chamber_majority`](Leis/Constitution/Legislation.lean#L167); [`bill_can_return_with_senate_majority`](Leis/Constitution/Legislation.lean#L173); [`rejected_bill_blocked_without_majorities`](Leis/Constitution/Legislation.lean#L179) |
 | 68 | matérias excluídas, resolução e revisão em votação única sem emendas | [`delegated_review_forbids_amendments`](Leis/Constitution/LegislativeConstraints.lean#L120); [`complementary_law_cannot_be_delegated`](Leis/Constitution/LegislativeConstraints.lean#L127) |
 | 69 | maioria absoluta na lei complementar | [`absoluteMajority_iff_minimum`](Leis/Constitution/Quorum.lean#L46); [`complementary_has_attendance`](Leis/Constitution/Voting.lean#L41); [`complementary_implies_ordinary`](Leis/Constitution/Voting.lean#L45) |

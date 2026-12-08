@@ -40,14 +40,14 @@
     "theorems": ["presidential_law_starts_in_chamber", "code_bill_not_subject_to_urgency_clock", "constitutional_deadline_item_exempt"]
   },
   "65": {
-    "scope": "revisão, arquivamento e devolução de projeto emendado",
-    "modules": ["Legislation"],
-    "theorems": ["reviewing_house_distinct", "amended_bill_returns", "rejected_bill_archived"]
+    "scope": "revisão, arquivamento e devolução; histórico bicameral com identidade de versão",
+    "modules": ["Legislation", "BillProcedure"],
+    "theorems": ["reviewing_house_distinct", "amended_bill_returns", "rejected_bill_archived", "bill_reachable_preserves_procedure_invariant", "sent_bill_has_same_text_approved_by_both", "archived_bill_has_no_next_step"]
   },
   "66": {
     "scope": "prazos, sanção tácita, veto parcial, quórum de rejeição e sucessão de promulgadores",
-    "modules": ["Sanction"],
-    "theorems": ["nonbusiness_day_pauses_veto_clock", "tacit_sanction_excludes_timely_veto", "partial_unit_cannot_be_vetoed", "isolated_word_cannot_be_vetoed", "veto_cannot_be_rejected_without_senate_majority", "promulgation_falls_to_vice_after_both_windows"]
+    "modules": ["Sanction", "BillProcedure"],
+    "theorems": ["nonbusiness_day_pauses_veto_clock", "tacit_sanction_excludes_timely_veto", "partial_unit_cannot_be_vetoed", "isolated_word_cannot_be_vetoed", "veto_cannot_be_rejected_without_senate_majority", "promulgation_falls_to_vice_after_both_windows", "promulgated_bill_has_same_text_approved_by_both", "bill_without_senate_approval_cannot_be_promulgated"]
   },
   "67": {
     "scope": "maioria absoluta de qualquer Casa para reapresentação de lei na mesma sessão",
