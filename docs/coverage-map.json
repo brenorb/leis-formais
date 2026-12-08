@@ -1,4 +1,24 @@
 {
+  "1": {
+    "scope": "vocabulário dos cinco fundamentos e requisitos abstratos das rotas de exercício popular",
+    "modules": ["Foundations"],
+    "theorems": ["republican_foundations_complete", "every_art1_foundation_required", "denial_of_dignity_blocks_art1_commitments", "popular_representation_requires_election"]
+  },
+  "2": {
+    "scope": "três Poderes e recorte relacional de independência sem subordinação hierárquica",
+    "modules": ["Foundations"],
+    "theorems": ["union_powers_complete", "executive_cannot_hierarchically_subordinate_judiciary", "modeled_independence_compatible_with_authorized_control"]
+  },
+  "3": {
+    "scope": "vocabulário dos objetivos e distinção entre compromisso programático e resultado alcançado",
+    "modules": ["Foundations"],
+    "theorems": ["fundamental_objectives_complete", "art3_requires_pursuit_of_each_objective", "programmatic_commitment_does_not_assert_achievement"]
+  },
+  "4": {
+    "scope": "vocabulário dos dez princípios e dimensões do compromisso de integração latino-americana",
+    "modules": ["Foundations"],
+    "theorems": ["international_principles_complete", "art4_requires_human_rights_commitment", "economic_integration_alone_is_insufficient"]
+  },
   "5": {
     "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais",
     "modules": ["FundamentalRights"],

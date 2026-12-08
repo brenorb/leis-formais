@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 13,
+  "partially_modeled_articles": 17,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 102,
-  "lean_scenarios": 143,
+  "authored_named_theorems": 115,
+  "lean_scenarios": 154,
   "articles": [
     {
       "section": "permanent",
@@ -12,8 +12,19 @@
       "number": "1",
       "start_line": 13,
       "end_line": 26,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "vocabulário dos cinco fundamentos e requisitos abstratos das rotas de exercício popular",
+        "modules": [
+          "Foundations"
+        ],
+        "theorems": [
+          "republican_foundations_complete",
+          "every_art1_foundation_required",
+          "denial_of_dignity_blocks_art1_commitments",
+          "popular_representation_requires_election"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -21,8 +32,18 @@
       "number": "2",
       "start_line": 27,
       "end_line": 28,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "três Poderes e recorte relacional de independência sem subordinação hierárquica",
+        "modules": [
+          "Foundations"
+        ],
+        "theorems": [
+          "union_powers_complete",
+          "executive_cannot_hierarchically_subordinate_judiciary",
+          "modeled_independence_compatible_with_authorized_control"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -30,8 +51,18 @@
       "number": "3",
       "start_line": 29,
       "end_line": 38,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "vocabulário dos objetivos e distinção entre compromisso programático e resultado alcançado",
+        "modules": [
+          "Foundations"
+        ],
+        "theorems": [
+          "fundamental_objectives_complete",
+          "art3_requires_pursuit_of_each_objective",
+          "programmatic_commitment_does_not_assert_achievement"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -39,8 +70,18 @@
       "number": "4",
       "start_line": 39,
       "end_line": 62,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "vocabulário dos dez princípios e dimensões do compromisso de integração latino-americana",
+        "modules": [
+          "Foundations"
+        ],
+        "theorems": [
+          "international_principles_complete",
+          "art4_requires_human_rights_commitment",
+          "economic_integration_alone_is_insufficient"
+        ]
+      }
     },
     {
       "section": "permanent",

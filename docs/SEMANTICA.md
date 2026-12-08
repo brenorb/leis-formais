@@ -6,6 +6,10 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 
 | Dispositivo | Representação | Propriedades verificadas | Limites |
 | --- | --- | --- | --- |
+| Art. 1º | `RepublicanFoundation`, `popularPowerRouteMeetsArt1` | Compromissos incluem os cinco fundamentos; rota representativa requer eleição certificada | Vocabulário e requisitos necessários; não define dignidade ou Estado Democrático de Direito, nem exige eleição para todos os cargos públicos |
+| Art. 2º | `PowerArrangement` | Sem subordinação hierárquica entre Poderes distintos; compatibilidade abstrata com controle constitucionalmente autorizado | Harmonia e autorização de controles são certificadas; não decide conflitos concretos de competências |
+| Art. 3º | `ObjectiveProfile` | Cada objetivo exige compromisso; compromisso registrado não implica resultado alcançado | Avaliação de atuação e omissão estatal não modelada; compromisso declarado não prova cumprimento do dever |
+| Art. 4º | `InternationalPrinciple`, `LatinAmericanIntegrationCommitment` | Compromisso inclui direitos humanos e quatro dimensões de integração, com a finalidade indicada | Princípios permanecem conceitos abstratos; sem solução de conflitos internacionais ou ponderação |
 | Art. 5º, XI e XVI | `HomeEntryContext`, `MeetingContext` | Ordem judicial isolada exige dia; socorro é exceção independente; reunião armada ou que frustre anterior não satisfaz o inciso | Consentimento válido, flagrante, socorro, aviso e demais fatos são certificados; jurisprudência não modelada |
 | Art. 5º, XIX | `associationRestrictionMeetsArt5XIX` | Dissolução compulsória exige decisão final; suspensão exige decisão judicial | Verifica só essas condições, sem procedimento processual |
 | Art. 5º, XXXIX e XL | `criminalLegalityMeetsArt5XXXIX`, `penalTemporalApplicationMeetsArt5XL` | Lei posterior prejudicial não retroage; definição e pena exigem anterioridade; retroatividade benéfica admitida | Tempos são instantes de vigência certificados; benefício ao réu é classificação externa |

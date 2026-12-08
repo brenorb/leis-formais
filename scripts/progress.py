@@ -62,7 +62,7 @@ def outputs() -> dict[Path, str]:
              "estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).", "",
              "## Próximos passos", "",
              "1. Aprofundar os arts. 59–69, incluindo iniciativa reservada, veto parcial e rejeição seletiva de emendas.",
-             "2. Formalizar os princípios fundamentais (arts. 1º–4º) e direitos e garantias do art. 5º.",
+             "2. Aprofundar os conceitos e deveres dos arts. 1º–5º; ampliar nacionalidade e direitos políticos.",
              "3. Ampliar artigo a artigo, preservando o ADCT e as regras de transição.",
              "4. Depois da Constituição, avançar no restante da esfera federal da fonte.", "",
              "## Modelos e evidências", "",

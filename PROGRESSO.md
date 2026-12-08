@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 13 / 424 |
+| Artigos com algum modelo semântico parcial | 17 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 102 |
-| Cenários Lean positivos e negativos | 143 |
+| Teoremas nomeados escritos nos módulos semânticos | 115 |
+| Cenários Lean positivos e negativos | 154 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -17,7 +17,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 ## Próximos passos
 
 1. Aprofundar os arts. 59–69, incluindo iniciativa reservada, veto parcial e rejeição seletiva de emendas.
-2. Formalizar os princípios fundamentais (arts. 1º–4º) e direitos e garantias do art. 5º.
+2. Aprofundar os conceitos e deveres dos arts. 1º–5º; ampliar nacionalidade e direitos políticos.
 3. Ampliar artigo a artigo, preservando o ADCT e as regras de transição.
 4. Depois da Constituição, avançar no restante da esfera federal da fonte.
 
@@ -25,6 +25,10 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 
 | Artigo permanente | Recorte modelado | Provas |
 | --- | --- | --- |
+| 1 | vocabulário dos cinco fundamentos e requisitos abstratos das rotas de exercício popular | [`republican_foundations_complete`](Leis/Constitution/Foundations.lean#L23); [`every_art1_foundation_required`](Leis/Constitution/Foundations.lean#L35); [`denial_of_dignity_blocks_art1_commitments`](Leis/Constitution/Foundations.lean#L39); [`popular_representation_requires_election`](Leis/Constitution/Foundations.lean#L64) |
+| 2 | três Poderes e recorte relacional de independência sem subordinação hierárquica | [`union_powers_complete`](Leis/Constitution/Foundations.lean#L76); [`executive_cannot_hierarchically_subordinate_judiciary`](Leis/Constitution/Foundations.lean#L96); [`modeled_independence_compatible_with_authorized_control`](Leis/Constitution/Foundations.lean#L101) |
+| 3 | vocabulário dos objetivos e distinção entre compromisso programático e resultado alcançado | [`fundamental_objectives_complete`](Leis/Constitution/Foundations.lean#L118); [`art3_requires_pursuit_of_each_objective`](Leis/Constitution/Foundations.lean#L133); [`programmatic_commitment_does_not_assert_achievement`](Leis/Constitution/Foundations.lean#L138) |
+| 4 | vocabulário dos dez princípios e dimensões do compromisso de integração latino-americana | [`international_principles_complete`](Leis/Constitution/Foundations.lean#L161); [`art4_requires_human_rights_commitment`](Leis/Constitution/Foundations.lean#L173); [`economic_integration_alone_is_insufficient`](Leis/Constitution/Foundations.lean#L196) |
 | 5 | incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais | [`judicial_entry_alone_requires_daytime`](Leis/Constitution/FundamentalRights.lean#L32); [`unconsented_entry_without_any_exception_blocked`](Leis/Constitution/FundamentalRights.lean#L41); [`armed_meeting_not_covered_by_XVI`](Leis/Constitution/FundamentalRights.lean#L63); [`provisional_decision_cannot_dissolve`](Leis/Constitution/FundamentalRights.lean#L92); [`later_definition_cannot_create_crime`](Leis/Constitution/FundamentalRights.lean#L111); [`harmful_retroactivity_blocked`](Leis/Constitution/FundamentalRights.lean#L131); [`war_does_not_allow_cruel_penalty`](Leis/Constitution/FundamentalRights.lean#L163) |
 | 47 | caput: quórum de presença e maioria de votos em votação binária | [`no_ordinary_without_attendance`](Leis/Constitution/Voting.lean#L53); [`tied_vote_not_ordinary`](Leis/Constitution/Voting.lean#L58) |
 | 59 | incisos I–VII: sete espécies normativas | [`legislative_instruments_complete`](Leis/Constitution/Legislation.lean#L27); [`seven_legislative_instruments`](Leis/Constitution/Legislation.lean#L31) |
@@ -45,10 +49,10 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 
 | Seção | Artigo | Texto de referência | Semântica |
 | --- | --- | --- | --- |
-| CF | 1 | [linha 13](sources/constituicao.md#L13) | texto |
-| CF | 2 | [linha 27](sources/constituicao.md#L27) | texto |
-| CF | 3 | [linha 29](sources/constituicao.md#L29) | texto |
-| CF | 4 | [linha 39](sources/constituicao.md#L39) | texto |
+| CF | 1 | [linha 13](sources/constituicao.md#L13) | parcial |
+| CF | 2 | [linha 27](sources/constituicao.md#L27) | parcial |
+| CF | 3 | [linha 29](sources/constituicao.md#L29) | parcial |
+| CF | 4 | [linha 39](sources/constituicao.md#L39) | parcial |
 | CF | 5 | [linha 67](sources/constituicao.md#L67) | parcial |
 | CF | 6 | [linha 285](sources/constituicao.md#L285) | texto |
 | CF | 7 | [linha 289](sources/constituicao.md#L289) | texto |

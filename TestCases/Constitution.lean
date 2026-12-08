@@ -326,4 +326,18 @@ example : ¬ mpUrgencyBlocksHouseItem ⟨46⟩ .afterChamber .chamber true := by
 example : ¬ mpUrgencyBlocksHouseItem ⟨46⟩ .afterChamber .senate false := by decide
 example : ¬ mpUrgencyBlocksHouseItem ⟨46⟩ .completed .senate true := by decide
 
+example : foundationCommitmentsMeetArt1 (fun _ => true) := by decide
+example : ¬ foundationCommitmentsMeetArt1
+    (fun foundation => foundation != .humanDignity) := by decide
+example : popularPowerRouteMeetsArt1 .directExercise false true := by decide
+example : ¬ popularPowerRouteMeetsArt1 .directExercise true false := by decide
+example : ¬ popularPowerRouteMeetsArt1 .electedRepresentation false true := by decide
+example : ¬ (PowerArrangement.mk (fun _ _ => true) (fun _ _ => false) true).meetsModeledArt2 := by decide
+example : ¬ (PowerArrangement.mk (fun _ _ => false) (fun _ _ => false) false).meetsModeledArt2 := by decide
+example : foreignPolicyCommitmentsMeetArt4 (fun _ => true) := by decide
+example : ¬ foreignPolicyCommitmentsMeetArt4
+    (fun principle => principle != .prevalenceOfHumanRights) := by decide
+example : (LatinAmericanIntegrationCommitment.mk true true true true true).meetsArt4SoleParagraph := by decide
+example : ¬ (LatinAmericanIntegrationCommitment.mk true false true true true).meetsArt4SoleParagraph := by decide
+
 end Leis.Tests
