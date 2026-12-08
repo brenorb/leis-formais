@@ -286,4 +286,24 @@ example : ∃ state, BillReachable ⟨.ordinary, 513, 81, .senate⟩ "original" 
     .next sentHistory (.expressSanction sent rfl)
   exact ⟨final, .next sanctionedHistory (.promulgateExpressly sanctioned rfl), rfl⟩
 
+example : lawInitiativeMeetsArt61Paragraph1 .armedForcesStrength .president := by decide
+example : ¬ lawInitiativeMeetsArt61Paragraph1 .armedForcesStrength .deputyOrSenator := by decide
+example : ¬ lawInitiativeMeetsArt61Paragraph1 .armedForcesStrength .citizens := by decide
+example : ¬ lawInitiativeMeetsArt61Paragraph1
+    .directOrAutarchicPositionsFunctionsJobsOrPay .legislativeCommittee := by decide
+example : billIntroductionMeetsModeledRules (states := 27) procedureConfig
+    .armedForcesStrength .president none := by decide
+example : billIntroductionMeetsModeledRules procedureConfig
+    .other .citizens (some popularAtThreshold) := by decide
+example : ¬ billIntroductionMeetsModeledRules procedureConfig
+    .armedForcesStrength .citizens (some popularAtThreshold) := by decide
+example : ¬ billIntroductionMeetsModeledRules procedureConfig
+    .other .citizens (some popularBelowNationalThreshold) := by decide
+example : ¬ billIntroductionMeetsModeledRules (states := 27) procedureConfig .other .citizens none := by decide
+example : ¬ billIntroductionMeetsModeledRules (states := 27)
+    { procedureConfig with startingHouse := .senate } .other .president none := by decide
+
+example : IntroducedBillHistory 27 procedureConfig "versão 1" procedureSent := by
+  exact ⟨⟨.other, .citizens, some popularAtThreshold, by decide⟩, procedureSentReachable⟩
+
 end Leis.Tests

@@ -19,7 +19,7 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 60, § 4º | `ProtectedChange` | Classificação de abolição da separação dos Poderes impede admissibilidade | A classificação jurídica das quatro cláusulas é externa; não há interpretação automática de propostas |
 | Art. 60, § 5º | `amendmentResubmissionAllowed` | Mesma matéria rejeitada/prejudicada não retorna na mesma sessão | Identidade material e identidade da sessão são entradas |
 | Art. 59 | `LegislativeInstrument` | Enumeração completa das sete espécies | Sem relações de validade ou hierarquia entre instrumentos |
-| Art. 61, caput e § 2º | `GeneralLawInitiator`, `PopularInitiative` | Cinco Estados distintos, 1% nacional e 0,3% local; insuficiência bloqueia | Reservas de iniciativa do § 1º e validação de assinaturas ainda pendentes |
+| Art. 61 | `GeneralLawInitiator`, `PopularInitiative`, `ModeledBillIntroduction` | Cinco Estados distintos, 1% nacional e 0,3% local; reserva do § 1º exige Presidente mesmo com petição popular válida | Classificação de matérias, titularidade do cargo e assinaturas são certificadas; outras reservas de iniciativa e alternativa de decreto do art. 84 VI ainda pendentes |
 | Art. 64 | `requiredStartingHouse`, `presidentialUrgencyBlocksAgenda` | Iniciativa presidencial inicia na Câmara; 45 dias por Casa, ressalva para códigos e itens com prazo constitucional; dez dias para emendas do Senado | Contagem certificada; a janela de dez dias usa dias corridos e não interpreta regras regimentais de recesso |
 | Art. 65 | `reviewOutcome`, `House.other`, `BillReachable` | Casa revisora distinta; rejeição arquiva e emenda devolve; histórico exige aprovação da mesma versão antes de envio | Protocolo cobre aprovação integral e aceite integral de emenda; rejeição seletiva de emendas e diferenças redacionais ainda pendentes |
 | Art. 67 | `rejectedBillResubmissionAllowed` | Reapresentação na mesma sessão exige maioria absoluta em uma das Casas | Identidade material é entrada; contagens de apoio devem ser certificadas |
@@ -55,3 +55,9 @@ da revisora mantém a aprovação anterior da iniciadora associada à versão
 antiga até um novo aceite. Os eventos de sanção expressa e rejeição representam
 atos certificados externamente. `promulgated` não significa publicação ou
 início de vigência.
+
+`LawInitiative.lean` mantém a reserva de matéria tributária da alínea b do
+art. 61 § 1º no âmbito da administração dos Territórios. O caso `other` não
+significa iniciativa livre: apenas não aciona a reserva desse parágrafo.
+`IntroducedBillHistory` combina requisitos de iniciativa modelados com a prova
+de tramitação; a combinação continua sujeita às limitações dos dois módulos.

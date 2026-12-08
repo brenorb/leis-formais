@@ -20,9 +20,9 @@
     "theorems": ["amendment_all_rounds_have_attendance", "intervention_blocks_amendment", "defense_blocks_amendment", "siege_blocks_amendment", "protected_separation_blocks", "no_same_session_resubmission"]
   },
   "61": {
-    "scope": "legitimados gerais como tipo; requisitos numéricos da iniciativa popular (§ 2º)",
-    "modules": ["Legislation"],
-    "theorems": ["popular_initiative_requires_five_states", "below_one_percent_blocks", "insufficient_states_blocks", "insufficient_local_signatures_blocks"]
+    "scope": "legitimados, iniciativa reservada presidencial (§ 1º) e requisitos numéricos da iniciativa popular (§ 2º)",
+    "modules": ["Legislation", "LawInitiative"],
+    "theorems": ["popular_initiative_requires_five_states", "below_one_percent_blocks", "insufficient_states_blocks", "insufficient_local_signatures_blocks", "reserved_subject_requires_president", "citizen_petition_cannot_override_presidential_reservation", "citizen_introduction_requires_qualifying_petition", "introduced_promulgated_bill_preserves_bicameral_approval"]
   },
   "62": {
     "scope": "caput, § 1º, prazos, recesso, reedição e exceções dos §§ 11–12; §§ 2º, 5º, 6º e 9º pendentes",

@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 13,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 84,
-  "lean_scenarios": 113,
+  "authored_named_theorems": 91,
+  "lean_scenarios": 124,
   "articles": [
     {
       "section": "permanent",
@@ -609,15 +609,20 @@
       "end_line": 1744,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "legitimados gerais como tipo; requisitos numéricos da iniciativa popular (§ 2º)",
+        "scope": "legitimados, iniciativa reservada presidencial (§ 1º) e requisitos numéricos da iniciativa popular (§ 2º)",
         "modules": [
-          "Legislation"
+          "Legislation",
+          "LawInitiative"
         ],
         "theorems": [
           "popular_initiative_requires_five_states",
           "below_one_percent_blocks",
           "insufficient_states_blocks",
-          "insufficient_local_signatures_blocks"
+          "insufficient_local_signatures_blocks",
+          "reserved_subject_requires_president",
+          "citizen_petition_cannot_override_presidential_reservation",
+          "citizen_introduction_requires_qualifying_petition",
+          "introduced_promulgated_bill_preserves_bicameral_approval"
         ]
       }
     },
