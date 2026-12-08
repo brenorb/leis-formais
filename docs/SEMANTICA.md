@@ -1076,3 +1076,44 @@ que todo histórico com recuperação positiva tem dolo/culpa estabelecidos;
 sem isso, o total recuperado do agente permanece zero mesmo quando a entidade
 paga a vítima. Juros, correção, despesas, vários responsáveis, recursos,
 acordos, prescrição e outras fontes de recuperação ficam pendentes.
+
+### Estabilidade, reintegração e readaptação
+
+`PublicServiceStability.lean` recorta o art. 41 e o art. 37, § 13. A via de
+aquisição modelada é a redação pós-EC 19/1998: nomeação por concurso para
+cargo efetivo, três anos completos de efetivo exercício juridicamente
+computado e avaliação especial satisfeita por comissão instituída para esse
+fim. Anos são períodos civis certificados, não múltiplos de 365 dias. Isso
+não decide a contagem de afastamentos, estágio probatório integral, situações
+anteriores, ADCT 19, estabilidade excepcional ou proteção de empregados.
+Resultado e regularidade da avaliação são certificados; avaliação genérica e
+mero decurso de três anos não substituem o requisito específico do § 4º.
+
+O classificador de perda imposta de cargo estável distingue sentença
+transitada, processo administrativo com ampla defesa e avaliação periódica
+na forma de lei complementar com ampla defesa. Todas as rotas exigem causa e
+procedimento juridicamente qualificados. Mantém-se uma via separada do
+art. 169, cujos requisitos específicos ainda são um certificado externo;
+o rol do § 1º não é usado para apagar essa previsão constitucional.
+Não se deduz perda automática de qualquer avaliação negativa, nem se
+classificam aposentadoria, exoneração voluntária ou todos os regimes especiais.
+
+Invalidada operativamente por sentença a demissão do servidor previamente
+estável, a resposta exige reintegração. Não se introduz aqui requisito de
+trânsito em julgado que o § 2º não enuncia; eficácia e cumprimento judicial
+dependem de qualificação própria. Ocupante atual também estável não bloqueia
+a reintegração: recebe recondução ao cargo de origem, aproveitamento em outro
+cargo ou disponibilidade com remuneração proporcional, com enquadramento
+legal certificado. Não há indenização apenas pelo deslocamento dessa vaga;
+isso não afasta reparação por outra causa jurídica. Situação do ocupante não
+estável, efeitos financeiros completos e cumprimento processual ficam pendentes.
+
+Extinção ou declaração de desnecessidade do cargo de servidor estável exige,
+enquanto pendente adequado aproveitamento, disponibilidade com remuneração
+proporcional ao tempo de serviço. Não se equipara extinção a demissão livre.
+A readaptação tem requisitos próprios: titularidade efetiva, limitação física
+ou mental persistente, compatibilidade das atribuições e responsabilidades,
+habilitação e escolaridade de destino. Preserva-se a remuneração do cargo de
+origem em comparação monetária qualificada. Não se escolhe cargo de destino,
+calcula toda a folha, decide incapacidade previdenciária ou determina o que
+ocorre após cessar a limitação.

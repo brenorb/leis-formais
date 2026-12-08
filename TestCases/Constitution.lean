@@ -27,6 +27,7 @@ import TestCases.FederalInterventionProcedure
 import TestCases.PublicRecruitment
 import TestCases.PublicAccumulation
 import TestCases.PublicCivilLiability
+import TestCases.PublicServiceStability
 
 namespace Leis.Tests
 

@@ -40,3 +40,4 @@ import Leis.Constitution.FederalInterventionProcedure
 import Leis.Constitution.PublicRecruitment
 import Leis.Constitution.PublicAccumulation
 import Leis.Constitution.PublicCivilLiability
+import Leis.Constitution.PublicServiceStability

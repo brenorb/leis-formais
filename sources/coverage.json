@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 43,
+  "partially_modeled_articles": 44,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 427,
-  "lean_scenarios": 1030,
+  "authored_named_theorems": 438,
+  "lean_scenarios": 1068,
   "articles": [
     {
       "section": "permanent",
@@ -823,11 +823,12 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem",
         "modules": [
           "PublicRecruitment",
           "PublicAccumulation",
-          "PublicCivilLiability"
+          "PublicCivilLiability",
+          "PublicServiceStability"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -858,7 +859,9 @@
           "public_damage_ledger_cannot_overpay_fixed_victim_award",
           "agent_recovery_cannot_exceed_entity_damage_payments",
           "positive_agent_recovery_requires_established_fault",
-          "no_established_agent_fault_keeps_recovery_zero"
+          "no_established_agent_fault_keeps_recovery_zero",
+          "compatible_readaptation_does_not_waive_destination_schooling",
+          "readaptation_preserves_original_position_remuneration"
         ]
       }
     },
@@ -907,8 +910,24 @@
       "number": "41",
       "start_line": 1323,
       "end_line": 1338,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "caput e §§ 1º–4º: aquisição de estabilidade, rotas de perda, reintegração, ocupante estável e disponibilidade; art. 169 permanece qualificado externamente",
+        "modules": [
+          "PublicServiceStability"
+        ],
+        "theorems": [
+          "stability_acquisition_requires_three_effective_civil_years",
+          "three_years_alone_do_not_substitute_special_assessment",
+          "generic_assessment_without_purpose_specific_commission_insufficient",
+          "stable_position_judicial_loss_requires_final_judgment",
+          "administrative_stable_position_loss_requires_full_defense",
+          "performance_stable_position_loss_requires_complementary_law_and_defense",
+          "qualified_judicial_dismissal_invalidation_requires_reinstatement",
+          "stable_current_occupant_does_not_block_reinstatement",
+          "abolished_stable_position_awaiting_reuse_requires_paid_availability"
+        ]
+      }
     },
     {
       "section": "permanent",
