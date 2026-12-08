@@ -35,6 +35,11 @@
 
 ## Verificação
 
+Ative a barreira local com `git config core.hooksPath .githooks`. Ela exige
+importação e cobertura atualizadas, pytest aprovado e build Lean completo antes
+de aceitar o commit. Aguarde e confira o resultado dos processos de verificação
+antes de iniciar operações Git que publiquem o progresso.
+
 ```sh
 python3 scripts/import_constitution.py --check
 python3 scripts/progress.py --check

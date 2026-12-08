@@ -75,3 +75,9 @@ Para repetir a segunda conferência de provas localmente:
 ```sh
 python3 scripts/recheck_proofs.py
 ```
+
+Para desenvolvimento, ative os checks locais antes de cada commit:
+
+```sh
+git config core.hooksPath .githooks
+```

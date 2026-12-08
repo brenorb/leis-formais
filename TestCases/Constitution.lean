@@ -208,15 +208,18 @@ def procedureTacit : BillState := { procedureSent with stage := .tacitlySanction
 def procedurePromulgated : BillState := { procedureTacit with stage := .promulgated }
 
 theorem procedureFirstReachable : BillReachable procedureConfig "versão 1" procedureFirst := by
-  exact .next .initial (.firstApproval procedureDraft rfl (fullBallot 513 257) (by decide))
+  exact .next .initial (.firstApproval procedureDraft rfl (fullBallot 513 257)
+    (by change absoluteMajority 513 257; decide))
 
 theorem procedureReturnedReachable : BillReachable procedureConfig "versão 1" procedureReturned := by
   exact .next procedureFirstReachable
-    (.reviewAmendment procedureFirst rfl "versão 2" (fullBallot 81 41) (by decide))
+    (.reviewAmendment procedureFirst rfl "versão 2" (fullBallot 81 41)
+      (by change absoluteMajority 81 41; decide))
 
 theorem procedureBothReachable : BillReachable procedureConfig "versão 1" procedureBoth := by
   exact .next procedureReturnedReachable
-    (.acceptReturnedVersion procedureReturned rfl (fullBallot 513 257) (by decide))
+    (.acceptReturnedVersion procedureReturned rfl (fullBallot 513 257)
+      (by change absoluteMajority 513 257; decide))
 
 theorem procedureSentReachable : BillReachable procedureConfig "versão 1" procedureSent := by
   exact .next procedureBothReachable (.sendToPresident procedureBoth rfl)
@@ -272,9 +275,11 @@ example : ∃ state, BillReachable ⟨.ordinary, 513, 81, .senate⟩ "original" 
   let sanctioned := { sent with stage := BillStage.expresslySanctioned }
   let final := { sanctioned with stage := BillStage.promulgated }
   have firstHistory : BillReachable cfg "original" first :=
-    .next .initial (.firstApproval draft rfl (fullBallot 81 41) (by decide))
+    .next .initial (.firstApproval draft rfl (fullBallot 81 41)
+      (by change ordinaryApproved (fullBallot 81 41); decide))
   have bothHistory : BillReachable cfg "original" both :=
-    .next firstHistory (.reviewApproval first rfl (fullBallot 513 257) (by decide))
+    .next firstHistory (.reviewApproval first rfl (fullBallot 513 257)
+      (by change ordinaryApproved (fullBallot 513 257); decide))
   have sentHistory : BillReachable cfg "original" sent :=
     .next bothHistory (.sendToPresident both rfl)
   have sanctionedHistory : BillReachable cfg "original" sanctioned :=
