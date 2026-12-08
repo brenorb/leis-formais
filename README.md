@@ -4,6 +4,14 @@ Formalização em Lean 4 do acervo de [ctresb/leis](https://github.com/ctresb/le
 começando pela Constituição Federal, conforme a prioridade definida por Breno.
 Estadual, distrital e municipal ficam para uma etapa posterior.
 
+## Inspiração
+
+- [Publicação de Eli Vieira](https://x.com/elivieira/status/2130290411076002183).
+- [Publicação de Lexi fina](https://x.com/lexifinadotcom/status/2129733723381706938).
+
+Referências de inspiração indicadas por Breno; a fonte dos textos legais é o
+acervo de `ctresb/leis` identificado abaixo.
+
 O trabalho tem duas medidas independentes: representação do texto como dados e
 formalização semântica com teoremas. Um texto importado ainda não tem seu
 significado formalizado. As provas verificam o modelo declarado; a fidelidade da
