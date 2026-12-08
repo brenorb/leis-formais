@@ -20,6 +20,7 @@ import TestCases.RightsFramework
 import TestCases.FederativeOrganization
 import TestCases.UnionAssets
 import TestCases.LegislativeCompetence
+import TestCases.UnionMaterialCompetence
 
 namespace Leis.Tests
 

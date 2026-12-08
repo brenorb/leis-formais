@@ -99,6 +99,11 @@
     "modules": ["UnionAssets"],
     "theorems": ["established_union_asset_basis_survives_additional_alternative_bases", "multi_state_water_basis_requires_two_distinct_recorded_states", "coastal_municipal_seat_parcel_needs_preserved_federal_area_basis", "state_domain_exclusion_blocks_this_coastal_island_basis", "municipal_seat_island_exception_does_not_remove_certified_marine_land_basis", "qualified_resource_compensation_satisfies_alternative_without_participation", "constitutional_border_width_does_not_supply_vacant_land_classification"]
   },
+  "21": {
+    "scope": "XI–XIII, XVI, XXIII a–d e XXVI: modalidades e outorga de serviços, instituições DF/Territórios, classificação indicativa, nuclear e administração de dados; demais incisos e normas legais pendentes",
+    "modules": ["UnionMaterialCompetence"],
+    "theorems": ["indirect_federal_service_operation_requires_effective_outorga", "private_contract_alone_not_a_federal_service_outorga", "energy_operation_requires_applicable_state_articulation", "territory_defender_inclusion_does_not_include_DF_defender_in_XIII", "indicative_classification_compatible_with_expression_without_censorship", "nuclear_permission_cannot_replace_peaceful_purpose", "medical_production_included_without_general_industrial_production_permission", "nuclear_fault_requirement_independent_of_whether_fault_was_established"]
+  },
   "22": {
     "scope": "vocabulário e índice dos incisos; autorização específica por LC federal, quóruns e escopo; classificação material e formação completa certificadas",
     "modules": ["LegislativeCompetence", "Voting"],

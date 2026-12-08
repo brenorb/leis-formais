@@ -808,3 +808,43 @@ estadual ou distrital concreta e não importa sua legislação própria. A LC
 103/2000 é exemplo real da via, conforme
 [registro oficial](https://legis.senado.leg.br/norma/572858), mas os testes usam
 questões hipotéticas e não formalizam integralmente seus requisitos ou alcance.
+
+## Competências materiais da União
+
+`UnionMaterialCompetence.lean` acrescenta recortes do art. 21 XI–XIII, XVI,
+XXIII a–d e XXVI. A exploração direta exige operador União certificado;
+autorização, concessão e permissão exigem outorga federal eficaz. Um contrato
+privado, por si só, não a substitui. Escopo constitucional/geográfico e
+condições legais da modalidade são certificados, sem presumir que qualquer
+modalidade seja cabível em todo caso. Articulação com os Estados onde se situam
+os potenciais energéticos tem verificação própria das condições aplicáveis.
+Não se decide competência de transporte local apenas pelo nome do serviço,
+nem se deriva competência administrativa da propriedade de um bem.
+
+O XIII distingue Judiciário e MP do DF/Territórios e Defensoria dos Territórios
+da Defensoria do DF, conforme redação da EC 69/2012. O resultado negativo para
+a DPDF é específico desse inciso; não decide qualquer possível apoio financeiro
+federal por outra norma. O XVI preserva efeito indicativo da classificação,
+compatível com liberdade de expressão sem censura/licença, distinção registrada
+pelo [STF](https://portal.stf.jus.br/Constituicao-Supremo/artigo.asp?abrirArtigo=21&abrirBase=CF).
+Regulamentação, idade, divulgação e eventuais obrigações concretas ficam pendentes.
+
+Atividade nuclear no âmbito certificado exige finalidade pacífica e cobertura
+de aprovação congressual aplicável. Essa cobertura pode decorrer de aprovação
+geral: não se inventa votação parlamentar individual para cada uso médico.
+A via de permissão das alíneas b/c distingue comercialização/utilização
+agrícolas ou industriais de produção/comercialização/utilização médicas, na
+redação da [EC 118/2022](https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc118.htm).
+Produção agrícola/industrial não passa por essa via específica; isso não decide
+todos os demais regimes nucleares. Outorga, radioproteção, atos de órgãos
+competentes, condições técnicas e exploração/monopólio do caput ainda exigem
+formalização detalhada. A existência de permissão não dispensa finalidade
+pacífica nem cobertura congressual aplicável.
+
+O teste de responsabilidade nuclear impede exigir prova de culpa como condição
+quando dano e âmbito causal aplicável estão certificados, independentemente
+de culpa ter sido demonstrada no caso. Nexo, enquadramento, excludentes legais,
+responsáveis, limites e valores não são calculados pelo modelo. O XXVI separa
+organização, fiscalização e condições legais da proteção/tratamento de dados.
+Competência regulatória, organização administrativa e regime integral da LGPD
+continuam pendentes, assim como os demais incisos do art. 21.

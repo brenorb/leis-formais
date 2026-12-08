@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 34,
+  "partially_modeled_articles": 35,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 360,
-  "lean_scenarios": 866,
+  "authored_named_theorems": 368,
+  "lean_scenarios": 887,
   "articles": [
     {
       "section": "permanent",
@@ -568,8 +568,23 @@
       "number": "21",
       "start_line": 625,
       "end_line": 698,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "XI–XIII, XVI, XXIII a–d e XXVI: modalidades e outorga de serviços, instituições DF/Territórios, classificação indicativa, nuclear e administração de dados; demais incisos e normas legais pendentes",
+        "modules": [
+          "UnionMaterialCompetence"
+        ],
+        "theorems": [
+          "indirect_federal_service_operation_requires_effective_outorga",
+          "private_contract_alone_not_a_federal_service_outorga",
+          "energy_operation_requires_applicable_state_articulation",
+          "territory_defender_inclusion_does_not_include_DF_defender_in_XIII",
+          "indicative_classification_compatible_with_expression_without_censorship",
+          "nuclear_permission_cannot_replace_peaceful_purpose",
+          "medical_production_included_without_general_industrial_production_permission",
+          "nuclear_fault_requirement_independent_of_whether_fault_was_established"
+        ]
+      }
     },
     {
       "section": "permanent",
