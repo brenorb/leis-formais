@@ -30,3 +30,4 @@ import Leis.Constitution.InformationPrivacy
 import Leis.Constitution.CreativeEconomicRights
 import Leis.Constitution.LegalCertaintyCustody
 import Leis.Constitution.RightsFramework
+import Leis.Constitution.FederativeOrganization

@@ -59,6 +59,11 @@
     "modules": ["Nationality"],
     "theorems": ["foreign_birth_requires_brazilian_parent", "unregistered_foreign_birth_option_requires_majority", "exactly_fifteen_years_insufficient", "reserved_office_excludes_naturalized", "renunciation_cannot_cause_statelessness", "foreign_nationality_alone_does_not_authorize_loss", "native_nationality_loss_requires_renunciation", "portuguese_parity_requires_reciprocity"]
   },
+  "13": {
+    "scope": "idioma oficial e enumeração de símbolos; autorização específica de símbolos próprios, com limites legais pendentes",
+    "modules": ["FederativeOrganization"],
+    "theorems": ["portuguese_official_status_compatible_with_other_lawful_language_use", "national_symbol_catalogue_complete"]
+  },
   "14": {
     "scope": "§§ 1º–7º e 10: voto, elegibilidade, idades, reeleição, renúncia, parentesco e impugnação; regras militares e outros recortes pendentes",
     "modules": ["PoliticalRights"],
@@ -78,6 +83,16 @@
     "scope": "recortes do caput e §§ 1º–9º: funcionamento, registro, coligações, desempenho por ciclo, migração e cotas de recursos e propaganda",
     "modules": ["PartyPerformance", "PoliticalParties", "PartyResourceQuotas"],
     "theorems": ["one_third_spread_uses_ceiling", "positive_seat_allocations_bound_unit_count", "party_vote_route_sufficient", "party_seat_route_sufficient", "party_both_failed_routes_block_threshold", "final_party_rule_implies_2026_rule", "foreign_entity_financing_blocks_party_operation", "paramilitary_organization_blocks_party_operation", "post2020_proportional_coalition_forbidden", "performance_exception_prevents_party_departure_loss", "party_consent_prevents_departure_loss", "migration_does_not_change_election_funding_reference", "percentage_floor_iff_ceiling", "campaign_quota_intersection_accounted_once", "one_fund_cannot_compensate_other_women_quota", "thirty_percent_overlap_can_meet_both_funding_floors"]
+  },
+  "18": {
+    "scope": "autonomia, Capital Federal, Territórios, aprovação de reorganização estadual e condições prospectivas de reorganização municipal; legislação própria e convalidações pendentes",
+    "modules": ["FederativeOrganization"],
+    "theorems": ["art18_autonomous_entity_catalogue_complete", "art18_requires_municipal_autonomy", "federal_territory_not_an_autonomous_federative_entity", "congressional_state_reorganization_approval_cannot_replace_plebiscite", "subset_population_approval_insufficient_for_state_reorganization", "municipal_studies_publication_must_precede_plebiscite", "municipal_plebiscite_must_precede_state_law", "municipal_reorganization_outside_federal_law_period_blocked"]
+  },
+  "19": {
+    "scope": "vedações aos entes: culto estatal, subvenção religiosa, interferência e aliança proibidas; colaboração qualificada, fé pública e distinções/preferências com classificações certificadas",
+    "modules": ["FederativeOrganization"],
+    "theorems": ["public_interest_collaboration_does_not_allow_state_cult_establishment", "art19_public_document_faith_rule_applies_to_every_entity"]
   },
   "47": {
     "scope": "caput: quórum de presença e maioria de votos em votação binária",

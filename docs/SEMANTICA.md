@@ -683,3 +683,49 @@ a vedação de extradição do brasileiro nato: são relações distintas. O mod
 não decide competência do TPI, complementaridade, admissibilidade, entrega,
 imunidades ou execução de ordens em um caso concreto. Nenhum destes recortes
 declara o art. 5º semanticamente completo.
+
+## Idioma, símbolos e organização federativa
+
+`FederativeOrganization.lean` acrescenta recortes dos arts. 13, 18 e 19.
+A oficialidade do português não é transformada em proibição de uso lícito de
+outras línguas. A enumeração de bandeira, hino, armas e selo é prova de dados,
+sem verificar seus desenhos, usos, descrição ou regulamentação. A autorização
+de símbolos próprios do art. 13 § 2º é distinguida dos símbolos nacionais.
+
+União, Estados, Distrito Federal e Municípios têm autonomia reconhecida no
+recorte do art. 18. Território Federal integra a União e não é listado como
+ente federativo autônomo; sua transformação em Estado exige o instrumento
+constitucional. Os testes não criam ou delimitam entes reais. Brasília é
+representada como Capital Federal, sem confundir a cidade com todas as
+atribuições do Distrito Federal.
+
+Reorganização estadual exige universo plebiscitário diretamente interessado,
+resultado juridicamente suficiente e aprovação congressual por LC federal
+certificados. Não basta aprovação de parcela arbitrariamente escolhida da
+população. O universo, quóruns, iniciativa e rito completos não são calculados.
+
+No § 4º, o procedimento prospectivo ordinário exige lei estadual dentro da
+janela determinada por LC federal, estudos apresentados e publicados na forma
+da lei, consulta a todas as populações envolvidas e resultado plebiscitário
+suficiente. O modelo prova a ordem divulgação–plebiscito–lei, conforme o
+[STF](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=18&abrirBase=CF).
+Os índices são eventos abstratos, sem equivalência automática a dias. O marco
+final da janela é o primeiro instante fora do período; os limites reais e sua
+contagem vêm da lei certificada. Não se inventa período permitido nem se
+declara inexistente a LC mencionada na edição da fonte. A LC 230/2026, os
+demais requisitos infraconstitucionais, situações históricas do ADCT 96 e
+convalidações ainda não são formalizados. Falhar no rito prospectivo não decide
+automaticamente a validade de um caso histórico. São requisitos da CF, sem
+formalização de legislação estadual ou municipal própria.
+
+No art. 19 I, a colaboração de interesse público na forma legal é distinta de
+estabelecer culto estatal, subvencionar culto como tal, embaraçar indevidamente
+seu funcionamento ou manter dependência/aliança proibida. Repasse para serviço
+público não é automaticamente classificado como subvenção religiosa proibida.
+A classificação é jurídica e externa; a invocação de interesse público não
+elimina as outras vedações. Os incisos II e III verificam a garantia de fé de
+documentos públicos e a ausência de distinções/preferências constitucionalmente
+proibidas. Isso não presume autenticidade de documento nem classifica toda
+política regional ou diferença constitucional legítima como discriminação.
+Atos concretos, fé documental, limites da colaboração e jurisprudência
+específica ainda dependem de formalização mais detalhada.

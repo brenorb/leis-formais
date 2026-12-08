@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 28,
+  "partially_modeled_articles": 31,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 333,
-  "lean_scenarios": 795,
+  "authored_named_theorems": 345,
+  "lean_scenarios": 827,
   "articles": [
     {
       "section": "permanent",
@@ -389,8 +389,17 @@
       "number": "13",
       "start_line": 449,
       "end_line": 454,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "idioma oficial e enumeração de símbolos; autorização específica de símbolos próprios, com limites legais pendentes",
+        "modules": [
+          "FederativeOrganization"
+        ],
+        "theorems": [
+          "portuguese_official_status_compatible_with_other_lawful_language_use",
+          "national_symbol_catalogue_complete"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -494,8 +503,23 @@
       "number": "18",
       "start_line": 577,
       "end_line": 586,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "autonomia, Capital Federal, Territórios, aprovação de reorganização estadual e condições prospectivas de reorganização municipal; legislação própria e convalidações pendentes",
+        "modules": [
+          "FederativeOrganization"
+        ],
+        "theorems": [
+          "art18_autonomous_entity_catalogue_complete",
+          "art18_requires_municipal_autonomy",
+          "federal_territory_not_an_autonomous_federative_entity",
+          "congressional_state_reorganization_approval_cannot_replace_plebiscite",
+          "subset_population_approval_insufficient_for_state_reorganization",
+          "municipal_studies_publication_must_precede_plebiscite",
+          "municipal_plebiscite_must_precede_state_law",
+          "municipal_reorganization_outside_federal_law_period_blocked"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -503,8 +527,17 @@
       "number": "19",
       "start_line": 587,
       "end_line": 594,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "vedações aos entes: culto estatal, subvenção religiosa, interferência e aliança proibidas; colaboração qualificada, fé pública e distinções/preferências com classificações certificadas",
+        "modules": [
+          "FederativeOrganization"
+        ],
+        "theorems": [
+          "public_interest_collaboration_does_not_allow_state_cult_establishment",
+          "art19_public_document_faith_rule_applies_to_every_entity"
+        ]
+      }
     },
     {
       "section": "permanent",
