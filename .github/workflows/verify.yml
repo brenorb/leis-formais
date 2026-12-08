@@ -26,6 +26,7 @@ jobs:
           test: false
           lint: false
           leanchecker: true
+          leanchecker-args: Leis TestCases.Constitution Verification Audit
           use-github-cache: false
       - name: Executar cenários verificados
         run: lake exe verification

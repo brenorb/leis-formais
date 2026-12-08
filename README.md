@@ -64,3 +64,9 @@ de axiomas e `leanchecker`. A auditoria rejeita axiomas locais e dependências
 fora de `propext`, `Classical.choice` e `Quot.sound`, incluindo `sorryAx` e
 atalhos de avaliação nativa. Um teste confere que todos os módulos Lean do
 projeto são alcançados pela auditoria.
+
+Para repetir a segunda conferência de provas localmente:
+
+```sh
+lake env leanchecker Leis TestCases.Constitution Verification Audit
+```
