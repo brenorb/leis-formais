@@ -1,0 +1,31 @@
+name: Verificação formal
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Conferir identidade e importação do snapshot
+        run: python3 scripts/import_constitution.py --check
+      - name: Testar importação e rastreabilidade
+        run: |
+          python3 -m pip install 'pytest==9.0.2'
+          python3 -m pytest -q
+      - uses: leanprover/lean-action@498ce7030982ff0e0cecd98a8f5a7c90615b4e41
+        with:
+          auto-config: false
+          build: true
+          test: false
+          lint: false
+          leanchecker: true
+          use-github-cache: false
+      - name: Executar cenários verificados
+        run: lake exe verification

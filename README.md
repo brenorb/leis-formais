@@ -48,7 +48,7 @@ artigos têm índices de linhas em `sources/articles.json`.
 
 ```sh
 python3 scripts/import_constitution.py --check
-uv run --with pytest python -m pytest -q
+uv run --group dev python -m pytest -q
 ```
 
 A importação conserva também as regras constitucionais relativas a Estados e
@@ -56,3 +56,11 @@ Municípios; o adiamento dessas esferas refere-se às suas legislações própri
 
 As [decisões de modelagem e os limites de cada prova](docs/SEMANTICA.md) indicam
 quais dispositivos já possuem semântica e quais ainda estão apenas transcritos.
+
+## Verificação contínua
+
+Cada push executa os testes de importação, `lake build`, auditoria transitiva
+de axiomas e `leanchecker`. A auditoria rejeita axiomas locais e dependências
+fora de `propext`, `Classical.choice` e `Quot.sound`, incluindo `sorryAx` e
+atalhos de avaliação nativa. Um teste confere que todos os módulos Lean do
+projeto são alcançados pela auditoria.

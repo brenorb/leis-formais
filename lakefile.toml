@@ -1,6 +1,6 @@
 name = "leis_formais"
 version = "0.1.0"
-defaultTargets = ["Leis", "verification"]
+defaultTargets = ["Leis", "verification", "audit"]
 
 [[lean_lib]]
 name = "Leis"
@@ -11,3 +11,7 @@ name = "TestCases"
 [[lean_exe]]
 name = "verification"
 root = "Verification"
+
+[[lean_exe]]
+name = "audit"
+root = "Audit"
