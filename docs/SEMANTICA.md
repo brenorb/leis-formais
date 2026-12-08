@@ -283,3 +283,41 @@ nem afasta gratuidades legais mais amplas.
 Permanecem pendentes prazos, competência, resistência administrativa no HD,
 liminares, demais requisitos das leis de regência e a definição integral dos
 fatos jurídicos certificados. Estes predicados não decidem processos reais.
+
+## Prisão e garantias da pessoa presa
+
+`CustodyGuarantees.lean` separa os incisos XLIX–L, LXI–LXVII e LXXV. Ordem
+judicial escrita, fundamentada e competente, flagrante certificado e hipóteses
+militares definidas em lei são rotas distintas do LXI. A rota judicial, por si
+só, não satisfaz os deveres de comunicação: prisão **e** localização devem ser
+comunicadas imediatamente ao juiz e à família ou à pessoa indicada.
+
+Informação sobre os direitos, incluindo silêncio, assistência familiar e de
+advogado, identificação de responsáveis e integridade física e moral têm
+verificações separadas. O recorte da amamentação exige condições para permanecer
+com o filho no período protegido. Assistência assegurada não significa impor
+contato familiar à pessoa presa. Formas de atendimento, recusa válida e
+exceções legais não são inferidas destes campos.
+
+A ilegalidade e o preenchimento das condições legais da liberdade provisória
+são certificados externamente. Quando presentes, exigem respectivamente
+relaxamento judicial imediato e ausência de ingresso ou manutenção na prisão.
+A etiqueta de crime afiançável não substitui essa avaliação. A ausência de um
+gatilho nestes predicados não certifica que a prisão seja lícita.
+
+Para dívida civil, há uma função explicitamente **textual** do LXVII e outra
+que a combina com a [SV 25](../sources/support/sumula-vinculante-25.md).
+A primeira não deve ser usada como autorização. O modelo combinado prova que
+somente inadimplemento alimentício voluntário e inescusável supera a vedação
+material aqui tratada; depósito infiel é sempre excluído. Isso ainda não
+certifica parcelas exigíveis, procedimento e demais requisitos de prisão por
+alimentos. Prisão penal por fato distinto não é classificada como prisão civil
+por dívida. A interpretação está documentada pelo
+[STF](https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1268).
+
+Os fundamentos de indenização do LXXV distinguem condenação por erro judiciário
+de permanência além do tempo fixado na sentença. O excesso é certificado,
+sem equiparar automaticamente toda absolvição após prisão provisória a esses
+fundamentos. Valores, prova da responsabilidade, execução penal, audiência de
+custódia, regimes militares e demais garantias permanecem pendentes. O recorte
+de HC do outro módulo também não esgota as limitações específicas militares.

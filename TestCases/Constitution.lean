@@ -7,6 +7,7 @@ import TestCases.EC141WorkTime
 import TestCases.IndividualLabourRights
 import TestCases.SocialCollectiveRights
 import TestCases.ConstitutionalRemedies
+import TestCases.CustodyGuarantees
 
 namespace Leis.Tests
 

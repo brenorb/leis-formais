@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 28,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 218,
-  "lean_scenarios": 431,
+  "authored_named_theorems": 232,
+  "lean_scenarios": 472,
   "articles": [
     {
       "section": "permanent",
@@ -91,10 +91,11 @@
       "end_line": 282,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade",
+        "scope": "incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais; XXI e LXVIII–LXXIV, LXXVI–LXXVII: remédios e garantias específicas de gratuidade; XLIX–L, LXI–LXVII e LXXV: integridade, prisão, soltura e indenização",
         "modules": [
           "FundamentalRights",
-          "ConstitutionalRemedies"
+          "ConstitutionalRemedies",
+          "CustodyGuarantees"
         ],
         "theorems": [
           "judicial_entry_alone_requires_daytime",
@@ -115,7 +116,16 @@
           "missing_norm_alone_insufficient_for_injunction",
           "popular_action_requires_citizen_standing",
           "HC_free_without_resource_insufficiency_proof",
-          "popular_action_bad_faith_removes_specific_fee_exemption"
+          "popular_action_bad_faith_removes_specific_fee_exemption",
+          "judicial_arrest_alone_requires_all_order_guarantees",
+          "family_notice_does_not_replace_judicial_notice",
+          "rights_information_does_not_replace_lawyer_assistance",
+          "physical_integrity_does_not_replace_moral_integrity",
+          "known_unlawful_custody_cannot_await_later_release",
+          "applicable_provisional_freedom_excludes_continued_custody",
+          "literal_deposit_exception_not_sufficient_for_applicable_custody",
+          "civil_debt_custody_requires_qualified_maintenance_default",
+          "excessive_sentence_custody_compensation_does_not_require_wrongful_conviction"
         ]
       }
     },
