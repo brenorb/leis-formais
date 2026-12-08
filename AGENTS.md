@@ -12,6 +12,8 @@
 - `sources/manifest.json` fixa repositório, commit, blob e SHA-256 da edição.
   Atualizações de edição devem atualizar texto, manifesto, importação e cobertura
   juntos; nunca corrija silenciosamente uma citação no snapshot.
+- Preserve HTML pelo conteúdo base64 do blob Git e confira o hash dos bytes
+  decodificados; registre a codificação original no manifesto complementar.
 - `Text.lean` é gerado. Use `python3 scripts/import_constitution.py`.
 - Separe CF permanente e ADCT. Artigos com letras são identidades próprias.
 - Acrescente recortes e teoremas em `docs/coverage-map.json` e explique as

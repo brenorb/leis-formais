@@ -33,6 +33,17 @@
       "sha256": "c47099976cff9407a3a883536c831d4e8e4ba103b98a8b2f3188c1c955397664",
       "bytes": 8137,
       "purpose": "Art. 17 § 9º: financiamento de candidaturas pretas e pardas e disposições de transição."
+    },
+    {
+      "local_path": "emc141.htm",
+      "upstream_path": "fonte/emc141.htm",
+      "git_blob_sha1": "189b7ac5eb655cd9f6bb110363d41a0f89f7c6d3",
+      "sha256": "4693a96e19305f2b410093dc1813782c3d7fa1dfa1754969f15bcf1e3cd84754",
+      "bytes": 32333,
+      "official_url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+      "upstream_captured_on": "2026-10-20",
+      "encoding": "cp1252",
+      "purpose": "Transições, vigência, proteção salarial e exceções do art. 7º da CF."
     }
   ]
 }

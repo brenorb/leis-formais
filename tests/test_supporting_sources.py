@@ -18,4 +18,5 @@ def test_supporting_sources_match_pinned_git_blobs():
         assert hashlib.sha256(raw).hexdigest() == entry["sha256"]
         assert hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest() == entry["git_blob_sha1"]
         paths.add(path)
-    assert paths == set((ROOT / "sources/support").glob("*.md"))
+    assert paths == {path for path in (ROOT / "sources/support").iterdir()
+                     if path.is_file() and path.name != "manifest.json"}

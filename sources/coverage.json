@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 22,
+  "partially_modeled_articles": 23,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 168,
-  "lean_scenarios": 281,
+  "authored_named_theorems": 178,
+  "lean_scenarios": 308,
   "articles": [
     {
       "section": "permanent",
@@ -121,8 +121,25 @@
       "number": "7",
       "start_line": 289,
       "end_line": 368,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "XIII, XV e § 2º: patamares semanais e repouso com transições, exceções e proteção salarial da EC 141/2026; demais recortes pendentes",
+        "modules": [
+          "EC141WorkTime"
+        ],
+        "theorems": [
+          "ec141_final_limit_starts_at_final_deadline",
+          "ec141_weekly_limits_do_not_increase",
+          "public_employee_not_exempt_under_ec141_article8",
+          "collective_time_rule_prevents_ec141_exemption",
+          "ec141_public_contract_cannot_defer_beyond_year",
+          "ec141_addendum_stops_contract_deferral",
+          "already_shorter_schedule_has_no_proportional_reduction",
+          "ec141_reduction_cannot_lower_salary",
+          "ec141_unchanged_total_does_not_authorize_lower_floor",
+          "ec141_averaging_exception_needs_maximum_work_week_rest"
+        ]
+      }
     },
     {
       "section": "permanent",

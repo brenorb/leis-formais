@@ -10,6 +10,7 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 2º | `PowerArrangement` | Sem subordinação hierárquica entre Poderes distintos; compatibilidade abstrata com controle constitucionalmente autorizado | Harmonia e autorização de controles são certificadas; não decide conflitos concretos de competências |
 | Art. 3º | `ObjectiveProfile` | Cada objetivo exige compromisso; compromisso registrado não implica resultado alcançado | Avaliação de atuação e omissão estatal não modelada; compromisso declarado não prova cumprimento do dever |
 | Art. 4º | `InternationalPrinciple`, `LatinAmericanIntegrationCommitment` | Compromisso inclui direitos humanos e quatro dimensões de integração, com a finalidade indicada | Princípios permanecem conceitos abstratos; sem solução de conflitos internacionais ou ponderação |
+| Art. 7º XIII, XV e EC 141/2026 | `EC141Timeline`, `ec141ApplicableWeeklyLimit` | Patamares semanais de 44, 42 e 40 h; prazo máximo de adiamento de contratos públicos; exceções do art. 8º sem dispensa de repouso; salário e piso protegidos | Datas e enquadramentos certificados; sem cálculo civil de meses, regime diário compensatório, execução de medidas para pequenas empresas ou validação integral de componentes salariais |
 | Art. 12 | `BirthNationalityFacts`, `ResidenceDuration`, `NationalityLossFacts` | Registro de filho de brasileiro no exterior dispensa opção após maioridade; naturalização extraordinária exige mais de quinze anos; reserva de cargos; renúncia não pode causar apatridia; outra nacionalidade sozinha não fundamenta perda | Fatos e competências certificados; sem concessão de naturalização, procedimento de perda ou reaquisição do § 5º; anos e frações não são calculados por calendário |
 | Art. 14, §§ 1º–4º | `ElectoralPerson`, `CandidateConditions` | Faixas de voto, vedação para conscritos, idades mínimas e condições necessárias de elegibilidade; Presidência exige brasileiro nato | Registro antecipado e datas legais de aferição não calculados; paridade portuguesa e requisito de filiação certificados; disciplina militar do § 8º pendente |
 | Art. 14, §§ 5º–7º e 10 | `executiveHeadNextTermMeetsArt14Paragraph5`, `ElectoralFamilyContext` | Terceiro período executivo consecutivo bloqueado; antecedência de seis meses para renúncia; parentesco e exceção de titular em reeleição; prazo e provas na impugnação | Contagem de substituições, parentesco, calendário e enquadramento territorial certificados; sem julgamento de inelegibilidades ou ação judicial |
@@ -155,3 +156,36 @@ O piso de 5% para programas de participação política usa sua própria base de
 fundo partidário, sem ser confundido com a parcela destinada às campanhas.
 Regras de eficácia e compensações de exercícios anteriores das emendas seguem
 pendentes; o módulo não retroage esses critérios a eleições passadas.
+
+## Duração normal, repouso e EC 141/2026
+
+A [captura HTML da EC 141](../sources/support/emc141.htm) é a mesma preservada
+por `ctresb/leis`, com blob, SHA-256 e codificação original conferidos. O patamar
+anterior de 44 h corresponde à redação anterior do art. 7º XIII, consultável no
+[snapshot histórico da fonte](https://github.com/ctresb/leis/blob/c9f21b4ab11aa0d7ca6fe861d75028e94219c2d6/fonte/constituicao.htm).
+
+| Marco certificado | Regra geral de horas normais semanais | Repouso |
+| --- | --- | --- |
+| Antes de dois meses da publicação | Patamar anterior de 44 h | Regime anterior certificado |
+| Dois meses da publicação | 42 h | Novo XV: dois dias, ou exceção coletiva qualificada do § 2º |
+| Um ano após o primeiro prazo | 40 h | Mantém novo regime de repouso |
+
+Os instantes dos testes são índices abstratos; `60` não significa que dois
+meses tenham sessenta dias. O calendário civil fornece os marcos. A emenda
+não implica redução proporcional de jornada que já era de quarenta horas ou
+menos. Os limites aqui são de trabalho **normal**, sem somar horas extras.
+
+O art. 8º exige diploma superior e remuneração de pelo menos 2,5 vezes o teto
+do RGPS, com ressalvas de emprego público e adoção das regras pelo empregador
+ou instrumento coletivo. A exclusão é um resultado próprio, não uma afirmação
+de validade de qualquer escala; o repouso continua sendo verificado à parte.
+O art. 9º adia a redução nos contratos públicos abrangidos até o aditamento
+ou o prazo de um ano. Um aditamento anterior ao primeiro marco não antecipa a
+vigência geral; o adiamento não vira dispensa automática do novo repouso.
+
+A média mensal de repouso, a garantia de repouso no período máximo de uma
+semana de trabalho e a validade do instrumento coletivo são certificações
+separadas. Não se troca mês civil por quatro semanas. O controle diário e a
+flexibilização transitória do art. 7º da emenda permanecem pendentes. O teste
+de proteção remuneratória é aplicado ao salário e ao piso; a classificação e
+proteção de todos os componentes remuneratórios ainda não estão esgotadas.

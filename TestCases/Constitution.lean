@@ -3,6 +3,7 @@ import TestCases.PoliticalRights
 import TestCases.PartyPerformance
 import TestCases.PoliticalParties
 import TestCases.PartyResourceQuotas
+import TestCases.EC141WorkTime
 
 namespace Leis.Tests
 
