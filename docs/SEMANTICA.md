@@ -959,3 +959,45 @@ seus quóruns e o relógio legal de quinze dias, distintos das 24 horas do
 decreto; também os demais controles políticos/judiciais, juízo de necessidade,
 forma de cessação e execução concreta. As certificações não são inferidas de
 relatos e os cenários não descrevem uma intervenção real.
+
+## Administração pública, ingresso e concurso
+
+`PublicRecruitment.lean` acrescenta recortes do art. 37 caput, I–V, IX e § 2º.
+O catálogo dos cinco princípios é prova de dados; sua observância por ação,
+órgão ou entidade é certificada juridicamente. A avaliação inclui administração
+direta e indireta, qualquer Poder e ente, sem reduzir publicidade à divulgação
+irrestrita de informações protegidas. Não se calcula eficiência administrativa.
+
+O acesso exige requisitos constitucionais e legais, incluindo reservas de
+nacionalidade quando aplicáveis; estrangeiros têm condição legal própria.
+Na via ordinária, aprovação prévia, forma legal/natureza/complexidade e provas
+ou provas e títulos são cumulativos. Seleção apenas por títulos não passa por
+essa via. Comissão depende de declaração legal de livre nomeação/exoneração,
+atribuições de direção/chefia/assessoramento e reservas de carreira aplicáveis.
+Função de confiança exige titular de cargo efetivo. A classificação material
+da função, cargos em comissão e proibições jurisprudenciais ainda são externas.
+
+O prazo inicial é qualificado civilmente: até dois anos, com no máximo uma
+prorrogação e período igual ao original. Os campos de anos completos e resto
+positivo verificam apenas o limite inicial; dois restos positivos não provam
+igualdade de duração. Essa igualdade tem certificado próprio. Um concurso
+inferior a um ano não ganha automaticamente dois anos adicionais. Calendário,
+homologação, publicação, suspensões legais e demais requisitos de prorrogação
+permanecem externos; não se convertem anos em 365 dias.
+
+A prioridade do IV exige aprovação, âmbito comparável na mesma carreira e
+janela pertinente do edital certificados. Não se equipara abertura de novo
+concurso a preterição automática, nem se deduz direito de nomeação de toda
+aprovação, distinção tratada pelo
+[STF](https://www.stf.jus.br/arquivo/informativo/documento/informativo268.htm).
+Vagas, classificação, preterição e jurisprudência integral ficam pendentes.
+
+O IX exige caso legalmente previsto, prazo determinado, necessidade temporária
+qualificada e excepcional interesse público. Prazo curto não substitui
+temporariedade da necessidade; o enquadramento integral do
+[Tema 612 do STF](https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4144344&numeroTema=612)
+ainda depende de formalização. O § 2º verifica resposta de nulidade do ato e
+tratamento sancionatório da autoridade responsável na forma da lei quando a
+violação de II/III está qualificada. Não condena automaticamente alguém nem
+decide efeitos trabalhistas, remuneração por trabalho prestado ou todo o
+procedimento de responsabilização.

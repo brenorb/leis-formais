@@ -24,6 +24,7 @@ import TestCases.UnionMaterialCompetence
 import TestCases.ConcurrentCompetence
 import TestCases.FederalInterventionGrounds
 import TestCases.FederalInterventionProcedure
+import TestCases.PublicRecruitment
 
 namespace Leis.Tests
 

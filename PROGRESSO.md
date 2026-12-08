@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 41 / 424 |
+| Artigos com algum modelo semântico parcial | 42 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 393 |
-| Cenários Lean positivos e negativos | 942 |
+| Teoremas nomeados escritos nos módulos semânticos | 402 |
+| Cenários Lean positivos e negativos | 966 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -53,6 +53,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | 34 | fundamentos materiais de intervenção da União em Estados/DF, duração da dívida e gatilhos de provocação; fatos, necessidade e condições detalhadas certificados | [`exactly_two_years_insufficient_for_art34_debt_ground`](Leis/Constitution/FederalInterventionGrounds.lean#L122); [`force_majeure_blocks_state_funded_debt_ground`](Leis/Constitution/FederalInterventionGrounds.lean#L128); [`art34_debt_duration_implies_art35_duration`](Leis/Constitution/FederalInterventionGrounds.lean#L137); [`nonconsecutive_default_cannot_supply_state_debt_ground`](Leis/Constitution/FederalInterventionGrounds.lean#L143); [`judiciary_power_restoration_requires_STF_requisition`](Leis/Constitution/FederalInterventionProcedure.lean#L157); [`filing_PGR_representation_alone_does_not_meet_art36III`](Leis/Constitution/FederalInterventionProcedure.lean#L162) |
 | 35 | recorte federal de Municípios em Território: fundamentos e duração da dívida; não formaliza intervenção estadual nem inventa legislação territorial | [`federal_intervention_route_does_not_target_municipality_inside_state`](Leis/Constitution/FederalInterventionGrounds.lean#L117); [`exactly_two_years_sufficient_for_art35_debt_duration`](Leis/Constitution/FederalInterventionGrounds.lean#L125); [`force_majeure_blocks_territory_municipal_debt_ground`](Leis/Constitution/FederalInterventionGrounds.lean#L132) |
 | 36 | recorte federal de gatilhos, decreto, submissão/convocação em 24 horas, alternativa limitada do § 3º e retorno de autoridades; formação, controles e execução integral pendentes | [`judiciary_power_restoration_requires_STF_requisition`](Leis/Constitution/FederalInterventionProcedure.lean#L157); [`filing_PGR_representation_alone_does_not_meet_art36III`](Leis/Constitution/FederalInterventionProcedure.lean#L162); [`ordinary_intervention_requires_timely_congress_submission`](Leis/Constitution/FederalInterventionProcedure.lean#L168); [`congress_not_functioning_requires_timely_extraordinary_convocation`](Leis/Constitution/FederalInterventionProcedure.lean#L178); [`mere_judicial_requisition_not_always_a_limited_suspension_case`](Leis/Constitution/FederalInterventionProcedure.lean#L189); [`submission_after_twenty_four_hours_not_timely`](Leis/Constitution/FederalInterventionProcedure.lean#L193); [`ceased_reasons_require_return_absent_legal_impediment`](Leis/Constitution/FederalInterventionProcedure.lean#L208) |
+| 37 | caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas | [`public_administration_principle_catalogue_complete`](Leis/Constitution/PublicRecruitment.lean#L23); [`efficient_administration_still_requires_legality`](Leis/Constitution/PublicRecruitment.lean#L40); [`titles_only_do_not_satisfy_ordinary_public_competition_route`](Leis/Constitution/PublicRecruitment.lean#L77); [`competition_extension_cannot_occur_twice`](Leis/Constitution/PublicRecruitment.lean#L115); [`two_years_plus_positive_remainder_exceeds_competition_initial_limit`](Leis/Constitution/PublicRecruitment.lean#L119); [`valid_competition_extension_requires_same_original_period`](Leis/Constitution/PublicRecruitment.lean#L122); [`confidence_function_cannot_be_filled_without_effective_position`](Leis/Constitution/PublicRecruitment.lean#L161); [`free_appointment_label_does_not_allow_routine_operational_commission_job`](Leis/Constitution/PublicRecruitment.lean#L166); [`short_contract_term_does_not_substitute_temporary_need`](Leis/Constitution/PublicRecruitment.lean#L183) |
 | 47 | caput: quórum de presença e maioria de votos em votação binária | [`no_ordinary_without_attendance`](Leis/Constitution/Voting.lean#L53); [`tied_vote_not_ordinary`](Leis/Constitution/Voting.lean#L58) |
 | 59 | incisos I–VII: sete espécies normativas | [`legislative_instruments_complete`](Leis/Constitution/Legislation.lean#L27); [`seven_legislative_instruments`](Leis/Constitution/Legislation.lean#L31) |
 | 60 | iniciativa e condições modeladas dos §§ 1º–5º; promulgação como tipo | [`amendment_all_rounds_have_attendance`](Leis/Constitution/Amendment.lean#L139); [`intervention_blocks_amendment`](Leis/Constitution/Amendment.lean#L151); [`defense_blocks_amendment`](Leis/Constitution/Amendment.lean#L160); [`siege_blocks_amendment`](Leis/Constitution/Amendment.lean#L169); [`protected_separation_blocks`](Leis/Constitution/Amendment.lean#L178); [`no_same_session_resubmission`](Leis/Constitution/Amendment.lean#L184) |
@@ -110,7 +111,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 34 | [linha 1043](sources/constituicao.md#L1043) | parcial |
 | CF | 35 | [linha 1073](sources/constituicao.md#L1073) | parcial |
 | CF | 36 | [linha 1083](sources/constituicao.md#L1083) | parcial |
-| CF | 37 | [linha 1105](sources/constituicao.md#L1105) | texto |
+| CF | 37 | [linha 1105](sources/constituicao.md#L1105) | parcial |
 | CF | 38 | [linha 1201](sources/constituicao.md#L1201) | texto |
 | CF | 39 | [linha 1217](sources/constituicao.md#L1217) | texto |
 | CF | 40 | [linha 1243](sources/constituicao.md#L1243) | texto |

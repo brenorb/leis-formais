@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 41,
+  "partially_modeled_articles": 42,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 393,
-  "lean_scenarios": 942,
+  "authored_named_theorems": 402,
+  "lean_scenarios": 966,
   "articles": [
     {
       "section": "permanent",
@@ -821,8 +821,24 @@
       "number": "37",
       "start_line": 1105,
       "end_line": 1200,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas",
+        "modules": [
+          "PublicRecruitment"
+        ],
+        "theorems": [
+          "public_administration_principle_catalogue_complete",
+          "efficient_administration_still_requires_legality",
+          "titles_only_do_not_satisfy_ordinary_public_competition_route",
+          "competition_extension_cannot_occur_twice",
+          "two_years_plus_positive_remainder_exceeds_competition_initial_limit",
+          "valid_competition_extension_requires_same_original_period",
+          "confidence_function_cannot_be_filled_without_effective_position",
+          "free_appointment_label_does_not_allow_routine_operational_commission_job",
+          "short_contract_term_does_not_substitute_temporary_need"
+        ]
+      }
     },
     {
       "section": "permanent",

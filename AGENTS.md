@@ -32,6 +32,8 @@
   entradas. Documente interpretações, exceções e requisitos ainda ausentes.
 - Distinga votos, presença, tamanho de cada Casa e os relógios constitucionais.
 - Inclua cenários positivos e negativos, especialmente nos limites e exceções.
+- Use identificadores como `adminStructure`, `localShare`, `protectedChange` e
+  `sourceSection`; palavras reservadas de Lean ficam restritas à sintaxe.
 - Importe todos os módulos de prova pelo caminho de `Audit.lean`. O teste de
   fechamento de imports deve permanecer aprovado.
 

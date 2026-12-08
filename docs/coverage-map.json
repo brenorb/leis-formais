@@ -139,6 +139,11 @@
     "modules": ["FederalInterventionProcedure"],
     "theorems": ["judiciary_power_restoration_requires_STF_requisition", "filing_PGR_representation_alone_does_not_meet_art36III", "ordinary_intervention_requires_timely_congress_submission", "congress_not_functioning_requires_timely_extraordinary_convocation", "mere_judicial_requisition_not_always_a_limited_suspension_case", "submission_after_twenty_four_hours_not_timely", "ceased_reasons_require_return_absent_legal_impediment"]
   },
+  "37": {
+    "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas",
+    "modules": ["PublicRecruitment"],
+    "theorems": ["public_administration_principle_catalogue_complete", "efficient_administration_still_requires_legality", "titles_only_do_not_satisfy_ordinary_public_competition_route", "competition_extension_cannot_occur_twice", "two_years_plus_positive_remainder_exceeds_competition_initial_limit", "valid_competition_extension_requires_same_original_period", "confidence_function_cannot_be_filled_without_effective_position", "free_appointment_label_does_not_allow_routine_operational_commission_job", "short_contract_term_does_not_substitute_temporary_need"]
+  },
   "47": {
     "scope": "caput: quórum de presença e maioria de votos em votação binária",
     "modules": ["Voting"],
