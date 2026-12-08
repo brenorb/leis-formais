@@ -1248,3 +1248,44 @@ e salvaguardas de sigilo. Compartilhamento administrativo não significa
 divulgação pública irrestrita, nem prioridade corresponde a percentual fixo
 de orçamento. Competência concreta, vínculos funcionais e regimes de acesso
 e cooperação continuam certificados externamente.
+
+### Lei remuneratória, revisão e garantias de valor
+
+`PublicRemunerationRules.lean` recorta o art. 37 X e XIII–XV. A via ordinária
+de fixação/alteração exige lei específica eficaz, iniciativa privativa aplicável
+e demais requisitos constitucionais/orçamentários certificados. Dotação
+orçamentária, ato administrativo e aumento judicial por isonomia não suprem
+essa via, em consonância com a
+[Súmula Vinculante 37](https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1961).
+Não se aplica esse classificador como proibição de todo instrumento especial
+expressamente previsto na Constituição, nem de cumprimento judicial de lei
+existente. Formação legislativa completa e titularidade da iniciativa, que
+varia conforme o caso, ainda dependem de integração/qualificação própria.
+
+A revisão geral anual tem período, âmbito e lista completa de destinatários
+juridicamente certificados. Na lista, identidades são únicas e todos recebem
+a mesma data civil e índice, comparado como razão exata de inteiros com
+denominadores positivos: 1/10 e 2/20 são o mesmo índice. Datas são identidades
+civis certificadas, não contagem artificial de 365 dias. A regra não escolhe
+índice inflacionário, garante ganho real, valida revisão zero ou equipara toda
+reestruturação setorial à revisão geral. Abrangência e iniciativa não são
+deduzidas apenas do nome dado ao projeto.
+
+O [Tema 19 do STF](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=19)
+é representado em dois aspectos: ausência qualificada de proposta não gera,
+por si, indenização; o Executivo deve prestar manifestação fundamentada.
+O [Tema 624](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=624)
+barra compelir o Executivo a apresentar essa proposta ou fixar judicialmente
+o índice. Cumprimento de direito legal existente fica fora dessas barreiras
+específicas, sem obter procedência automática de uma ação.
+
+O XIII distingue vinculação/equiparação automática vedada de comparação
+argumentativa, com ressalva apenas de exceção constitucional concretamente
+qualificada. O XIV usa base elegível de cálculo juridicamente delimitada:
+acréscimo anterior positivo não pode ser somado à base para novo acréscimo.
+Não se formalizam todas as rubricas, incidências e fórmulas de folha. O XV
+compara bases nominais equivalentes; redução exige uma das remissões
+constitucionais tipadas e aplicação concreta certificada. A mera indicação do
+artigo não basta. Tributos, teto e subsídio não são permissões genéricas para
+qualquer corte, e não se confunde irredutibilidade nominal com recomposição
+automática do poder aquisitivo.

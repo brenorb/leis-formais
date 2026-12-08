@@ -31,6 +31,7 @@ import TestCases.PublicServiceStability
 import TestCases.AdministrativeEntities
 import TestCases.PublicProcurement
 import TestCases.AdministrativeGovernance
+import TestCases.PublicRemunerationRules
 
 namespace Leis.Tests
 

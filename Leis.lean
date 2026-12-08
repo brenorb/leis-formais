@@ -44,3 +44,4 @@ import Leis.Constitution.PublicServiceStability
 import Leis.Constitution.AdministrativeEntities
 import Leis.Constitution.PublicProcurement
 import Leis.Constitution.AdministrativeGovernance
+import Leis.Constitution.PublicRemunerationRules

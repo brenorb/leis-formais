@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 44,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 463,
-  "lean_scenarios": 1167,
+  "authored_named_theorems": 472,
+  "lean_scenarios": 1198,
   "articles": [
     {
       "section": "permanent",
@@ -823,7 +823,7 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária; X, XIII–XV: reserva de lei, revisão geral com data/índice uniformes, omissão, vinculação, não cascata e irredutibilidade",
         "modules": [
           "PublicRecruitment",
           "PublicAccumulation",
@@ -831,7 +831,8 @@
           "PublicServiceStability",
           "AdministrativeEntities",
           "PublicProcurement",
-          "AdministrativeGovernance"
+          "AdministrativeGovernance",
+          "PublicRemunerationRules"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -889,7 +890,16 @@
           "performance_targets_do_not_replace_management_controls",
           "repeating_same_evaluator_does_not_create_joint_evaluation",
           "completed_policy_assessment_does_not_replace_result_disclosure",
-          "integrated_tax_action_does_not_waive_sharing_legal_basis"
+          "integrated_tax_action_does_not_waive_sharing_legal_basis",
+          "budget_appropriation_alone_does_not_supply_specific_pay_law",
+          "specific_pay_law_requires_applicable_reserved_initiative",
+          "judicial_isonomy_increase_cannot_supply_specific_pay_law",
+          "general_annual_review_cannot_distinguish_dates_or_indices",
+          "missing_annual_review_proposal_does_not_itself_authorize_indemnity",
+          "judicial_review_index_not_substitute_for_pay_legislation",
+          "ordinary_pay_equality_argument_does_not_authorize_automatic_link",
+          "positive_prior_public_increments_cannot_cascade_into_new_base",
+          "public_pay_nominal_cut_needs_a_qualified_constitutional_exception"
         ]
       }
     },
