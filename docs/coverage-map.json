@@ -24,6 +24,11 @@
     "modules": ["FundamentalRights"],
     "theorems": ["judicial_entry_alone_requires_daytime", "unconsented_entry_without_any_exception_blocked", "armed_meeting_not_covered_by_XVI", "provisional_decision_cannot_dissolve", "later_definition_cannot_create_crime", "harmful_retroactivity_blocked", "war_does_not_allow_cruel_penalty"]
   },
+  "12": {
+    "scope": "nacionalidade nata, requisitos de naturalização, igualdade sob reciprocidade, reserva de cargos e perda após EC 131/2023; § 5º pendente",
+    "modules": ["Nationality"],
+    "theorems": ["foreign_birth_requires_brazilian_parent", "unregistered_foreign_birth_option_requires_majority", "exactly_fifteen_years_insufficient", "reserved_office_excludes_naturalized", "renunciation_cannot_cause_statelessness", "foreign_nationality_alone_does_not_authorize_loss", "native_nationality_loss_requires_renunciation", "portuguese_parity_requires_reciprocity"]
+  },
   "47": {
     "scope": "caput: quórum de presença e maioria de votos em votação binária",
     "modules": ["Voting"],

@@ -340,4 +340,31 @@ example : ¬ foreignPolicyCommitmentsMeetArt4
 example : (LatinAmericanIntegrationCommitment.mk true true true true true).meetsArt4SoleParagraph := by decide
 example : ¬ (LatinAmericanIntegrationCommitment.mk true false true true true).meetsArt4SoleParagraph := by decide
 
+example : nativeNationalityMeetsArt12I ⟨true, false, false, false, false, false, false, false⟩ := by decide
+example : ¬ nativeNationalityMeetsArt12I ⟨true, true, false, false, false, false, false, false⟩ := by decide
+example : nativeNationalityMeetsArt12I ⟨false, false, true, true, false, false, false, false⟩ := by decide
+example : nativeNationalityMeetsArt12I ⟨false, false, true, false, true, false, false, false⟩ := by decide
+example : nativeNationalityMeetsArt12I ⟨false, false, true, false, false, true, true, true⟩ := by decide
+example : ¬ nativeNationalityMeetsArt12I ⟨false, false, true, false, false, true, false, true⟩ := by decide
+example : ¬ nativeNationalityMeetsArt12I ⟨false, false, false, false, true, true, true, true⟩ := by decide
+example : longResidenceNaturalizationRequirements ⟨15, true⟩ true true true := by decide
+example : ¬ longResidenceNaturalizationRequirements ⟨15, false⟩ true true true := by decide
+example : ¬ longResidenceNaturalizationRequirements ⟨16, false⟩ false true true := by decide
+example : ¬ longResidenceNaturalizationRequirements ⟨16, false⟩ true false true := by decide
+example : portugueseOriginNaturalizationRequirements true true true ⟨1, false⟩ := by decide
+example : ¬ portugueseOriginNaturalizationRequirements true true true ⟨0, true⟩ := by decide
+example : officeMeetsNativeReservation .president .native := by decide
+example : ¬ officeMeetsNativeReservation .president .naturalized := by decide
+example : ¬ officeMeetsNativeReservation .defenseMinister .naturalized := by decide
+example : officeMeetsNativeReservation .other .naturalized := by decide
+example : ¬ nationalityLossGroundMeetsArt12Paragraph4 .native ⟨false, false, false, false, false, true⟩ := by decide
+example : ¬ nationalityLossGroundMeetsArt12Paragraph4 .naturalized ⟨false, false, false, true, true, true⟩ := by decide
+example : nationalityLossGroundMeetsArt12Paragraph4 .native ⟨false, false, false, true, false, true⟩ := by decide
+example : nationalityLossGroundMeetsArt12Paragraph4 .naturalized ⟨true, true, false, false, true, false⟩ := by decide
+example : ¬ nationalityLossGroundMeetsArt12Paragraph4 .native ⟨true, true, false, false, false, false⟩ := by decide
+example : portugueseParityMeetsArt12Paragraph1 true true false := by decide
+example : ¬ portugueseParityMeetsArt12Paragraph1 true false false := by decide
+example : ¬ statutoryNationalityDistinctionMeetsArt12Paragraph2 true false := by decide
+example : statutoryNationalityDistinctionMeetsArt12Paragraph2 true true := by decide
+
 end Leis.Tests

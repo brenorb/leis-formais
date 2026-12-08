@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 17 / 424 |
+| Artigos com algum modelo semântico parcial | 18 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 115 |
-| Cenários Lean positivos e negativos | 154 |
+| Teoremas nomeados escritos nos módulos semânticos | 126 |
+| Cenários Lean positivos e negativos | 180 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -30,6 +30,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | 3 | vocabulário dos objetivos e distinção entre compromisso programático e resultado alcançado | [`fundamental_objectives_complete`](Leis/Constitution/Foundations.lean#L118); [`art3_requires_pursuit_of_each_objective`](Leis/Constitution/Foundations.lean#L133); [`programmatic_commitment_does_not_assert_achievement`](Leis/Constitution/Foundations.lean#L138) |
 | 4 | vocabulário dos dez princípios e dimensões do compromisso de integração latino-americana | [`international_principles_complete`](Leis/Constitution/Foundations.lean#L161); [`art4_requires_human_rights_commitment`](Leis/Constitution/Foundations.lean#L173); [`economic_integration_alone_is_insufficient`](Leis/Constitution/Foundations.lean#L196) |
 | 5 | incisos XI, XVI, XIX, XXXIX, XL e XLVII: domicílio, reunião, associações e garantias penais | [`judicial_entry_alone_requires_daytime`](Leis/Constitution/FundamentalRights.lean#L32); [`unconsented_entry_without_any_exception_blocked`](Leis/Constitution/FundamentalRights.lean#L41); [`armed_meeting_not_covered_by_XVI`](Leis/Constitution/FundamentalRights.lean#L63); [`provisional_decision_cannot_dissolve`](Leis/Constitution/FundamentalRights.lean#L92); [`later_definition_cannot_create_crime`](Leis/Constitution/FundamentalRights.lean#L111); [`harmful_retroactivity_blocked`](Leis/Constitution/FundamentalRights.lean#L131); [`war_does_not_allow_cruel_penalty`](Leis/Constitution/FundamentalRights.lean#L163) |
+| 12 | nacionalidade nata, requisitos de naturalização, igualdade sob reciprocidade, reserva de cargos e perda após EC 131/2023; § 5º pendente | [`foreign_birth_requires_brazilian_parent`](Leis/Constitution/Nationality.lean#L38); [`unregistered_foreign_birth_option_requires_majority`](Leis/Constitution/Nationality.lean#L45); [`exactly_fifteen_years_insufficient`](Leis/Constitution/Nationality.lean#L96); [`reserved_office_excludes_naturalized`](Leis/Constitution/Nationality.lean#L126); [`renunciation_cannot_cause_statelessness`](Leis/Constitution/Nationality.lean#L172); [`foreign_nationality_alone_does_not_authorize_loss`](Leis/Constitution/Nationality.lean#L176); [`native_nationality_loss_requires_renunciation`](Leis/Constitution/Nationality.lean#L181); [`portuguese_parity_requires_reciprocity`](Leis/Constitution/Nationality.lean#L196) |
 | 47 | caput: quórum de presença e maioria de votos em votação binária | [`no_ordinary_without_attendance`](Leis/Constitution/Voting.lean#L53); [`tied_vote_not_ordinary`](Leis/Constitution/Voting.lean#L58) |
 | 59 | incisos I–VII: sete espécies normativas | [`legislative_instruments_complete`](Leis/Constitution/Legislation.lean#L27); [`seven_legislative_instruments`](Leis/Constitution/Legislation.lean#L31) |
 | 60 | iniciativa e condições modeladas dos §§ 1º–5º; promulgação como tipo | [`amendment_all_rounds_have_attendance`](Leis/Constitution/Amendment.lean#L139); [`intervention_blocks_amendment`](Leis/Constitution/Amendment.lean#L151); [`defense_blocks_amendment`](Leis/Constitution/Amendment.lean#L160); [`siege_blocks_amendment`](Leis/Constitution/Amendment.lean#L169); [`protected_separation_blocks`](Leis/Constitution/Amendment.lean#L178); [`no_same_session_resubmission`](Leis/Constitution/Amendment.lean#L184) |
@@ -60,7 +61,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 9 | [linha 389](sources/constituicao.md#L389) | texto |
 | CF | 10 | [linha 395](sources/constituicao.md#L395) | texto |
 | CF | 11 | [linha 397](sources/constituicao.md#L397) | texto |
-| CF | 12 | [linha 401](sources/constituicao.md#L401) | texto |
+| CF | 12 | [linha 401](sources/constituicao.md#L401) | parcial |
 | CF | 13 | [linha 449](sources/constituicao.md#L449) | texto |
 | CF | 14 | [linha 457](sources/constituicao.md#L457) | texto |
 | CF | 15 | [linha 525](sources/constituicao.md#L525) | texto |

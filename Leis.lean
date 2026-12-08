@@ -11,3 +11,4 @@ import Leis.Constitution.BillProcedure
 import Leis.Constitution.LawInitiative
 import Leis.Constitution.MPDeliberation
 import Leis.Constitution.Foundations
+import Leis.Constitution.Nationality
