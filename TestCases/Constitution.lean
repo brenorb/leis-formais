@@ -24,7 +24,8 @@ example : complementaryApproved (fullBallot 513 257) := by decide
 example : ¬ complementaryApproved (fullBallot 513 256) := by decide
 
 def successfulAmendment : AmendmentVotes 513 81 :=
-  ⟨fullBallot 513 308, fullBallot 513 308, fullBallot 81 49, fullBallot 81 49⟩
+  ⟨fullBallot 513 308, fullBallot 513 308, fullBallot 81 49, fullBallot 81 49,
+   by decide, by decide⟩
 
 def failedLastRound : AmendmentVotes 513 81 :=
   { successfulAmendment with senateSecond := fullBallot 81 48 }
@@ -35,7 +36,8 @@ example : ¬ failedLastRound.approved := by decide
 -- Maioria conjunta não substitui aprovação no Senado: 513 + 48 votos bastariam
 -- para 3/5 de 594, mas o Senado não atingiu seu próprio quórum de 49.
 def unequalHouses : AmendmentVotes 513 81 :=
-  ⟨fullBallot 513 513, fullBallot 513 513, fullBallot 81 48, fullBallot 81 48⟩
+  ⟨fullBallot 513 513, fullBallot 513 513, fullBallot 81 48, fullBallot 81 48,
+   by decide, by decide⟩
 example : threeFifths (513 + 81) (513 + 48) := by decide
 example : ¬ unequalHouses.approved := by decide
 
@@ -62,5 +64,55 @@ example : ¬ amendmentPasses presidentialProposal normalContext safeChange
     successfulAmendment true true := by decide
 example : amendmentPasses presidentialProposal normalContext safeChange
     successfulAmendment true false := by decide
+
+def endorsingAssemblies : List (AssemblyEndorsement 27) :=
+  [⟨0, true⟩, ⟨1, true⟩, ⟨2, true⟩, ⟨3, true⟩, ⟨4, true⟩, ⟨5, true⟩, ⟨6, true⟩,
+   ⟨7, true⟩, ⟨8, true⟩, ⟨9, true⟩, ⟨10, true⟩, ⟨11, true⟩, ⟨12, true⟩, ⟨13, true⟩]
+
+def assemblyProposal : AmendmentInitiative 27 :=
+  ⟨.assemblies, endorsingAssemblies, by decide⟩
+def insufficientAssemblies : AmendmentInitiative 27 :=
+  ⟨.assemblies, endorsingAssemblies.take 13, by decide⟩
+example : initiativeValid 513 81 assemblyProposal := by decide
+example : ¬ initiativeValid 513 81 insufficientAssemblies := by decide
+
+def stateSubscription (id : Fin 27) (signatures : Nat)
+    (bound : signatures ≤ 1000 := by omega) : StateSubscriptions 27 :=
+  ⟨id, 1000, by decide, signatures, bound⟩
+
+def popularAtThreshold : PopularInitiative 27 where
+  nationalElectorate := 100000
+  nationalElectoratePositive := by decide
+  nationalSignatures := 1000
+  nationalBound := by decide
+  qualifyingStates := [stateSubscription 0 3, stateSubscription 1 3,
+    stateSubscription 2 3, stateSubscription 3 3, stateSubscription 4 3]
+  distinctStates := by decide
+  stateSignaturesBound := by decide
+  stateElectoratesBound := by decide
+
+def popularBelowNationalThreshold : PopularInitiative 27 :=
+  { popularAtThreshold with
+    nationalSignatures := 999
+    nationalBound := by decide
+    stateSignaturesBound := by decide }
+
+def popularFourStates : PopularInitiative 27 :=
+  { popularAtThreshold with
+    qualifyingStates := popularAtThreshold.qualifyingStates.take 4
+    distinctStates := by decide
+    stateSignaturesBound := by decide
+    stateElectoratesBound := by decide }
+
+example : popularAtThreshold.valid := by decide
+example : ¬ popularBelowNationalThreshold.valid := by decide
+example : ¬ popularFourStates.valid := by decide
+example : (stateSubscription 0 3).qualifies := by decide
+example : ¬ (stateSubscription 0 2).qualifies := by decide
+
+example : rejectedBillResubmissionAllowed true 513 81 257 0 := by decide
+example : rejectedBillResubmissionAllowed true 513 81 0 41 := by decide
+example : ¬ rejectedBillResubmissionAllowed true 513 81 256 40 := by decide
+example : rejectedBillResubmissionAllowed false 513 81 0 0 := by decide
 
 end Leis.Tests

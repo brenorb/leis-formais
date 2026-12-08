@@ -43,4 +43,14 @@ theorem half_is_not_absoluteMajority (half : Nat) :
   unfold absoluteMajority
   omega
 
+theorem absoluteMajority_iff_minimum (members yes : Nat) :
+    absoluteMajority members yes ↔ members / 2 + 1 ≤ yes := by
+  unfold absoluteMajority
+  omega
+
+theorem threeFifths_iff_minimum (members yes : Nat) :
+    threeFifths members yes ↔ (3 * members + 4) / 5 ≤ yes := by
+  unfold threeFifths
+  omega
+
 end Leis.Constitution

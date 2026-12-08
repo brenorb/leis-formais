@@ -14,6 +14,11 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 60, § 3º | `AmendmentPromulgator` | Representa as Mesas das duas Casas como autoridade promulgadora | Ainda sem máquina de estados de promulgação |
 | Art. 60, § 4º | `ProtectedChange` | Classificação de abolição da separação dos Poderes impede admissibilidade | A classificação jurídica das quatro cláusulas é externa; não há interpretação automática de propostas |
 | Art. 60, § 5º | `amendmentResubmissionAllowed` | Mesma matéria rejeitada/prejudicada não retorna na mesma sessão | Identidade material e identidade da sessão são entradas |
+| Art. 59 | `LegislativeInstrument` | Enumeração completa das sete espécies | Sem relações de validade ou hierarquia entre instrumentos |
+| Art. 61, caput e § 2º | `GeneralLawInitiator`, `PopularInitiative` | Cinco Estados distintos, 1% nacional e 0,3% local; insuficiência bloqueia | Reservas de iniciativa do § 1º e validação de assinaturas ainda pendentes |
+| Art. 64, caput | `requiredStartingHouse` | Iniciativa presidencial inicia na Câmara | Regras de urgência ainda pendentes |
+| Art. 65 | `reviewOutcome`, `House.other` | Casa revisora distinta; rejeição arquiva e emenda devolve | Ainda sem histórico completo de tramitação nem comparação de textos |
+| Art. 67 | `rejectedBillResubmissionAllowed` | Reapresentação na mesma sessão exige maioria absoluta em uma das Casas | Identidade material é entrada; contagens de apoio devem ser certificadas |
 
 `amendmentPasses` reúne as condições modeladas de admissibilidade e votação.
 Seu nome não declara validade constitucional integral nem promulgação. É

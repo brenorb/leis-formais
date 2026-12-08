@@ -76,6 +76,8 @@ structure AmendmentVotes (deputies senators : Nat) where
   chamberSecond : Ballot deputies
   senateFirst : Ballot senators
   senateSecond : Ballot senators
+  deputiesPositive : 0 < deputies
+  senatorsPositive : 0 < senators
   deriving DecidableEq, Repr
 
 def AmendmentVotes.approved {deputies senators : Nat}
