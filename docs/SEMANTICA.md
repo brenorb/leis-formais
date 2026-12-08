@@ -887,3 +887,35 @@ alterações do texto, normas federais anteriores e restauração de eficácia a
 cessação do conflito federal não são resolvidas por este cenário. O cálculo
 pressupõe que as certificações continuem pertinentes ao instante avaliado.
 Leis regionais próprias não são importadas; os cenários são abstratos.
+
+## Fundamentos materiais da intervenção federal
+
+`FederalInterventionGrounds.lean` acrescenta recortes dos arts. 34 e 35 quanto
+à intervenção da União. Os alvos são Estados, DF e Municípios de Território
+Federal conforme os fundamentos próprios. Município localizado em Estado não
+recebe diretamente essa intervenção federal por esses artigos. O módulo não
+formaliza intervenção estadual em Municípios nem importa Constituição Estadual.
+
+O inadimplemento de dívida fundada exige consecutividade e ausência do motivo
+qualificado de força maior. O art. 34 V a exige **mais de** dois anos; o art.
+35 I exige dois anos. São provadas a diferença no limite exato e a implicação
+da duração mais estrita para a menos estrita. Anos completos e resto positivo
+depois do aniversário são certificados civilmente; não se usa número fixo de
+dias por ano. A exceção de força maior pertence a esse fundamento de dívida,
+sem eliminar automaticamente outros fundamentos possíveis.
+
+Invasão, gravidade da ordem pública, coação a Poder, inadimplemento tributário
+municipal, recusa de execução e violação de princípio são qualificações jurídicas
+externas. A enumeração de princípios do VII não exige violação simultânea de
+todos os componentes de um grupo; o certificado identifica a violação pertinente.
+Os mínimos de educação/saúde exigem suas bases constitucionais próprias e
+não são calculados a partir de qualquer receita informada. Duração financeira,
+provas, necessidade/proporcionalidade, conveniência e critérios materiais
+detalhados ainda permanecem pendentes.
+
+O fundamento judicial do art. 35 IV, quando aplicável ao recorte territorial,
+exige provimento juridicamente qualificado pelo órgão competente. O modelo não
+inventa Constituição Estadual para Território nem cria tribunal ou competência
+judicial por enumeração. As configurações de Territórios são abstratas; a
+organização legal aplicável exige certificação própria. O fundamento material
+isolado não constitui decreto nem comprova o procedimento constitucional.

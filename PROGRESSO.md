@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 37 / 424 |
+| Artigos com algum modelo semântico parcial | 39 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 378 |
-| Cenários Lean positivos e negativos | 906 |
+| Teoremas nomeados escritos nos módulos semânticos | 385 |
+| Cenários Lean positivos e negativos | 922 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -50,6 +50,8 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | 23 | vocabulário da competência material comum e requisitos abstratos do marco de cooperação; repartição operacional e legislação complementar pendentes | [`common_municipal_task_does_not_supply_art22_state_authorization_capacity`](Leis/Constitution/ConcurrentCompetence.lean#L50); [`absence_of_cooperation_framework_does_not_remove_common_competence`](Leis/Constitution/ConcurrentCompetence.lean#L54) |
 | 24 | vias federal geral, regional suplementar e plena; efeito temporal por disposição de lei regional originalmente válida, preservando texto e existência formal; conflitos e enquadramento certificados | [`full_regional_route_requires_absence_of_federal_general_law`](Leis/Constitution/ConcurrentCompetence.lean#L106); [`federal_concurrent_route_cannot_be_only_particular_norms`](Leis/Constitution/ConcurrentCompetence.lean#L112); [`concurrent_suspension_evaluation_preserves_law_text`](Leis/Constitution/ConcurrentCompetence.lean#L173); [`concurrent_suspension_does_not_revoke_formal_existence`](Leis/Constitution/ConcurrentCompetence.lean#L177); [`suspended_concurrent_provision_must_be_certified_contrary`](Leis/Constitution/ConcurrentCompetence.lean#L181); [`qualified_state_provision_effective_before_federal_supervenience`](Leis/Constitution/ConcurrentCompetence.lean#L195); [`compatible_state_provision_remains_effective_at_federal_start`](Leis/Constitution/ConcurrentCompetence.lean#L204); [`conflicting_state_provision_suspended_at_federal_start`](Leis/Constitution/ConcurrentCompetence.lean#L212) |
 | 32 | § 1º: capacidade legislativa estadual do DF para a via de autorização do art. 22; demais competências e dispositivos pendentes | [`federal_district_has_state_legislative_capacity_for_art22`](Leis/Constitution/LegislativeCompetence.lean#L182) |
+| 34 | fundamentos materiais de intervenção da União em Estados/DF, com duração estrita da dívida fundada e fatos certificados; decreto e condições detalhadas pendentes | [`exactly_two_years_insufficient_for_art34_debt_ground`](Leis/Constitution/FederalInterventionGrounds.lean#L122); [`force_majeure_blocks_state_funded_debt_ground`](Leis/Constitution/FederalInterventionGrounds.lean#L128); [`art34_debt_duration_implies_art35_duration`](Leis/Constitution/FederalInterventionGrounds.lean#L137); [`nonconsecutive_default_cannot_supply_state_debt_ground`](Leis/Constitution/FederalInterventionGrounds.lean#L143) |
+| 35 | recorte federal de Municípios em Território: fundamentos e duração da dívida; não formaliza intervenção estadual nem inventa legislação territorial | [`federal_intervention_route_does_not_target_municipality_inside_state`](Leis/Constitution/FederalInterventionGrounds.lean#L117); [`exactly_two_years_sufficient_for_art35_debt_duration`](Leis/Constitution/FederalInterventionGrounds.lean#L125); [`force_majeure_blocks_territory_municipal_debt_ground`](Leis/Constitution/FederalInterventionGrounds.lean#L132) |
 | 47 | caput: quórum de presença e maioria de votos em votação binária | [`no_ordinary_without_attendance`](Leis/Constitution/Voting.lean#L53); [`tied_vote_not_ordinary`](Leis/Constitution/Voting.lean#L58) |
 | 59 | incisos I–VII: sete espécies normativas | [`legislative_instruments_complete`](Leis/Constitution/Legislation.lean#L27); [`seven_legislative_instruments`](Leis/Constitution/Legislation.lean#L31) |
 | 60 | iniciativa e condições modeladas dos §§ 1º–5º; promulgação como tipo | [`amendment_all_rounds_have_attendance`](Leis/Constitution/Amendment.lean#L139); [`intervention_blocks_amendment`](Leis/Constitution/Amendment.lean#L151); [`defense_blocks_amendment`](Leis/Constitution/Amendment.lean#L160); [`siege_blocks_amendment`](Leis/Constitution/Amendment.lean#L169); [`protected_separation_blocks`](Leis/Constitution/Amendment.lean#L178); [`no_same_session_resubmission`](Leis/Constitution/Amendment.lean#L184) |
@@ -103,8 +105,8 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 31 | [linha 1007](sources/constituicao.md#L1007) | texto |
 | CF | 32 | [linha 1021](sources/constituicao.md#L1021) | parcial |
 | CF | 33 | [linha 1033](sources/constituicao.md#L1033) | texto |
-| CF | 34 | [linha 1043](sources/constituicao.md#L1043) | texto |
-| CF | 35 | [linha 1073](sources/constituicao.md#L1073) | texto |
+| CF | 34 | [linha 1043](sources/constituicao.md#L1043) | parcial |
+| CF | 35 | [linha 1073](sources/constituicao.md#L1073) | parcial |
 | CF | 36 | [linha 1083](sources/constituicao.md#L1083) | texto |
 | CF | 37 | [linha 1105](sources/constituicao.md#L1105) | texto |
 | CF | 38 | [linha 1201](sources/constituicao.md#L1201) | texto |

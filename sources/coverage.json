@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 37,
+  "partially_modeled_articles": 39,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 378,
-  "lean_scenarios": 906,
+  "authored_named_theorems": 385,
+  "lean_scenarios": 922,
   "articles": [
     {
       "section": "permanent",
@@ -756,8 +756,19 @@
       "number": "34",
       "start_line": 1043,
       "end_line": 1072,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "fundamentos materiais de intervenção da União em Estados/DF, com duração estrita da dívida fundada e fatos certificados; decreto e condições detalhadas pendentes",
+        "modules": [
+          "FederalInterventionGrounds"
+        ],
+        "theorems": [
+          "exactly_two_years_insufficient_for_art34_debt_ground",
+          "force_majeure_blocks_state_funded_debt_ground",
+          "art34_debt_duration_implies_art35_duration",
+          "nonconsecutive_default_cannot_supply_state_debt_ground"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -765,8 +776,18 @@
       "number": "35",
       "start_line": 1073,
       "end_line": 1082,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "recorte federal de Municípios em Território: fundamentos e duração da dívida; não formaliza intervenção estadual nem inventa legislação territorial",
+        "modules": [
+          "FederalInterventionGrounds"
+        ],
+        "theorems": [
+          "federal_intervention_route_does_not_target_municipality_inside_state",
+          "exactly_two_years_sufficient_for_art35_debt_duration",
+          "force_majeure_blocks_territory_municipal_debt_ground"
+        ]
+      }
     },
     {
       "section": "permanent",
