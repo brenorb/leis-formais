@@ -3,8 +3,8 @@
   "text_articles": 424,
   "partially_modeled_articles": 22,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 156,
-  "lean_scenarios": 261,
+  "authored_named_theorems": 168,
+  "lean_scenarios": 281,
   "articles": [
     {
       "section": "permanent",
@@ -263,10 +263,11 @@
       "end_line": 572,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput e §§ 1º–6º: condições de funcionamento, registro, coligações, desempenho por ciclo e migração partidária; cotas pendentes",
+        "scope": "recortes do caput e §§ 1º–9º: funcionamento, registro, coligações, desempenho por ciclo, migração e cotas de recursos e propaganda",
         "modules": [
           "PartyPerformance",
-          "PoliticalParties"
+          "PoliticalParties",
+          "PartyResourceQuotas"
         ],
         "theorems": [
           "one_third_spread_uses_ceiling",
@@ -280,7 +281,11 @@
           "post2020_proportional_coalition_forbidden",
           "performance_exception_prevents_party_departure_loss",
           "party_consent_prevents_departure_loss",
-          "migration_does_not_change_election_funding_reference"
+          "migration_does_not_change_election_funding_reference",
+          "percentage_floor_iff_ceiling",
+          "campaign_quota_intersection_accounted_once",
+          "one_fund_cannot_compensate_other_women_quota",
+          "thirty_percent_overlap_can_meet_both_funding_floors"
         ]
       }
     },

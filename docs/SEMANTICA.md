@@ -18,6 +18,7 @@ os teoremas recebem o tamanho de cada Casa como parâmetro.
 | Art. 17, § 3º e EC 97/2017 art. 3º | `PartyPerformanceFacts`, `partyPerformanceThresholdMet` | Vias por votos ou cadeiras são alternativas; UF distintas; um terço exige arredondamento para cima; critério definitivo implica o de 2026 | Dados de votos, titulares e distribuição de cadeiras são certificados; não calcula apuração nem concede acesso aos fundos |
 | Art. 17 caput e §§ 1º, 2º e 4º | `PartyOperationFacts`, `partyRegistrationOrderMeetsArt17Paragraph2` | Veda financiamento e subordinação estrangeiros e organização paramilitar; personalidade precede registro; coligações proporcionais vedadas a partir de 2020 | Salvaguardas, fonte dos recursos e requisitos legais são certificados; autonomia interna permanece abstrata |
 | Art. 17 §§ 5º–6º | `PartyDepartureFacts`, `partyDepartureTriggersLossUnderArt17` | Exceção por falta de desempenho protege a migração; anuência e justa causa impedem perda por desfiliação; senador fora desse recorte | Não afasta perdas independentes do mandato; referência de partido não concede verba e não resolve fusão ou incorporação |
+| Art. 17 §§ 7º–9º | `WomenProgramBudget`, `PartyCampaignResourcePlan` | Pisos de 5% e 30% sem arredondar para baixo; participação feminina superior eleva o mínimo; cada fundo tem sua base; interseção de mulheres e pessoas pretas/pardas não duplica orçamento | Bases, candidaturas e gastos certificados; sem prestação de contas, devoluções, aplicação regional, compensações históricas ou regras infraconstitucionais adicionais |
 | Art. 5º, XI e XVI | `HomeEntryContext`, `MeetingContext` | Ordem judicial isolada exige dia; socorro é exceção independente; reunião armada ou que frustre anterior não satisfaz o inciso | Consentimento válido, flagrante, socorro, aviso e demais fatos são certificados; jurisprudência não modelada |
 | Art. 5º, XIX | `associationRestrictionMeetsArt5XIX` | Dissolução compulsória exige decisão final; suspensão exige decisão judicial | Verifica só essas condições, sem procedimento processual |
 | Art. 5º, XXXIX e XL | `criminalLegalityMeetsArt5XXXIX`, `penalTemporalApplicationMeetsArt5XL` | Lei posterior prejudicial não retroage; definição e pena exigem anterioridade; retroatividade benéfica admitida | Tempos são instantes de vigência certificados; benefício ao réu é classificação externa |
@@ -128,3 +129,29 @@ positivos e limites físicos de votos e cadeiras. Identificadores finitos e
 provas de não duplicação impedem contar a mesma UF várias vezes. As UF da
 via de cadeiras têm, cada uma, pelo menos um eleito; o número de UF não pode
 superar o total de deputados informado.
+
+## Cotas de programas, campanhas e propaganda
+
+`PartyResourceQuotas.lean` verifica condições aritméticas do regime atual das
+[ECs 117/2022](../sources/support/emc-117-2022-04-05.md) e
+[133/2024](../sources/support/emc-133-2024-08-22.md). Cada base monetária usa uma
+partição disjunta entre mulheres pretas/pardas, demais mulheres, demais pessoas
+pretas/pardas, outros gastos e valor não alocado. A soma coincide com a base
+certificada. A classificação da candidatura não é inferida pelo programa.
+
+O piso de 30% é controlado separadamente do percentual proporcional de
+candidatas: uma proporção de 40% exige alocação de pelo menos 40%, além do piso.
+FEFC, parcela de campanha do fundo partidário e propaganda são verificados
+individualmente, com a base de candidaturas pertinente certificada em cada caso.
+O [TSE, Resolução 23.607/2019 compilada](https://www.tse.jus.br/legislacao/compilada/res/2019/resolucao-no-23-607-de-17-de-dezembro-de-2019?texto=compilado),
+disciplina essas proporções e o piso para candidaturas negras; sua regulamentação
+integral ainda não está formalizada. O § 9º não é usado para criar piso racial
+de tempo de rádio e televisão.
+
+A interseção pode atender simultaneamente aos dois pisos financeiros: destinar
+30 de uma base de 100 a mulheres pretas/pardas não gasta 60. O modelo prova essa
+possibilidade aritmética sem certificar o enquadramento jurídico de despesas.
+O piso de 5% para programas de participação política usa sua própria base de
+fundo partidário, sem ser confundido com a parcela destinada às campanhas.
+Regras de eficácia e compensações de exercícios anteriores das emendas seguem
+pendentes; o módulo não retroage esses critérios a eleições passadas.

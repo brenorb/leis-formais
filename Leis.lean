@@ -15,3 +15,4 @@ import Leis.Constitution.Nationality
 import Leis.Constitution.PoliticalRights
 import Leis.Constitution.PartyPerformance
 import Leis.Constitution.PoliticalParties
+import Leis.Constitution.PartyResourceQuotas
