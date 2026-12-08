@@ -47,3 +47,4 @@ import Leis.Constitution.AdministrativeGovernance
 import Leis.Constitution.PublicRemunerationRules
 import Leis.Constitution.PublicPayCeiling
 import Leis.Constitution.PublicServicePersonnel
+import Leis.Constitution.PublicServiceCollectiveRights

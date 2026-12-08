@@ -1385,3 +1385,37 @@ de vigência e o sentido jurídico da efetivação são externos; proventos,
 direitos adquiridos de outras espécies e todas as transições previdenciárias
 não são decididos. Caput/ADI 2135, §§ 5º, 7º e 8º e demais partes permanecem
 pendentes, sem declaração de completude do artigo.
+
+### Associação, greve e remuneração na paralisação pública
+
+`PublicServiceCollectiveRights.lean` recorta art. 37 VI–VII e art. 142 § 3º IV.
+O servidor civil qualificado tem associação sindical livre, com a proteção
+contra filiação/permanência forçada já modelada no art. 8º V. O militar das
+Forças Armadas tem proibição própria de sindicalização e greve. Não se
+classifica vínculo funcional automaticamente nem se resolve todo o regime de
+militares estaduais, inativos ou carreiras especiais.
+
+A greve civil ordinária requer regime específico ou aplicação judicial
+qualificada da Lei 7.783/1989, nos termos da decisão dos
+[mandados de injunção de greve](https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=75355&ori=1),
+mais limites aplicáveis e continuidade/necessidades essenciais certificados.
+Não basta aplicar sem qualificação todo o regime privado. O
+[Tema 541](../sources/support/tema-541.md) distingue a vedação da greve na
+segurança pública direta da obrigação de participação do Poder Público em
+mediação instaurada pelo órgão classista nos termos do art. 165 do CPC.
+O reconhecimento da associação sindical civil não implica permissão de greve.
+Quóruns sindicais, avisos, exercício concreto, abusividade, competência e todo
+o procedimento de mediação permanecem pendentes.
+
+O [Tema 531](../sources/support/tema-531.md) é um recorte financeiro próprio:
+no caso ordinário qualificado, desconto e parcela compensada por acordo
+validado somam o valor dos períodos não trabalhados. Compensação positiva
+exige acordo e condições jurídicas de cumprimento certificados. Valores usam
+a mesma base monetária qualificada; não se presume divisor mensal fixo ou
+conversão automática de horas em dinheiro. Nenhum desconto supera a parcela
+não trabalhada. Demonstrado que a greve foi causada por conduta ilícita do
+Poder Público, o desconto é zero; essa exceção não exige compensação como
+condição para afastar o desconto. A prova não declara toda greve abusiva nem
+transforma desconto remuneratório em sanção disciplinar. Outras situações
+judiciais excepcionais e toda a apuração de folha exigem qualificação/modelos
+adicionais; passar pelo recorte não declara licitude integral da paralisação.

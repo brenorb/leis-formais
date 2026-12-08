@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 45,
+  "partially_modeled_articles": 46,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 485,
-  "lean_scenarios": 1267,
+  "authored_named_theorems": 492,
+  "lean_scenarios": 1294,
   "articles": [
     {
       "section": "permanent",
@@ -823,7 +823,7 @@
       "end_line": 1200,
       "semantic_status": "partial",
       "evidence": {
-        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária; X, XIII–XV: reserva de lei, revisão geral com data/índice uniformes, omissão, vinculação, não cascata e irredutibilidade; XI e §§ 9º, 11–12: soma da base, exclusões indenizatórias com transição EC 135, referências e subtetos qualificados",
+        "scope": "caput, I–V, IX e § 2º: princípios, acesso, concurso, prazo e prorrogação, prioridade, comissão/confiança, temporários e consequências com qualificações externas; XVI–XVII e § 10: acumulação de dois vínculos, teto por vínculo e proventos com remuneração pública; § 6º: responsabilidade objetiva da entidade, legitimidade passiva, dolo/culpa no regresso e limites do histórico de pagamentos; § 13: requisitos da readaptação e manutenção da remuneração de origem; XIX–XX: lei específica, fases de constituição de entidades, áreas fundacionais e autorização de expansão da matriz; XXI: rota licitatória/exceção legal, indispensabilidade, igualdade de qualificações e proposta de referência do contrato; XVIII, XXII e §§ 1º, 3º, 8º, 16: publicidade, usuário, acesso protegido, contratos de desempenho, avaliação e integração fazendária; X, XIII–XV: reserva de lei, revisão geral com data/índice uniformes, omissão, vinculação, não cascata e irredutibilidade; XI e §§ 9º, 11–12: soma da base, exclusões indenizatórias com transição EC 135, referências e subtetos qualificados; VI–VII: associação civil, greve, segurança pública, mediação e tratamento financeiro da paralisação",
         "modules": [
           "PublicRecruitment",
           "PublicAccumulation",
@@ -833,7 +833,8 @@
           "PublicProcurement",
           "AdministrativeGovernance",
           "PublicRemunerationRules",
-          "PublicPayCeiling"
+          "PublicPayCeiling",
+          "PublicServiceCollectiveRights"
         ],
         "theorems": [
           "public_administration_principle_catalogue_complete",
@@ -908,7 +909,13 @@
           "paragraph12_unified_limit_does_not_cover_deputies_or_councilors",
           "ceiling_ledger_respects_selected_and_national_limit",
           "personal_advantage_label_does_not_remove_unqualified_payment_from_cap",
-          "capital_support_alone_does_not_establish_paragraph9_payroll_or_operating_condition"
+          "capital_support_alone_does_not_establish_paragraph9_payroll_or_operating_condition",
+          "unqualified_private_strike_law_application_does_not_establish_public_service_regime",
+          "civil_security_union_association_does_not_establish_strike_permission",
+          "public_security_strike_bar_does_not_remove_qualified_mediation_duty",
+          "state_illegality_caused_strike_blocks_wage_deduction",
+          "strike_deduction_cannot_exceed_qualified_unworked_pay",
+          "ordinary_strike_without_qualified_compensation_retains_deduction"
         ]
       }
     },
@@ -2087,8 +2094,16 @@
       "number": "142",
       "start_line": 3173,
       "end_line": 3200,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "§ 3º IV: proibição de sindicalização e greve para militar das Forças Armadas em caso qualificado",
+        "modules": [
+          "PublicServiceCollectiveRights"
+        ],
+        "theorems": [
+          "armed_forces_military_unionization_and_strike_both_barred"
+        ]
+      }
     },
     {
       "section": "permanent",
