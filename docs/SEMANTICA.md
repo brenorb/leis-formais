@@ -246,3 +246,40 @@ O registro reproduzido do CNJ contém metadados históricos que não usamos como
 datas de aprovação ou vigência da súmula: a rastreabilidade dos bytes da fonte
 não certifica a correção de todos os seus metadados. A inclusão destes arquivos
 não aumenta, por si só, a cobertura semântica.
+
+## Remédios constitucionais
+
+`ConstitutionalRemedies.lean` verifica recortes do art. 5º XXI, LXVIII–LXXIV,
+LXXVI e LXXVII. Habeas corpus admite ameaça ou coação já existente à locomoção,
+por ilegalidade ou abuso. Habeas data trata informações do próprio impetrante
+em registros governamentais ou de caráter público. A preferência por via
+sigilosa alternativa é verificada na retificação, sem restringir a consulta.
+O mandado de segurança exige direito líquido e certo certificado e exclui
+matéria juridicamente amparada por HC ou HD; uma falha processual em outra ação
+não muda automaticamente essa classificação.
+
+No mandado coletivo, representação partidária em uma das Casas atende ao
+recorte parlamentar. O funcionamento de pelo menos um ano é aplicado à
+associação; a qualificação jurídica das organizações e a pertinência da demanda
+são certificadas. A autorização individual e a abrangência de toda a categoria
+não são exigidas no modelo, conforme Súmulas 629/630 e
+[aplicação pelo STF](https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=2826).
+A representação associativa geral do XXI tem predicado próprio que exige
+autorização expressa certificada. O modelo não deduz pertinência temática
+partidária da mera presença parlamentar.
+
+A injunção exige nexo entre a falta de regulamentação e a inviabilidade do
+exercício protegido. A ação popular exige cidadania, pedido de anulação e
+lesividade juridicamente certificados. Má-fé comprovada afasta a isenção
+específica de custas e sucumbência, sem ser confundida com ilegitimidade.
+
+A gratuidade de HC/HD independe de insuficiência de recursos; a assistência
+jurídica integral do LXXIV verifica comprovação separadamente. Registro de
+nascimento, certidão de óbito e atos de cidadania têm garantias constitucionais
+próprias. O resultado negativo do predicado de isenção significa apenas que
+esta garantia específica não foi estabelecida: não é uma ordem de cobrança,
+nem afasta gratuidades legais mais amplas.
+
+Permanecem pendentes prazos, competência, resistência administrativa no HD,
+liminares, demais requisitos das leis de regência e a definição integral dos
+fatos jurídicos certificados. Estes predicados não decidem processos reais.

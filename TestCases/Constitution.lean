@@ -6,6 +6,7 @@ import TestCases.PartyResourceQuotas
 import TestCases.EC141WorkTime
 import TestCases.IndividualLabourRights
 import TestCases.SocialCollectiveRights
+import TestCases.ConstitutionalRemedies
 
 namespace Leis.Tests
 
