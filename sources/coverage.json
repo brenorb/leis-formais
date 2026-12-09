@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 51,
+  "partially_modeled_articles": 52,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 542,
-  "lean_scenarios": 1513,
+  "authored_named_theorems": 549,
+  "lean_scenarios": 1544,
   "articles": [
     {
       "section": "permanent",
@@ -1216,8 +1216,22 @@
       "number": "57",
       "start_line": 1617,
       "end_line": 1646,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "caput e §§ 1º–2º: quatro datas nominais, cálculo do primeiro dia útil com prova de minimalidade e condição da aprovação da LDO para interrupção de julho; calendário civil concreto certificado",
+        "modules": [
+          "LegislativeCalendar"
+        ],
+        "theorems": [
+          "business_start_has_zero_transfer",
+          "nonbusiness_start_cannot_have_zero_transfer",
+          "computed_first_business_day_is_business_and_minimal",
+          "qualified_meeting_transfer_uses_first_business_day",
+          "qualified_meeting_transfer_never_anticipates_nominal_date",
+          "july_recess_requires_approval_of_budget_guidelines",
+          "annual_budget_approval_cannot_replace_budget_guidelines"
+        ]
+      }
     },
     {
       "section": "permanent",

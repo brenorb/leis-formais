@@ -1686,3 +1686,33 @@ não instauram processo ou condenam por crime de responsabilidade. Tipificação
 infraconstitucional, imputação subjetiva, provas, defesa, competência de julgamento
 e sanções ainda precisam de modelos próprios. A falta de um certificado bloqueia
 a conclusão formal; não demonstra licitude ou imunidade no caso real.
+
+### Datas legislativas e condição da LDO para o recesso
+
+`LegislativeCalendar.lean` recorta art. 57 caput e §§ 1º–2º. As datas nominais
+são 2/2, 17/7, 1/8 e 22/12. Para reunião juridicamente enquadrada no § 1º,
+a sequência de dias começa na data nominal e contém dias civis consecutivos,
+com dias da semana, feriados aplicáveis e correspondência com uma ordem civil
+certificados. O algoritmo percorre a sequência e retorna o primeiro dia útil.
+A prova por indução garante que o dia encontrado é útil e todos os anteriores
+são não úteis. Data já útil não é adiada; a transferência nunca antecipa a data
+nominal. Se a sequência termina antes de encontrar dia útil, não se aceita
+uma escolha sem suporte: isso não demonstra inexistência de dia útil futuro.
+Não se implementa calendário gregoriano, base de feriados ou agenda anual real.
+
+O § 1º é aplicado à reunião marcada para uma das datas constitucionais,
+conforme o texto preservado. O [guia do Senado](https://www25.senado.leg.br/web/conhecendo-o-senado/guia-parlamentar)
+explica a transferência. A agenda prática pode marcar outras reuniões e
+tratar especificamente o encerramento; a presente prova não qualifica toda
+última sessão real como reunião marcada para a data do § 1º. O certificado
+explicita esse enquadramento, sem alterar silenciosamente as datas da fonte.
+
+O recesso de julho exige aprovação do projeto de LDO pelo Congresso, com
+identidade e sessão aplicáveis certificadas. Projeto pendente, LOA aprovada ou
+PPA aprovado não substituem essa condição. Não se acrescenta sanção/promulgação
+como requisito textual do § 2º. O [guia da Câmara sobre recesso](https://www2.camara.leg.br/comunicacao/assessoria-de-imprensa/guia-para-jornalistas/recesso-dos-deputados)
+distingue a interrupção de julho. Essa condição não é uma formalização completa
+da tramitação orçamentária do art. 166 nem autoriza qualquer interrupção em
+qualquer data. Sede, sessões conjuntas, preparatórias, Mesas e convocação
+extraordinária exigem recortes adicionais. Não se deduz automaticamente daqui
+a suspensão do relógio de medidas provisórias ou outros prazos regimentais.

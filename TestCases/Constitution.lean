@@ -41,6 +41,7 @@ import TestCases.PublicServiceTransitions
 import TestCases.FederalCongressComposition
 import TestCases.ParliamentaryCommittees
 import TestCases.ParliamentaryOversight
+import TestCases.LegislativeCalendar
 
 namespace Leis.Tests
 

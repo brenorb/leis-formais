@@ -184,6 +184,11 @@
     "modules": ["ParliamentaryOversight"],
     "theorems": ["justified_absence_excludes_art50_absence_ground", "art50_unjustified_absence_fails_attendance_recut", "voluntary_minister_initiative_does_not_replace_board_agreement", "timely_truthful_information_excludes_art50_written_ground", "early_qualified_refusal_does_not_wait_for_thirty_days", "late_reply_does_not_supply_timely_information", "overdue_unanswered_request_has_qualified_constitutional_ground"]
   },
+  "57": {
+    "scope": "caput e §§ 1º–2º: quatro datas nominais, cálculo do primeiro dia útil com prova de minimalidade e condição da aprovação da LDO para interrupção de julho; calendário civil concreto certificado",
+    "modules": ["LegislativeCalendar"],
+    "theorems": ["business_start_has_zero_transfer", "nonbusiness_start_cannot_have_zero_transfer", "computed_first_business_day_is_business_and_minimal", "qualified_meeting_transfer_uses_first_business_day", "qualified_meeting_transfer_never_anticipates_nominal_date", "july_recess_requires_approval_of_budget_guidelines", "annual_budget_approval_cannot_replace_budget_guidelines"]
+  },
   "58": {
     "scope": "§ 2º I: recurso de um décimo da Casa e dispensa regimental de plenário com deliberação ordinária da comissão; § 3º: um terço separado por Casa, fato determinado, prazo e limites de atos próprios de CPI e encaminhamento ao MP",
     "modules": ["ParliamentaryCommittees"],
