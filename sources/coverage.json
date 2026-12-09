@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 49,
+  "partially_modeled_articles": 50,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 523,
-  "lean_scenarios": 1418,
+  "authored_named_theorems": 535,
+  "lean_scenarios": 1468,
   "articles": [
     {
       "section": "permanent",
@@ -1211,8 +1211,27 @@
       "number": "58",
       "start_line": 1649,
       "end_line": 1670,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "§ 2º I: recurso de um décimo da Casa e dispensa regimental de plenário com deliberação ordinária da comissão; § 3º: um terço separado por Casa, fato determinado, prazo e limites de atos próprios de CPI e encaminhamento ao MP",
+        "modules": [
+          "ParliamentaryCommittees"
+        ],
+        "theorems": [
+          "one_third_signatures_use_ceiling",
+          "one_tenth_signatures_use_ceiling",
+          "repeated_identity_cannot_supply_cpi_signatures",
+          "effective_one_tenth_appeal_blocks_committee_conclusive_decision",
+          "joint_cpi_requires_one_third_in_each_house",
+          "joint_cpi_cannot_replace_missing_senate_support_with_chamber_support",
+          "composition_checked_joint_cpi_preserves_each_house_threshold",
+          "cpi_fixed_term_cannot_exceed_legislature",
+          "cpi_act_within_own_authority_requires_unexpired_term",
+          "cpi_cannot_order_telephone_interception_by_own_authority",
+          "cpi_cannot_impose_criminal_or_civil_sentence",
+          "appropriate_cpi_findings_require_prosecutor_referral"
+        ]
+      }
     },
     {
       "section": "permanent",

@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 49 / 424 |
+| Artigos com algum modelo semântico parcial | 50 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 523 |
-| Cenários Lean positivos e negativos | 1418 |
+| Teoremas nomeados escritos nos módulos semânticos | 535 |
+| Cenários Lean positivos e negativos | 1468 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -61,6 +61,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | 45 | eleição proporcional, limites de deputados por Estado/DF, quatro por Território e base legal/populacional com condições temporais certificadas; repartição populacional pendente | [`territory_representation_requires_four_deputies_and_no_senators`](Leis/Constitution/FederalCongressComposition.lean#L44) |
 | 46 | três senadores por Estado/DF, eleição majoritária, mandato de oito anos, renovação alternada quadrienal e dois suplentes; soma senatorial derivada do cadastro | [`represented_unit_senate_sum_equals_three_per_state_or_df`](Leis/Constitution/FederalCongressComposition.lean#L102); [`qualified_congress_senate_size_is_three_times_represented_units`](Leis/Constitution/FederalCongressComposition.lean#L117); [`twenty_seven_represented_units_give_eighty_one_senators`](Leis/Constitution/FederalCongressComposition.lean#L122); [`successive_senate_renewal_quantities_sum_to_three_per_unit`](Leis/Constitution/FederalCongressComposition.lean#L185); [`senate_renewal_returns_to_phase_after_two_elections`](Leis/Constitution/FederalCongressComposition.lean#L188); [`senatorial_ticket_requires_two_alternates`](Leis/Constitution/FederalCongressComposition.lean#L204) |
 | 47 | caput: quórum de presença e maioria de votos em votação binária | [`no_ordinary_without_attendance`](Leis/Constitution/Voting.lean#L53); [`tied_vote_not_ordinary`](Leis/Constitution/Voting.lean#L58) |
+| 58 | § 2º I: recurso de um décimo da Casa e dispensa regimental de plenário com deliberação ordinária da comissão; § 3º: um terço separado por Casa, fato determinado, prazo e limites de atos próprios de CPI e encaminhamento ao MP | [`one_third_signatures_use_ceiling`](Leis/Constitution/ParliamentaryCommittees.lean#L19); [`one_tenth_signatures_use_ceiling`](Leis/Constitution/ParliamentaryCommittees.lean#L23); [`repeated_identity_cannot_supply_cpi_signatures`](Leis/Constitution/ParliamentaryCommittees.lean#L46); [`effective_one_tenth_appeal_blocks_committee_conclusive_decision`](Leis/Constitution/ParliamentaryCommittees.lean#L77); [`joint_cpi_requires_one_third_in_each_house`](Leis/Constitution/ParliamentaryCommittees.lean#L120); [`joint_cpi_cannot_replace_missing_senate_support_with_chamber_support`](Leis/Constitution/ParliamentaryCommittees.lean#L126); [`composition_checked_joint_cpi_preserves_each_house_threshold`](Leis/Constitution/ParliamentaryCommittees.lean#L136); [`cpi_fixed_term_cannot_exceed_legislature`](Leis/Constitution/ParliamentaryCommittees.lean#L144); [`cpi_act_within_own_authority_requires_unexpired_term`](Leis/Constitution/ParliamentaryCommittees.lean#L183); [`cpi_cannot_order_telephone_interception_by_own_authority`](Leis/Constitution/ParliamentaryCommittees.lean#L187); [`cpi_cannot_impose_criminal_or_civil_sentence`](Leis/Constitution/ParliamentaryCommittees.lean#L194); [`appropriate_cpi_findings_require_prosecutor_referral`](Leis/Constitution/ParliamentaryCommittees.lean#L213) |
 | 59 | incisos I–VII: sete espécies normativas | [`legislative_instruments_complete`](Leis/Constitution/Legislation.lean#L27); [`seven_legislative_instruments`](Leis/Constitution/Legislation.lean#L31) |
 | 60 | iniciativa e condições modeladas dos §§ 1º–5º; promulgação como tipo | [`amendment_all_rounds_have_attendance`](Leis/Constitution/Amendment.lean#L139); [`intervention_blocks_amendment`](Leis/Constitution/Amendment.lean#L151); [`defense_blocks_amendment`](Leis/Constitution/Amendment.lean#L160); [`siege_blocks_amendment`](Leis/Constitution/Amendment.lean#L169); [`protected_separation_blocks`](Leis/Constitution/Amendment.lean#L178); [`no_same_session_resubmission`](Leis/Constitution/Amendment.lean#L184) |
 | 61 | legitimados, iniciativa reservada presidencial (§ 1º) e requisitos numéricos da iniciativa popular (§ 2º) | [`popular_initiative_requires_five_states`](Leis/Constitution/Legislation.lean#L104); [`below_one_percent_blocks`](Leis/Constitution/Legislation.lean#L108); [`insufficient_states_blocks`](Leis/Constitution/Legislation.lean#L115); [`insufficient_local_signatures_blocks`](Leis/Constitution/Legislation.lean#L127); [`reserved_subject_requires_president`](Leis/Constitution/LawInitiative.lean#L38); [`citizen_petition_cannot_override_presidential_reservation`](Leis/Constitution/LawInitiative.lean#L43); [`citizen_introduction_requires_qualifying_petition`](Leis/Constitution/LawInitiative.lean#L95); [`introduced_promulgated_bill_preserves_bicameral_approval`](Leis/Constitution/LawInitiative.lean#L117) |
@@ -139,7 +140,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 55 | [linha 1581](sources/constituicao.md#L1581) | texto |
 | CF | 56 | [linha 1603](sources/constituicao.md#L1603) | texto |
 | CF | 57 | [linha 1617](sources/constituicao.md#L1617) | texto |
-| CF | 58 | [linha 1649](sources/constituicao.md#L1649) | texto |
+| CF | 58 | [linha 1649](sources/constituicao.md#L1649) | parcial |
 | CF | 59 | [linha 1675](sources/constituicao.md#L1675) | parcial |
 | CF | 60 | [linha 1695](sources/constituicao.md#L1695) | parcial |
 | CF | 61 | [linha 1723](sources/constituicao.md#L1723) | parcial |

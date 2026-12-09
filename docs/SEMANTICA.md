@@ -1589,3 +1589,53 @@ qualificada contém dois suplentes distintos entre si e do titular. São recorte
 da eleição regular: vacância, substituição, afastamentos e perda de mandato
 precisam de modelos próprios. Os testes usam dados esquemáticos explicitamente
 hipotéticos, incluindo uma tramitação até a promulgação com esses denominadores.
+
+### Comissões: recurso ao plenário e investigação parlamentar
+
+`ParliamentaryCommittees.lean` recorta art. 58 § 2º I e § 3º. Assinaturas
+são listas de identidades finitas dos membros de cada Casa; repetição impede
+a qualificação e cadastro/autenticidade exigem certificação. Um terço e um
+décimo usam desigualdades inteiras com arredondamento para cima provado.
+Casa sem membros não fornece apoio válido. CPI mista exige um terço em cada
+Casa; somar assinaturas das Casas não supre insuficiência em uma delas.
+`CompositionCheckedInquiry` usa os totais derivados da composição qualificada.
+CPI de uma Casa exige as assinaturas dessa Casa, sem transferir o requisito
+para a outra. Situações de retirada de assinaturas e sua referência temporal
+permanecem na qualificação externa do registro.
+
+O recurso do § 2º I exige um décimo dos membros da Casa, tempestividade e
+forma aplicáveis. Recurso eficaz impede a dispensa do plenário. A lista de
+recursos exige registro completo e janela encerrada; ausência em lista aberta
+não comprova ausência de recurso. A decisão ordinária da comissão depende de
+maioria de votos com presença da maioria absoluta dos membros da comissão,
+com denominador distinto do recurso. Matéria, dispensa regimental, constituição
+e proporcionalidade partidária tanto quanto possível são certificadas. Não se
+reproduz todo regimento nem se acrescenta essa via conclusiva ao autômato de
+votações plenárias de `BillProcedure`; integrar as duas vias é trabalho pendente.
+
+A criação de CPI exige fato determinado e competência federal qualificados,
+prazo certo positivo e relógio comum certificado. O teto da legislatura usa
+[Lei 1.579/1952, art. 5º § 2º](../sources/support/lei-1579-1952-03-18.md),
+com condições de encerramento e prorrogação da sessão legislativa ainda
+certificadas, sem algoritmo completo de prorrogação. Os limites finais são
+instantes exclusivos, qualificados com o calendário aplicável. Não se acrescenta
+aprovação da maioria aos requisitos constitucionais da minoria, conforme
+[MS 37.760, decisão do STF](https://www.stf.jus.br/arquivo/cms/noticiaNoticiaStf/anexo/MS37760decisaoMRB.pdf).
+A satisfação do predicado não executa por si a criação ou instalação real.
+
+Atos sob autoridade própria da CPI requerem comissão instalada e funcionando,
+intervalo vigente, pertinência, necessidade, motivação, decisão competente,
+procedimento, garantias e sigilo certificados. Os tipos admitidos neste recorte
+são documentos, testemunha qualificada e registros bancários/fiscais/telefônicos
+pretéritos. A distinção entre registros e interceptação segue o
+[Informativo 217 do STF](https://www.stf.jus.br/arquivo/informativo/documento/informativo217.htm).
+Interceptação, busca domiciliar não consentida, prisão preventiva,
+indisponibilidade patrimonial, proibição de viagem e sentença não se tornam
+poderes próprios da CPI. O [MS 23.652](https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?classe=MS&numero=23652)
+explicita essas limitações. Solicitar medida ao juízo competente, previsto no
+art. 3º-A da Lei 1.579, não equivale a decretá-la. Flagrante, consentimento
+válido para ingresso, condução, direito ao silêncio e outras diligências
+precisam de recortes próprios; um tipo não listado não é declarado ilícito em
+todos os contextos. Encaminhamento das conclusões ao MP é exigido quando
+apropriado, sem equivaler a condenação ou obrigar denúncia. Não se modela ainda
+todo o fluxo de relatórios da lei, os §§ 1º e 4º ou as demais atribuições do § 2º.

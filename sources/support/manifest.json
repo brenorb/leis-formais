@@ -184,6 +184,14 @@
       "bytes": 3197,
       "encoding": "utf-8",
       "purpose": "Arts. 37 §§ 4º–5º e 15 V: referência complementar de improbidade, transições e prescrição; texto integral preservado, formalização ainda parcial."
+    },
+    {
+      "local_path": "lei-1579-1952-03-18.md",
+      "upstream_path": "federal/leis-ordinarias/1952/lei-1579-1952-03-18.md",
+      "git_blob_sha1": "0a8476aa1fa730a5205a442f8b8aac1652eb5aa7",
+      "sha256": "04058a96d95418658329ebacf02b1797959acd7bac01eea64e44ad702ab2991e",
+      "bytes": 4945,
+      "purpose": "Referência complementar ao art. 58 § 3º da CF: poderes investigatórios, limites e duração dentro da legislatura, especialmente arts. 3º-A e 5º § 2º."
     }
   ]
 }
