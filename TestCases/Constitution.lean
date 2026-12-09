@@ -40,6 +40,7 @@ import TestCases.AdministrativeImprobity
 import TestCases.PublicServiceTransitions
 import TestCases.FederalCongressComposition
 import TestCases.ParliamentaryCommittees
+import TestCases.ParliamentaryOversight
 
 namespace Leis.Tests
 

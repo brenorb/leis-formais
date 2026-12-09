@@ -53,3 +53,4 @@ import Leis.Constitution.AdministrativeImprobity
 import Leis.Constitution.PublicServiceTransitions
 import Leis.Constitution.FederalCongressComposition
 import Leis.Constitution.ParliamentaryCommittees
+import Leis.Constitution.ParliamentaryOversight

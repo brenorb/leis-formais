@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 50,
+  "partially_modeled_articles": 51,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 535,
-  "lean_scenarios": 1468,
+  "authored_named_theorems": 542,
+  "lean_scenarios": 1513,
   "articles": [
     {
       "section": "permanent",
@@ -1139,8 +1139,22 @@
       "number": "50",
       "start_line": 1475,
       "end_line": 1480,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "convocação e comparecimento pessoal ou justificação, via voluntária ministerial, pedido escrito pela Mesa e fundamentos distintos de recusa, falsidade e falta de atendimento em trinta dias; processo de responsabilização pendente",
+        "modules": [
+          "ParliamentaryOversight"
+        ],
+        "theorems": [
+          "justified_absence_excludes_art50_absence_ground",
+          "art50_unjustified_absence_fails_attendance_recut",
+          "voluntary_minister_initiative_does_not_replace_board_agreement",
+          "timely_truthful_information_excludes_art50_written_ground",
+          "early_qualified_refusal_does_not_wait_for_thirty_days",
+          "late_reply_does_not_supply_timely_information",
+          "overdue_unanswered_request_has_qualified_constitutional_ground"
+        ]
+      }
     },
     {
       "section": "permanent",

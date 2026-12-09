@@ -1639,3 +1639,50 @@ precisam de recortes próprios; um tipo não listado não é declarado ilícito 
 todos os contextos. Encaminhamento das conclusões ao MP é exigido quando
 apropriado, sem equivaler a condenação ou obrigar denúncia. Não se modela ainda
 todo o fluxo de relatórios da lei, os §§ 1º e 4º ou as demais atribuições do § 2º.
+
+### Fiscalização: comparecimento e informação escrita
+
+`ParliamentaryOversight.lean` recorta art. 50 e a convocação ministerial do
+art. 58 § 2º III. Os destinatários do caput distinguem Ministro de Estado,
+titular de órgão diretamente subordinado à Presidência e Presidente do Comitê
+Gestor do IBS, este já incluído pela EC 132 na edição preservada. Enquadramento
+concreto da autoridade, competência, assunto previamente determinado, regular
+expedição e ciência são certificados. A mera condição de agente público não
+inclui alguém no rol. Convite, solicitação de depoimento e poderes de CPI são
+vias diferentes, não decididas pela exclusão do rol do art. 50.
+
+A convocação exige atuação da Casa ou comissão competente, inclusive comissão
+mista com competência e procedimento especificamente qualificados. Membro
+isolado ou Mesa atuando apenas em nome próprio não substituem a deliberação
+do órgão competente; a execução administrativa de convocação aprovada não
+é negada. Comparecimento pessoal, representante e ausência são distintos.
+Justificação adequada afasta o fundamento específico de ausência injustificada;
+a presença de representante, isoladamente, não é comparecimento pessoal.
+Ainda é preciso qualificar se o comparecimento era devido naquela ocasião.
+O modelo não presume que presença pessoal esgote todos os deveres de resposta.
+
+A via voluntária do § 1º é específica para ministros, por iniciativa própria,
+mediante entendimentos com a Mesa e assunto relevante do Ministério. O pedido
+escrito do § 2º é encaminhado pela Mesa da Câmara ou do Senado; requerimento
+individual ou de comissão não se confunde com esse encaminhamento. São
+certificados pertinência, forma escrita, recebimento e condições regimentais.
+A [Constituição e o Supremo, art. 50](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=50&abrirBase=CF)
+registra o controle parlamentar e seus limites.
+
+O relógio de trinta dias é próprio da informação escrita e precisa ser
+juridicamente qualificado; não se reutiliza o relógio de quinze dias úteis
+do veto. Não se implementam calendário, ciência real, suspensão ou prorrogação
+concreta do prazo. Resposta registrada não pode estar no futuro do relógio.
+Atendimento adequado no índice 30 é tempestivo; falta de atendimento passa a
+compor o fundamento temporal no índice 31. Resposta posterior não apaga essa
+falta. Recusa qualificada é uma hipótese autônoma que não espera o prazo.
+Informação falsa qualificada também é autônoma. Informação não avaliada difere
+de informação verdadeira e de falsa; o desconhecimento não comprova atendimento
+integral nem, sozinho, falsidade. Resposta tempestiva adequada e verdadeira,
+sem recusa, exclui as três hipóteses neste recorte.
+
+Esses predicados classificam fatos constitucionais sob hipóteses explícitas;
+não instauram processo ou condenam por crime de responsabilidade. Tipificação
+infraconstitucional, imputação subjetiva, provas, defesa, competência de julgamento
+e sanções ainda precisam de modelos próprios. A falta de um certificado bloqueia
+a conclusão formal; não demonstra licitude ou imunidade no caso real.
