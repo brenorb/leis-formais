@@ -38,6 +38,7 @@ import TestCases.PublicServiceCollectiveRights
 import TestCases.DisabilityPublicAccess
 import TestCases.AdministrativeImprobity
 import TestCases.PublicServiceTransitions
+import TestCases.FederalCongressComposition
 
 namespace Leis.Tests
 

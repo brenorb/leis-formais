@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 46 / 424 |
+| Artigos com algum modelo semântico parcial | 49 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 515 |
-| Cenários Lean positivos e negativos | 1377 |
+| Teoremas nomeados escritos nos módulos semânticos | 523 |
+| Cenários Lean positivos e negativos | 1418 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -57,6 +57,9 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | 38 | I–V: afastamento por mandato, opção remuneratória de prefeito/vereador, contagem de tempo e permanência no RPPS de origem | [`mayor_mandate_requires_leave_despite_schedule_compatibility`](Leis/Constitution/PublicAccumulation.lean#L167); [`incompatible_councilor_has_mayor_leave_and_pay_choice`](Leis/Constitution/PublicAccumulation.lean#L170); [`compatible_councilor_keeps_public_job_and_both_remunerations`](Leis/Constitution/PublicAccumulation.lean#L173); [`elected_mandate_leave_does_not_count_for_merit_promotion`](Leis/Constitution/PublicAccumulation.lean#L187); [`election_does_not_authorize_switching_origin_rpps`](Leis/Constitution/PublicAccumulation.lean#L197) |
 | 39 | §§ 1º–4º, 6º e 9º: critérios, escolas/promoção, direitos remissivos, núcleo mensal do subsídio, publicação anual e incorporação com transição EC 103 | [`school_course_alone_does_not_establish_all_promotion_requirements`](Leis/Constitution/PublicServicePersonnel.lean#L39); [`public_service_vacation_pay_retains_constitutional_third`](Leis/Constitution/PublicServicePersonnel.lean#L68); [`positive_monthly_gratification_does_not_fit_single_parcel_subsidy`](Leis/Constitution/PublicServicePersonnel.lean#L94); [`annual_pay_publication_must_cover_every_qualified_post`](Leis/Constitution/PublicServicePersonnel.lean#L130); [`temporary_advantage_incorporation_after_ec103_cutoff_blocked`](Leis/Constitution/PublicServicePersonnel.lean#L160) |
 | 41 | caput e §§ 1º–4º: aquisição de estabilidade, rotas de perda, reintegração, ocupante estável e disponibilidade; art. 169 permanece qualificado externamente | [`stability_acquisition_requires_three_effective_civil_years`](Leis/Constitution/PublicServiceStability.lean#L29); [`three_years_alone_do_not_substitute_special_assessment`](Leis/Constitution/PublicServiceStability.lean#L33); [`generic_assessment_without_purpose_specific_commission_insufficient`](Leis/Constitution/PublicServiceStability.lean#L38); [`stable_position_judicial_loss_requires_final_judgment`](Leis/Constitution/PublicServiceStability.lean#L77); [`administrative_stable_position_loss_requires_full_defense`](Leis/Constitution/PublicServiceStability.lean#L82); [`performance_stable_position_loss_requires_complementary_law_and_defense`](Leis/Constitution/PublicServiceStability.lean#L89); [`qualified_judicial_dismissal_invalidation_requires_reinstatement`](Leis/Constitution/PublicServiceStability.lean#L128); [`stable_current_occupant_does_not_block_reinstatement`](Leis/Constitution/PublicServiceStability.lean#L135); [`abolished_stable_position_awaiting_reuse_requires_paid_availability`](Leis/Constitution/PublicServiceStability.lean#L155) |
+| 44 | Casas distintas, duração civil exata da legislatura e composição certificada conectada aos denominadores de histórico bicameral | [`composition_checked_promulgated_bill_retains_bicameral_text_approval`](Leis/Constitution/FederalCongressComposition.lean#L136) |
+| 45 | eleição proporcional, limites de deputados por Estado/DF, quatro por Território e base legal/populacional com condições temporais certificadas; repartição populacional pendente | [`territory_representation_requires_four_deputies_and_no_senators`](Leis/Constitution/FederalCongressComposition.lean#L44) |
+| 46 | três senadores por Estado/DF, eleição majoritária, mandato de oito anos, renovação alternada quadrienal e dois suplentes; soma senatorial derivada do cadastro | [`represented_unit_senate_sum_equals_three_per_state_or_df`](Leis/Constitution/FederalCongressComposition.lean#L102); [`qualified_congress_senate_size_is_three_times_represented_units`](Leis/Constitution/FederalCongressComposition.lean#L117); [`twenty_seven_represented_units_give_eighty_one_senators`](Leis/Constitution/FederalCongressComposition.lean#L122); [`successive_senate_renewal_quantities_sum_to_three_per_unit`](Leis/Constitution/FederalCongressComposition.lean#L185); [`senate_renewal_returns_to_phase_after_two_elections`](Leis/Constitution/FederalCongressComposition.lean#L188); [`senatorial_ticket_requires_two_alternates`](Leis/Constitution/FederalCongressComposition.lean#L204) |
 | 47 | caput: quórum de presença e maioria de votos em votação binária | [`no_ordinary_without_attendance`](Leis/Constitution/Voting.lean#L53); [`tied_vote_not_ordinary`](Leis/Constitution/Voting.lean#L58) |
 | 59 | incisos I–VII: sete espécies normativas | [`legislative_instruments_complete`](Leis/Constitution/Legislation.lean#L27); [`seven_legislative_instruments`](Leis/Constitution/Legislation.lean#L31) |
 | 60 | iniciativa e condições modeladas dos §§ 1º–5º; promulgação como tipo | [`amendment_all_rounds_have_attendance`](Leis/Constitution/Amendment.lean#L139); [`intervention_blocks_amendment`](Leis/Constitution/Amendment.lean#L151); [`defense_blocks_amendment`](Leis/Constitution/Amendment.lean#L160); [`siege_blocks_amendment`](Leis/Constitution/Amendment.lean#L169); [`protected_separation_blocks`](Leis/Constitution/Amendment.lean#L178); [`no_same_session_resubmission`](Leis/Constitution/Amendment.lean#L184) |
@@ -122,9 +125,9 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 41 | [linha 1323](sources/constituicao.md#L1323) | parcial |
 | CF | 42 | [linha 1343](sources/constituicao.md#L1343) | texto |
 | CF | 43 | [linha 1353](sources/constituicao.md#L1353) | texto |
-| CF | 44 | [linha 1383](sources/constituicao.md#L1383) | texto |
-| CF | 45 | [linha 1387](sources/constituicao.md#L1387) | texto |
-| CF | 46 | [linha 1393](sources/constituicao.md#L1393) | texto |
+| CF | 44 | [linha 1383](sources/constituicao.md#L1383) | parcial |
+| CF | 45 | [linha 1387](sources/constituicao.md#L1387) | parcial |
+| CF | 46 | [linha 1393](sources/constituicao.md#L1393) | parcial |
 | CF | 47 | [linha 1401](sources/constituicao.md#L1401) | parcial |
 | CF | 48 | [linha 1405](sources/constituicao.md#L1405) | texto |
 | CF | 49 | [linha 1437](sources/constituicao.md#L1437) | texto |

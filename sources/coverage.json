@@ -1,10 +1,10 @@
 {
   "source_sha256": "32619869bc81b4eb97e0ec344daa7295fe581701a8e7804a5bf5039ec4f71774",
   "text_articles": 424,
-  "partially_modeled_articles": 46,
+  "partially_modeled_articles": 49,
   "fully_modeled_articles": 0,
-  "authored_named_theorems": 515,
-  "lean_scenarios": 1377,
+  "authored_named_theorems": 523,
+  "lean_scenarios": 1418,
   "articles": [
     {
       "section": "permanent",
@@ -1047,8 +1047,16 @@
       "number": "44",
       "start_line": 1383,
       "end_line": 1386,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "Casas distintas, duração civil exata da legislatura e composição certificada conectada aos denominadores de histórico bicameral",
+        "modules": [
+          "FederalCongressComposition"
+        ],
+        "theorems": [
+          "composition_checked_promulgated_bill_retains_bicameral_text_approval"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -1056,8 +1064,16 @@
       "number": "45",
       "start_line": 1387,
       "end_line": 1392,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "eleição proporcional, limites de deputados por Estado/DF, quatro por Território e base legal/populacional com condições temporais certificadas; repartição populacional pendente",
+        "modules": [
+          "FederalCongressComposition"
+        ],
+        "theorems": [
+          "territory_representation_requires_four_deputies_and_no_senators"
+        ]
+      }
     },
     {
       "section": "permanent",
@@ -1065,8 +1081,21 @@
       "number": "46",
       "start_line": 1393,
       "end_line": 1400,
-      "semantic_status": "text_only",
-      "evidence": null
+      "semantic_status": "partial",
+      "evidence": {
+        "scope": "três senadores por Estado/DF, eleição majoritária, mandato de oito anos, renovação alternada quadrienal e dois suplentes; soma senatorial derivada do cadastro",
+        "modules": [
+          "FederalCongressComposition"
+        ],
+        "theorems": [
+          "represented_unit_senate_sum_equals_three_per_state_or_df",
+          "qualified_congress_senate_size_is_three_times_represented_units",
+          "twenty_seven_represented_units_give_eighty_one_senators",
+          "successive_senate_renewal_quantities_sum_to_three_per_unit",
+          "senate_renewal_returns_to_phase_after_two_elections",
+          "senatorial_ticket_requires_two_alternates"
+        ]
+      }
     },
     {
       "section": "permanent",

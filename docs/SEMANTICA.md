@@ -1552,3 +1552,40 @@ concedida até o marco de vigência, não apenas à aposentadoria antiga ou a
 expectativa de complemento. A proteção temporal não convalida direito ilegal.
 Ordens civis são comuns e certificadas, sem conversão fixa em dias. Não se
 calcula benefício ou se declara inteiro o regime de previdência complementar.
+
+### Composição do Congresso e base das votações
+
+`FederalCongressComposition.lean` recorta arts. 44–46. As Casas são distintas
+no cadastro, com Câmara e Senado presentes. Cada Estado/DF tem três senadores,
+eleição majoritária para o Senado e proporcional para deputados, com limites
+de oito a setenta. Território tem quatro deputados e não entra na representação
+senatorial. Identidades das unidades não se repetem e há um DF. Existência,
+integralidade do cadastro e situação constitucional das unidades são fatos
+certificados; um cadastro hipotético não comprova a composição brasileira atual.
+
+A distribuição de deputados exige base em lei complementar, população e
+condições temporais/judiciais aplicáveis certificadas. Lei ordinária ou resolução
+eleitoral isolada não substitui essa base. O modelo não calcula proporcionalidade
+populacional, distribuição de vagas partidárias ou a apuração eleitoral; não
+fixa o total da Câmara como constante constitucional. A
+[Constituição anotada do TSE](https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil)
+registra condições judiciais de aplicação do art. 45, inclusive ADO 38. A edição
+constitucional preservada permanece a mesma; não se importam mudanças da página
+atual para o snapshot sem controle de versão.
+
+A soma dos senadores é provada por indução sobre o cadastro: três por unidade
+representada, sem senadores para Territórios. Com 27 unidades representadas,
+deriva-se 81. `CompositionCheckedBillHistory` combina a composição qualificada
+com o histórico bicameral já existente: os totais de cada Casa alimentam os
+denominadores das votações, e promulgação alcançada preserva aprovação do mesmo
+texto por ambas. Esse vínculo não resolve iniciativa, elegibilidade, todos os
+vícios de tramitação ou outras condições de validade material de cada lei.
+
+Duração da legislatura e mandato senatorial exigem respectivamente quatro e oito
+anos civis exatos, com qualificação temporal, sem conversão fixa em dias. A
+renovação senatorial alterna um e dois assentos por unidade a cada quatro anos;
+duas renovações somam três e devolvem a fase original. Cada chapa senatorial
+qualificada contém dois suplentes distintos entre si e do titular. São recortes
+da eleição regular: vacância, substituição, afastamentos e perda de mandato
+precisam de modelos próprios. Os testes usam dados esquemáticos explicitamente
+hipotéticos, incluindo uma tramitação até a promulgação com esses denominadores.

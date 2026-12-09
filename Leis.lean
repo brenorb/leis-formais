@@ -51,3 +51,4 @@ import Leis.Constitution.PublicServiceCollectiveRights
 import Leis.Constitution.DisabilityPublicAccess
 import Leis.Constitution.AdministrativeImprobity
 import Leis.Constitution.PublicServiceTransitions
+import Leis.Constitution.FederalCongressComposition

@@ -43,7 +43,7 @@ inductive GeneralLawInitiator where
 inductive House where
   | chamber
   | senate
-  deriving DecidableEq, BEq, Repr
+  deriving DecidableEq, BEq, ReflBEq, LawfulBEq, Repr
 
 def House.other : House → House
   | .chamber => .senate

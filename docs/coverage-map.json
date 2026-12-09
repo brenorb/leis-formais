@@ -159,6 +159,21 @@
     "modules": ["PublicServiceStability"],
     "theorems": ["stability_acquisition_requires_three_effective_civil_years", "three_years_alone_do_not_substitute_special_assessment", "generic_assessment_without_purpose_specific_commission_insufficient", "stable_position_judicial_loss_requires_final_judgment", "administrative_stable_position_loss_requires_full_defense", "performance_stable_position_loss_requires_complementary_law_and_defense", "qualified_judicial_dismissal_invalidation_requires_reinstatement", "stable_current_occupant_does_not_block_reinstatement", "abolished_stable_position_awaiting_reuse_requires_paid_availability"]
   },
+  "44": {
+    "scope": "Casas distintas, duração civil exata da legislatura e composição certificada conectada aos denominadores de histórico bicameral",
+    "modules": ["FederalCongressComposition"],
+    "theorems": ["composition_checked_promulgated_bill_retains_bicameral_text_approval"]
+  },
+  "45": {
+    "scope": "eleição proporcional, limites de deputados por Estado/DF, quatro por Território e base legal/populacional com condições temporais certificadas; repartição populacional pendente",
+    "modules": ["FederalCongressComposition"],
+    "theorems": ["territory_representation_requires_four_deputies_and_no_senators"]
+  },
+  "46": {
+    "scope": "três senadores por Estado/DF, eleição majoritária, mandato de oito anos, renovação alternada quadrienal e dois suplentes; soma senatorial derivada do cadastro",
+    "modules": ["FederalCongressComposition"],
+    "theorems": ["represented_unit_senate_sum_equals_three_per_state_or_df", "qualified_congress_senate_size_is_three_times_represented_units", "twenty_seven_represented_units_give_eighty_one_senators", "successive_senate_renewal_quantities_sum_to_three_per_unit", "senate_renewal_returns_to_phase_after_two_elections", "senatorial_ticket_requires_two_alternates"]
+  },
   "47": {
     "scope": "caput: quórum de presença e maioria de votos em votação binária",
     "modules": ["Voting"],
