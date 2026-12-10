@@ -258,5 +258,10 @@
     "scope": "§ 3º IV: proibição de sindicalização e greve para militar das Forças Armadas em caso qualificado",
     "modules": ["PublicServiceCollectiveRights"],
     "theorems": ["armed_forces_military_unionization_and_strike_both_barred"]
+  },
+  "145": {
+    "scope": "caput e incisos I–III: catálogo de impostos, taxas e contribuição de melhoria com condições definicionais por inciso e possibilidade de instituição por cada ente; §§ 1º–4º: caráter pessoal sempre que possível com graduação pela capacidade econômica, vedação de base de cálculo própria de impostos, princípios do sistema tributário e busca de atenuação de efeitos regressivos",
+    "modules": ["Taxation"],
+    "theorems": ["caput_tax_kinds_complete", "each_entity_may_institute_each_caput_kind", "caput_fee_requires_qualifying_grounds", "non_divisible_service_does_not_ground_fee", "potential_use_suffices_for_service_fee", "improvement_contribution_requires_public_work", "impersonal_tax_requires_certified_impossibility", "taxpayer_identification_blocked_without_law_or_rights", "fee_with_tax_calculation_base_fails_paragraph2", "tax_system_requires_each_principle", "regression_attenuation_commitment_does_not_assert_achievement"]
   }
 }
