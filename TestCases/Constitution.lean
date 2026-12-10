@@ -42,6 +42,7 @@ import TestCases.FederalCongressComposition
 import TestCases.ParliamentaryCommittees
 import TestCases.ParliamentaryOversight
 import TestCases.LegislativeCalendar
+import TestCases.Taxation
 
 namespace Leis.Tests
 
