@@ -20,3 +20,12 @@ def test_supporting_sources_match_pinned_git_blobs():
         paths.add(path)
     assert paths == {path for path in (ROOT / "sources/support").iterdir()
                      if path.is_file() and path.name != "manifest.json"}
+
+
+def test_ec142_complement_has_independent_provenance_and_art15():
+    manifest = json.loads((ROOT / "sources/support/manifest.json").read_text())
+    entry, = (row for row in manifest["files"] if row["local_path"].endswith("ec142.html"))
+    assert entry["repository"] == "https://github.com/Cendar-Lab/constituicao-1988-lean"
+    assert entry["commit"] == "0743bd98bac64ad6245d3af520f9d547559fd339"
+    text = (ROOT / "sources/support" / entry["local_path"]).read_text(encoding=entry["encoding"])
+    assert "III-A - prisão provisória, durante o período de recolhimento;" in " ".join(text.split())

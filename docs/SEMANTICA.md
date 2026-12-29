@@ -96,6 +96,19 @@ espécie normativa. A decisão do [STF no MS 27.931](https://noticias.stf.jus.br
 é referência para a necessidade de classificar o item da pauta; a decisão
 completa e sua interpretação ainda não estão formalizadas neste projeto.
 
+O predicado original do art. 15 preserva a edição de outubro. Para a redação
+da [EC 142](https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm),
+use `politicalRightsRestrictionAfterEC142`. Ele conserva os fundamentos
+anteriores e admite, no recorte do inciso III-A, a suspensão durante o
+recolhimento por prisão provisória, mesmo sem condenação definitiva.
+A modalidade de suspensão é uma escolha interpretativa do modelo. O texto do
+inciso enumera a hipótese sob o caput comum à perda e à suspensão.
+A classificação da prisão, o recolhimento atual e a escolha da edição aplicável
+são entradas externas. A saída do recolhimento deixa de sustentar o inciso
+III-A e preserva os outros fundamentos. A prova sobre efeitos da condenação
+sem trânsito continua limitada ao inciso III isolado. Não se infere efeito
+eleitoral automático, procedimento ou validade material da medida.
+
 Em direitos políticos, a idade é informada na data jurídica pertinente a cada
 regra. O modelo não confunde voto com inscrição antecipada: o [cadastro do
 TSE](https://www.tse.jus.br/eleicoes/historia/processo-eleitoral-brasileiro/cadastro-de-eleitores)

@@ -69,4 +69,15 @@ example : ¬ electoralProcessLawApplicationMeetsArt16 ⟨10, 20, true⟩ := by d
 example : electoralProcessLawApplicationMeetsArt16 ⟨10, 500, false⟩ := by decide
 example : ¬ electoralProcessLawApplicationMeetsArt16 ⟨10, 9, false⟩ := by decide
 
+private def noOtherGround : PoliticalRightsRestrictionFacts :=
+  ⟨false, false, false, false, false, false, false⟩
+
+example : politicalRightsRestrictionAfterEC142 .suspension noOtherGround true true := by decide
+example : ¬ politicalRightsRestrictionAfterEC142 .suspension noOtherGround true false := by decide
+example : ¬ politicalRightsRestrictionAfterEC142 .suspension noOtherGround false true := by decide
+example : ¬ politicalRightsRestrictionAfterEC142 .loss noOtherGround true true := by decide
+example : ¬ politicalRightsRestrictionAfterEC142 .cassation noOtherGround true true := by decide
+example : politicalRightsRestrictionAfterEC142 .suspension
+    ⟨false, false, true, true, false, false, false⟩ true false := by decide
+
 end Leis.Tests.PoliticalRights

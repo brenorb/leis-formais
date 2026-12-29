@@ -192,6 +192,19 @@
       "sha256": "04058a96d95418658329ebacf02b1797959acd7bac01eea64e44ad702ab2991e",
       "bytes": 4945,
       "purpose": "Referência complementar ao art. 58 § 3º da CF: poderes investigatórios, limites e duração dentro da legislatura, especialmente arts. 3º-A e 5º § 2º."
+    },
+    {
+      "local_path": "camara-cf88-atualizada-2026-12-09-ec142.html",
+      "repository": "https://github.com/Cendar-Lab/constituicao-1988-lean",
+      "commit": "0743bd98bac64ad6245d3af520f9d547559fd339",
+      "upstream_path": "fontes/camara-cf88-atualizada-2026-12-09-ec142.html",
+      "git_blob_sha1": "9f61ac6dcae583818e44838d254df03f9306ed6b",
+      "sha256": "a7a0b393853d908e6f9dd32bf7fa7bb32dcf8918bb60c177f7d6a90c428dd3c3",
+      "bytes": 1772347,
+      "official_url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "upstream_captured_on": "2026-12-09",
+      "encoding": "utf-8",
+      "purpose": "Edição complementar da Câmara para o art. 15, III-A, acrescido pela EC 142/2026. Repositório e commit próprios."
     }
   ]
 }
