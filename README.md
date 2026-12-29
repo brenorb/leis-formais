@@ -80,6 +80,10 @@ fora de `propext`, `Classical.choice` e `Quot.sound`, incluindo `sorryAx` e
 atalhos de avaliação nativa. Um teste confere que todos os módulos Lean do
 projeto são alcançados pela auditoria.
 
+O CI usa `--jobs 2` na segunda conferência. Cada módulo roda em um processo
+isolado do `leanchecker`. Se qualquer processo falhar, a verificação falha.
+O padrão local é um processo por vez.
+
 Para repetir a segunda conferência de provas localmente:
 
 ```sh
