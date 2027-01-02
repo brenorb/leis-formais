@@ -41,6 +41,13 @@ modelados, os teoremas correspondentes e as pendências semânticas.
 
 ## Texto constitucional
 
+Para o art. 15, o modelo distingue a edição de outubro da
+[EC 142/2026](https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm).
+O [manifesto complementar](sources/support/manifest.json) fixa também a edição
+integral da Câmara de 09/12, preservada por [Cendar-Lab](https://github.com/Cendar-Lab/constituicao-1988-lean/tree/0743bd98bac64ad6245d3af520f9d547559fd339/fontes).
+Os totais e o texto importado em Lean continuam relativos à edição de outubro.
+A incorporação dos demais dispositivos da emenda segue pendente.
+
 O snapshot `c9f21b4ab11aa0d7ca6fe861d75028e94219c2d6` contém 424 artigos:
 276 no corpo permanente (incluindo artigos com letras) e 148 no ADCT.
 O Markdown integral está em `sources/constituicao.md`; sua identidade SHA-256,

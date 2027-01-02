@@ -70,9 +70,9 @@
     "theorems": ["mandatory_voting_requires_age_range", "illiterate_person_never_has_mandatory_vote", "conscript_vote_unavailable", "presidential_candidate_requires_native_nationality", "unregistered_candidate_blocked", "illiterate_candidate_blocked", "third_consecutive_executive_period_blocked", "existing_mandate_reelection_exception", "mandate_challenge_requires_evidence"]
   },
   "15": {
-    "scope": "vedação de cassação e fundamentos necessários de perda ou suspensão, com classificações legais certificadas; V: efetivação de suspensão por improbidade na via atual da LIA exige julgamento final qualificado",
+    "scope": "III-A em fonte complementar da EC 142/2026 (suspensão durante prisão provisória com recolhimento), vedação de cassação e fundamentos necessários de perda ou suspensão, com classificações legais certificadas; V: efetivação de suspensão por improbidade na via atual da LIA exige julgamento final qualificado",
     "modules": ["PoliticalRights", "AdministrativeImprobity"],
-    "theorems": ["political_rights_cassation_always_forbidden", "disability_alone_not_a_political_rights_loss_ground", "criminal_effects_without_final_judgment_insufficient", "effective_improbity_political_or_function_sanction_requires_final_judgment"]
+    "theorems": ["political_rights_cassation_always_forbidden", "disability_alone_not_a_political_rights_loss_ground", "criminal_effects_without_final_judgment_insufficient", "ec142_without_custody_preserves_other_grounds", "ec142_only_new_ground_iff", "ec142_cassation_forbidden", "effective_improbity_political_or_function_sanction_requires_final_judgment"]
   },
   "16": {
     "scope": "distinção entre vigência e aplicabilidade eleitoral, com janela anual certificada externamente",

@@ -265,6 +265,38 @@ theorem criminal_effects_without_final_judgment_insufficient (mode : PoliticalRi
     ¬ politicalRightsRestrictionMeetsModeledArt15 mode ⟨false, false, false, true, false, false, false⟩ := by
   simp [politicalRightsRestrictionMeetsModeledArt15]
 
+/-- Complemento da EC 142/2026. A classificação da prisão e a permanência
+    em recolhimento na data de avaliação são certificações independentes.
+    Para o inciso III-A isolado, modela-se apenas a suspensão. -/
+def politicalRightsRestrictionAfterEC142 (mode : PoliticalRightsRestrictionMode)
+    (facts : PoliticalRightsRestrictionFacts) (provisionalDetention inCustody : Bool) : Prop :=
+  politicalRightsRestrictionMeetsModeledArt15 mode facts ∨
+    (mode = .suspension ∧ provisionalDetention = true ∧ inCustody = true)
+
+instance (mode : PoliticalRightsRestrictionMode) (facts : PoliticalRightsRestrictionFacts)
+    (provisionalDetention inCustody : Bool) :
+    Decidable (politicalRightsRestrictionAfterEC142 mode facts provisionalDetention inCustody) := by
+  unfold politicalRightsRestrictionAfterEC142
+  infer_instance
+
+theorem ec142_without_custody_preserves_other_grounds (mode : PoliticalRightsRestrictionMode)
+    (facts : PoliticalRightsRestrictionFacts) (provisionalDetention : Bool) :
+    politicalRightsRestrictionAfterEC142 mode facts provisionalDetention false ↔
+      politicalRightsRestrictionMeetsModeledArt15 mode facts := by
+  simp [politicalRightsRestrictionAfterEC142]
+
+theorem ec142_only_new_ground_iff (mode : PoliticalRightsRestrictionMode)
+    (facts : PoliticalRightsRestrictionFacts) (provisionalDetention inCustody : Bool)
+    (noOther : ¬ politicalRightsRestrictionMeetsModeledArt15 mode facts) :
+    politicalRightsRestrictionAfterEC142 mode facts provisionalDetention inCustody ↔
+      mode = .suspension ∧ provisionalDetention = true ∧ inCustody = true := by
+  simp [politicalRightsRestrictionAfterEC142, noOther]
+
+theorem ec142_cassation_forbidden (facts : PoliticalRightsRestrictionFacts)
+    (provisionalDetention inCustody : Bool) :
+    ¬ politicalRightsRestrictionAfterEC142 .cassation facts provisionalDetention inCustody := by
+  simp [politicalRightsRestrictionAfterEC142, political_rights_cassation_always_forbidden]
+
 structure ElectoralProcessLawTiming where
   publicationTime : Nat
   electionTime : Nat
