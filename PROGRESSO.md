@@ -5,10 +5,10 @@ Gerado por `python3 scripts/progress.py`; edição fixada em `sources/manifest.j
 | Medida | Quantidade |
 | --- | ---: |
 | Artigos com texto integral representado em Lean | 424 / 424 |
-| Artigos com algum modelo semântico parcial | 52 / 424 |
+| Artigos com algum modelo semântico parcial | 53 / 424 |
 | Artigos declarados semanticamente completos | 0 |
-| Teoremas nomeados escritos nos módulos semânticos | 549 |
-| Cenários Lean positivos e negativos | 1544 |
+| Teoremas nomeados escritos nos módulos semânticos | 570 |
+| Cenários Lean positivos e negativos | 1584 |
 
 A contagem de teoremas exclui auxiliares gerados pelo compilador e provas de
 contagem do texto; não mede completude jurídica. Todos os modelos semânticos
@@ -77,6 +77,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | 69 | maioria absoluta na lei complementar | [`absoluteMajority_iff_minimum`](Leis/Constitution/Quorum.lean#L46); [`complementary_has_attendance`](Leis/Constitution/Voting.lean#L41); [`complementary_implies_ordinary`](Leis/Constitution/Voting.lean#L45) |
 | 84 | X: competência presidencial para emitir decreto de intervenção no recorte dos arts. 34–36; demais incisos e condições de execução pendentes | [`federal_intervention_decree_requires_presidential_authority`](Leis/Constitution/FederalInterventionProcedure.lean#L165) |
 | 142 | § 3º IV: proibição de sindicalização e greve para militar das Forças Armadas em caso qualificado | [`armed_forces_military_unionization_and_strike_both_barred`](Leis/Constitution/PublicServiceCollectiveRights.lean#L86) |
+| 145 | caput e incisos I–III: catálogo de impostos, taxas e contribuição de melhoria com condições definicionais por inciso e possibilidade de instituição por cada ente; §§ 1º–4º: caráter pessoal sempre que possível com graduação pela capacidade econômica, vedação de base de cálculo própria de impostos, princípios do sistema tributário e busca de atenuação de efeitos regressivos | [`caput_tax_kinds_complete`](Leis/Constitution/Taxation.lean#L39); [`each_entity_may_institute_each_caput_kind`](Leis/Constitution/Taxation.lean#L166); [`caput_fee_requires_qualifying_grounds`](Leis/Constitution/Taxation.lean#L151); [`non_divisible_service_does_not_ground_fee`](Leis/Constitution/Taxation.lean#L84); [`potential_use_suffices_for_service_fee`](Leis/Constitution/Taxation.lean#L104); [`improvement_contribution_requires_public_work`](Leis/Constitution/Taxation.lean#L125); [`impersonal_tax_requires_certified_impossibility`](Leis/Constitution/Taxation.lean#L190); [`taxpayer_identification_blocked_without_law_or_rights`](Leis/Constitution/Taxation.lean#L210); [`fee_with_tax_calculation_base_fails_paragraph2`](Leis/Constitution/Taxation.lean#L226); [`tax_system_requires_each_principle`](Leis/Constitution/Taxation.lean#L257); [`regression_attenuation_commitment_does_not_assert_achievement`](Leis/Constitution/Taxation.lean#L288) |
 
 ## Cobertura de todos os artigos
 
@@ -233,7 +234,7 @@ estão sujeitos às [hipóteses e limitações documentadas](docs/SEMANTICA.md).
 | CF | 142 | [linha 3173](sources/constituicao.md#L3173) | parcial |
 | CF | 143 | [linha 3201](sources/constituicao.md#L3201) | texto |
 | CF | 144 | [linha 3209](sources/constituicao.md#L3209) | texto |
-| CF | 145 | [linha 3263](sources/constituicao.md#L3263) | texto |
+| CF | 145 | [linha 3263](sources/constituicao.md#L3263) | parcial |
 | CF | 146 | [linha 3279](sources/constituicao.md#L3279) | texto |
 | CF | 146-A | [linha 3313](sources/constituicao.md#L3313) | texto |
 | CF | 147 | [linha 3315](sources/constituicao.md#L3315) | texto |

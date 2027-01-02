@@ -1716,3 +1716,45 @@ da tramitação orçamentária do art. 166 nem autoriza qualquer interrupção e
 qualquer data. Sede, sessões conjuntas, preparatórias, Mesas e convocação
 extraordinária exigem recortes adicionais. Não se deduz automaticamente daqui
 a suspensão do relógio de medidas provisórias ou outros prazos regimentais.
+
+### Espécies tributárias do art. 145
+
+`Taxation.lean` recorta art. 145 caput, incisos I–III e §§ 1º–4º na redação da
+[EC 132/2023](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm)
+preservada na fonte. O catálogo do caput lista impostos, taxas e contribuição
+de melhoria como prova de dados; a completude vale para esse catálogo, sem
+declarar esgotada a sistemática tributária dos artigos seguintes, que segue
+pendente. Os quatro entes do caput formam enumeração fechada no modelo, e a
+possibilidade de instituição é provada para cada ente e espécie com
+fundamentos que satisfazem o inciso próprio; o processo legislativo de criação
+não é formalizado aqui.
+
+No inciso II, as rotas da taxa são alternativas: exercício do poder de polícia
+ou utilização de serviço público específico e divisível. O exercício do poder
+de polícia é certificação externa e independe de utilização de serviço. Na via
+do serviço, a utilização efetiva ou potencial e a prestação ao contribuinte ou
+a disponibilidade são disjunções certificadas: o modelo não escolhe qual
+leitura prevalece. Serviço não específico ou não divisível não funda taxa
+neste recorte; a classificação material do serviço é entrada. No inciso III, a
+contribuição de melhoria exige obra pública certificada; valorização e limites
+de cobrança seguem na disciplina legal e não constam do texto constitucional
+preservado.
+
+O § 1º aplica o "sempre que possível" ao caráter pessoal do imposto: a
+impossibilidade é certificada, não decidida pelo modelo, e a graduação segundo
+a capacidade econômica é exigida em todos os casos deste recorte. A
+identificação de patrimônio, rendimentos e atividades econômicas é faculdade
+condicionada à lei e ao respeito aos direitos individuais; não se modela
+procedimento, sigilo ou dado concreto, nem se define capacidade econômica. O
+§ 2º veda base de cálculo própria de impostos: a identificação material da
+base é externa e nenhum valor ou fórmula é calculado.
+
+Os §§ 3º e 4º, incluídos pela EC 132/2023, registram compromissos
+programáticos. A observância dos princípios da simplicidade, da transparência,
+da justiça tributária, da cooperação e da defesa do meio ambiente é exigida
+como reconhecimento de cada princípio, sem prova de resultado administrativo
+alcançado. O "buscarão atenuar efeitos regressivos" distingue a busca
+registrada do efeito alcançado, que é avaliação externa. Nenhum destes
+predicados valida lei tributária concreta, define regime fiscal ou calcula
+regressividade; os impostos de cada ente seguem nos arts. 153–156 e as demais
+espécies dos arts. 148–149 permanecem fora deste módulo.
